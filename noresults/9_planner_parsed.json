@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Hartford to Las Vegas",
+        "transportation": "Flight Number: F3772502, from Hartford to Las Vegas, Departure Time: 17:08, Arrival Time: 19:17",
+        "breakfast": "-",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "Primal Steakhouse, Las Vegas",
+        "accommodation": "Luxury Suite Las Vegas, Las Vegas",
+        "event": "-",
+        "point_of_interest_list": "Luxury Suite Las Vegas, stay from 20:00 to 07:00, nearest transit: Fremont East Entertainment District, 5075.72m away; Primal Steakhouse, visit from 19:30 to 21:00, nearest transit: The Strat, 3264.11m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Las Vegas",
+        "transportation": "-",
+        "breakfast": "Eggscellent, Las Vegas",
+        "attraction": "Wynn Las Vegas Casino, Las Vegas; The LINQ Promenade, Las Vegas",
+        "lunch": "Gordon Ramsay Burger, Las Vegas",
+        "dinner": "Kabuto, Las Vegas",
+        "accommodation": "Luxury Suite Las Vegas, Las Vegas",
+        "event": "-",
+        "point_of_interest_list": "Luxury Suite Las Vegas, stay from 07:00 to 08:30, nearest transit: Fremont East Entertainment District, 5075.72m away; Eggscellent, visit from 09:00 to 10:00, nearest transit: The Strat, 4208.46m away; Wynn Las Vegas Casino, visit from 10:30 to 12:30, nearest transit: The Strat, 2447.07m away; Gordon Ramsay Burger, visit from 13:00 to 14:00, nearest transit: The Strat, 4292.75m away; The LINQ Promenade, visit from 14:30 to 16:30, nearest transit: The Strat, 3611.25m away; Kabuto, visit from 19:00 to 21:00, nearest transit: The Strat, 5300.92m away; Luxury Suite Las Vegas, stay from 21:30 to 07:00, nearest transit: Fremont East Entertainment District, 5075.72m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Las Vegas to Hartford",
+        "transportation": "Flight Number: F0278234, from Las Vegas to Hartford, Departure Time: 23:01, Arrival Time: 06:35",
+        "breakfast": "Ameribrunch Cafe, Las Vegas",
+        "attraction": "The Neon Museum, Las Vegas",
+        "lunch": "-",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Luxury Suite Las Vegas, stay from 07:00 to 08:30, nearest transit: Fremont East Entertainment District, 5075.72m away; Ameribrunch Cafe, visit from 09:00 to 10:00, nearest transit: Fremont East Entertainment District, 393.75m away; The Neon Museum, visit from 10:30 to 13:30, nearest transit: Mob Museum, 752.88m away"
+    }
+]

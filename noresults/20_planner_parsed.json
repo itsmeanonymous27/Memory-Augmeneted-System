@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Nashville to Charleston",
+        "transportation": "Flight Number: F0656100, from Nashville to Charleston, Departure Time: 09:40, Arrival Time: 11:47",
+        "breakfast": "-",
+        "attraction": "Charleston Waterfront Park, Charleston",
+        "lunch": "Church and Union Charleston, Charleston",
+        "dinner": "Revival, Charleston",
+        "accommodation": "Lodge Alley Inn Steps to Charleston Harbor -Studio, Charleston",
+        "event": "-",
+        "point_of_interest_list": "Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 12:30 to 13:00, nearest transit: East Bay St / Vendue Range, 68.87m away; Church and Union Charleston, visit from 13:30 to 14:30, nearest transit: Market St / East Bay St, 68.44m away; Charleston Waterfront Park, visit from 15:00 to 18:45, nearest transit: Vendue Range / Concord St, 19.17m away; Revival, visit from 19:30 to 20:30, nearest transit: East Bay St / Vendue Range, 37.70m away; Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 21:00 to 07:00, nearest transit: East Bay St / Vendue Range, 68.87m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Charleston",
+        "transportation": "-",
+        "breakfast": "Toast! All Day, Charleston",
+        "attraction": "The Citadel, Charleston; Rainbow Row, Charleston",
+        "lunch": "Peninsula Grill, Charleston",
+        "dinner": "Halls Chophouse Charleston, Charleston",
+        "accommodation": "Lodge Alley Inn Steps to Charleston Harbor -Studio, Charleston",
+        "event": "-",
+        "point_of_interest_list": "Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 07:00 to 08:30, nearest transit: East Bay St / Vendue Range, 68.87m away; Toast! All Day, visit from 09:00 to 09:45, nearest transit: Warren St / St Philip St, 116.47m away; The Citadel, visit from 10:30 to 13:30, nearest transit: Elmwood Ave / Moultrie St, 174.87m away; Peninsula Grill, visit from 14:00 to 15:00, nearest transit: Market St / Meeting St, 23.88m away; Rainbow Row, visit from 15:30 to 18:30, nearest transit: Broad St / Church St, 215.05m away; Halls Chophouse Charleston, visit from 19:30 to 21:00, nearest transit: King St / Vanderhorst St, 123.37m away; Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 21:30 to 07:00, nearest transit: East Bay St / Vendue Range, 68.87m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Charleston to Nashville",
+        "transportation": "Flight Number: F3131938, from Charleston to Nashville, Departure Time: 19:44, Arrival Time: 20:16",
+        "breakfast": "Eli's Table, Charleston",
+        "attraction": "The Charleston Museum, Charleston; Charleston City Market, Charleston",
+        "lunch": "167 Raw Oyster Bar, Charleston",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 07:00 to 08:30, nearest transit: East Bay St / Vendue Range, 68.87m away; Eli's Table, visit from 09:00 to 09:45, nearest transit: Meeting St / Queen St, 19.72m away; The Charleston Museum, visit from 10:30 to 13:30, nearest transit: Charleston Museum / Visitors Center, 4.15m away; 167 Raw Oyster Bar, visit from 14:00 to 15:00, nearest transit: King St / Clifford St, 22.69m away; Charleston City Market, visit from 15:30 to 17:45, nearest transit: Market St / Meeting St, 50.09m away"
+    }
+]

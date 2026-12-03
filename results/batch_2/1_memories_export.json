@@ -1,0 +1,74 @@
+[
+  {
+    "id": "114d9254-c9e2-4abc-881e-ed450dd1bb4f",
+    "content": "User: U2 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Luxury Traveler; Location Preference: Forests/Wildlife User_Text: Plan a 3-day trip for 5 people traveling from Dallas to Key West from November 1st to November 3rd, 2024. The budget is $6,450. Accommodations should be an entire home that allows visitors. Include dining options featuring Seafood, Caribbean, Latin, and American cuisines. context: A 3-day luxury group travel itinerary from Dallas to Key West with specific dining and accommodation requirements. keywords: Key West, Dallas, 3-day trip, luxury accommodations, seafood dining, Caribbean cuisine, Latin cuisine, American cuisine, entire home rental, group travel tags: travel, itinerary planning, luxury travel, group travel, dining, accommodations",
+    "metadata": {
+      "last_accessed": "202611251636",
+      "timestamp": "2026-11-25 16:36:42",
+      "keywords": "[\"Key West\", \"Dallas\", \"3-day trip\", \"luxury accommodations\", \"seafood dining\", \"Caribbean cuisine\", \"Latin cuisine\", \"American cuisine\", \"entire home rental\", \"group travel\"]",
+      "retrieval_count": "0",
+      "context": "A 3-day luxury group travel itinerary from Dallas to Key West with specific dining and accommodation requirements.",
+      "id": "114d9254-c9e2-4abc-881e-ed450dd1bb4f",
+      "enhanced_content": "User: U2 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Luxury Traveler; Location Preference: Forests/Wildlife User_Text: Plan a 3-day trip for 5 people traveling from Dallas to Key West from November 1st to November 3rd, 2024. The budget is $6,450. Accommodations should be an entire home that allows visitors. Include dining options featuring Seafood, Caribbean, Latin, and American cuisines. context: A 3-day luxury group travel itinerary from Dallas to Key West with specific dining and accommodation requirements. keywords: Key West, Dallas, 3-day trip, luxury accommodations, seafood dining, Caribbean cuisine, Latin cuisine, American cuisine, entire home rental, group travel tags: travel, itinerary planning, luxury travel, group travel, dining, accommodations",
+      "links": "[\"0510ae36-26ab-4f91-bc3d-37ebadf0bc14\", \"22776b9e-c114-4617-bf18-2b079de25c34\", \"aabde12e-cfcb-46c7-b6c0-09b61247409d\"]",
+      "evolution_history": "[]",
+      "tags": "[\"travel\", \"itinerary planning\", \"luxury travel\", \"group travel\", \"dining\", \"accommodations\"]",
+      "category": "Uncategorized",
+      "content": "User: U2 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Luxury Traveler; Location Preference: Forests/Wildlife User_Text: Plan a 3-day trip for 5 people traveling from Dallas to Key West from November 1st to November 3rd, 2024. The budget is $6,450. Accommodations should be an entire home that allows visitors. Include dining options featuring Seafood, Caribbean, Latin, and American cuisines."
+    }
+  },
+  {
+    "id": "0510ae36-26ab-4f91-bc3d-37ebadf0bc14",
+    "content": "User: U2 User_Text: Plan a 3-day trip for 4 people traveling from Dallas to Cleveland from November 8th to November 10th, 2024, with a budget of $3,300. Accommodations should be an entire home. Include dining options featuring French, Mexican, American, and Latin cuisines, and plan activities such as shopping and visiting casinos or gambling venues. context: A detailed 3-day travel itinerary for 4 people from Dallas to Cleveland in November 2024, featuring diverse dining options, shopping, and casino activities within a $3,300 budget. keywords: Dallas to Cleveland, 3-day trip, entire home accommodation, French cuisine, Mexican cuisine, American cuisine, Latin cuisine, shopping, casinos, gambling venues, November 2024, $3,300 budget tags: travel, itinerary planning, budget travel, dining, entertainment, casinos, gambling, budget-constrained, November 2024",
+    "metadata": {
+      "links": "[\"114d9254-c9e2-4abc-881e-ed450dd1bb4f\", \"22776b9e-c114-4617-bf18-2b079de25c34\", \"aabde12e-cfcb-46c7-b6c0-09b61247409d\"]",
+      "keywords": "[\"Dallas to Cleveland\", \"3-day trip\", \"entire home accommodation\", \"French cuisine\", \"Mexican cuisine\", \"American cuisine\", \"Latin cuisine\", \"shopping\", \"casinos\", \"gambling venues\", \"November 2024\", \"$3,300 budget\"]",
+      "last_accessed": "202611251640",
+      "retrieval_count": "0",
+      "timestamp": "2026-11-25 16:40:22",
+      "tags": "[\"travel\", \"itinerary planning\", \"budget travel\", \"dining\", \"entertainment\", \"casinos\", \"gambling\", \"budget-constrained\", \"November 2024\"]",
+      "evolution_history": "[{\"timestamp\": \"202611251640\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"114d9254-c9e2-4abc-881e-ed450dd1bb4f\"]}]",
+      "enhanced_content": "User: U2 User_Text: Plan a 3-day trip for 4 people traveling from Dallas to Cleveland from November 8th to November 10th, 2024, with a budget of $3,300. Accommodations should be an entire home. Include dining options featuring French, Mexican, American, and Latin cuisines, and plan activities such as shopping and visiting casinos or gambling venues. context: A detailed 3-day travel itinerary for 4 people from Dallas to Cleveland in November 2024, featuring diverse dining options, shopping, and casino activities within a $3,300 budget. keywords: Dallas to Cleveland, 3-day trip, entire home accommodation, French cuisine, Mexican cuisine, American cuisine, Latin cuisine, shopping, casinos, gambling venues, November 2024, $3,300 budget tags: travel, itinerary planning, budget travel, dining, entertainment, casinos, gambling, budget-constrained, November 2024",
+      "category": "Uncategorized",
+      "content": "User: U2 User_Text: Plan a 3-day trip for 4 people traveling from Dallas to Cleveland from November 8th to November 10th, 2024, with a budget of $3,300. Accommodations should be an entire home. Include dining options featuring French, Mexican, American, and Latin cuisines, and plan activities such as shopping and visiting casinos or gambling venues.",
+      "context": "A detailed 3-day travel itinerary for 4 people from Dallas to Cleveland in November 2024, featuring diverse dining options, shopping, and casino activities within a $3,300 budget.",
+      "id": "0510ae36-26ab-4f91-bc3d-37ebadf0bc14"
+    }
+  },
+  {
+    "id": "22776b9e-c114-4617-bf18-2b079de25c34",
+    "content": "User: U2 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Luxury Traveler; Location Preference: Forests/Wildlife User_Text: Plan a 3-day trip for 5 people from Seattle to Nashville from November 19th to November 21st, 2024, with a budget of $17,050. Accommodations should allow smoking. context: A laidback traveler seeks a 3-day luxury adventure trip from Seattle to Nashville with smoking-friendly accommodations for 5 people. keywords: Nashville, Seattle, 3-day trip, smoking accommodations, luxury travel, forest/wildlife tags: travel, itinerary planning, luxury travel, smoking-friendly, adventure travel, November 2024",
+    "metadata": {
+      "content": "User: U2 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Luxury Traveler; Location Preference: Forests/Wildlife User_Text: Plan a 3-day trip for 5 people from Seattle to Nashville from November 19th to November 21st, 2024, with a budget of $17,050. Accommodations should allow smoking.",
+      "category": "Uncategorized",
+      "timestamp": "2026-11-25 16:43:10",
+      "context": "A laidback traveler seeks a 3-day luxury adventure trip from Seattle to Nashville with smoking-friendly accommodations for 5 people.",
+      "links": "[\"114d9254-c9e2-4abc-881e-ed450dd1bb4f\", \"0510ae36-26ab-4f91-bc3d-37ebadf0bc14\", \"aabde12e-cfcb-46c7-b6c0-09b61247409d\"]",
+      "tags": "[\"travel\", \"itinerary planning\", \"luxury travel\", \"smoking-friendly\", \"adventure travel\", \"November 2024\"]",
+      "evolution_history": "[{\"timestamp\": \"202611251643\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"114d9254-c9e2-4abc-881e-ed450dd1bb4f\", \"0510ae36-26ab-4f91-bc3d-37ebadf0bc14\"]}]",
+      "enhanced_content": "User: U2 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Luxury Traveler; Location Preference: Forests/Wildlife User_Text: Plan a 3-day trip for 5 people from Seattle to Nashville from November 19th to November 21st, 2024, with a budget of $17,050. Accommodations should allow smoking. context: A laidback traveler seeks a 3-day luxury adventure trip from Seattle to Nashville with smoking-friendly accommodations for 5 people. keywords: Nashville, Seattle, 3-day trip, smoking accommodations, luxury travel, forest/wildlife tags: travel, itinerary planning, luxury travel, smoking-friendly, adventure travel, November 2024",
+      "keywords": "[\"Nashville\", \"Seattle\", \"3-day trip\", \"smoking accommodations\", \"luxury travel\", \"forest/wildlife\"]",
+      "id": "22776b9e-c114-4617-bf18-2b079de25c34",
+      "last_accessed": "202611251643",
+      "retrieval_count": "0"
+    }
+  },
+  {
+    "id": "aabde12e-cfcb-46c7-b6c0-09b61247409d",
+    "content": "User: U2 User_Text: Plan a 3-day trip for 1 person from Boston to Tampa from November 11th to November 13th, 2024, with a budget of $1,950. context: A request to plan a short-duration, budget-constrained trip from Boston to Tampa in November 2024. keywords: Boston, Tampa, November 2024, budget travel, 3-day itinerary tags: travel, itinerary planning, budgeting, solo travel, budget-constrained, November 2024",
+    "metadata": {
+      "last_accessed": "202611251645",
+      "links": "[\"22776b9e-c114-4617-bf18-2b079de25c34\", \"114d9254-c9e2-4abc-881e-ed450dd1bb4f\", \"0510ae36-26ab-4f91-bc3d-37ebadf0bc14\"]",
+      "timestamp": "2026-11-25 16:45:54",
+      "evolution_history": "[{\"timestamp\": \"202611251646\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"22776b9e-c114-4617-bf18-2b079de25c34\", \"114d9254-c9e2-4abc-881e-ed450dd1bb4f\", \"0510ae36-26ab-4f91-bc3d-37ebadf0bc14\"]}]",
+      "keywords": "[\"Boston\", \"Tampa\", \"November 2024\", \"budget travel\", \"3-day itinerary\"]",
+      "id": "aabde12e-cfcb-46c7-b6c0-09b61247409d",
+      "context": "A request to plan a short-duration, budget-constrained trip from Boston to Tampa in November 2024.",
+      "category": "Uncategorized",
+      "content": "User: U2 User_Text: Plan a 3-day trip for 1 person from Boston to Tampa from November 11th to November 13th, 2024, with a budget of $1,950.",
+      "tags": "[\"travel\", \"itinerary planning\", \"budgeting\", \"solo travel\", \"budget-constrained\", \"November 2024\"]",
+      "enhanced_content": "User: U2 User_Text: Plan a 3-day trip for 1 person from Boston to Tampa from November 11th to November 13th, 2024, with a budget of $1,950. context: A request to plan a short-duration, budget-constrained trip from Boston to Tampa in November 2024. keywords: Boston, Tampa, November 2024, budget travel, 3-day itinerary tags: travel, itinerary planning, budgeting, solo travel, budget-constrained, November 2024",
+      "retrieval_count": "0"
+    }
+  }
+]

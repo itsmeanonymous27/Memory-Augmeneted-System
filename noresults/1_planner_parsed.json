@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Indianapolis to Huntsville",
+        "transportation": "Self-driving, from Indianapolis to Huntsville, Departure Time: 07:00, Arrival Time: 14:32",
+        "breakfast": "-",
+        "attraction": "U.S. Space and Rocket Center, Huntsville",
+        "lunch": "Nick's Ristorante, Huntsville",
+        "dinner": "Phil Sandoval's, Huntsville",
+        "accommodation": "Stage 1 - A Rocket City Retreat, Huntsville",
+        "event": "-",
+        "point_of_interest_list": "Stage 1 - A Rocket City Retreat, stay from 14:32 to 15:00, nearest transit: Andrew Jackson at Dollar General, 1076m away; Nick's Ristorante, visit from 15:00 to 16:00, nearest transit: Weatherly at Bailey Cove SB, 74m away; U.S. Space and Rocket Center, visit from 16:30 to 18:45, nearest transit: Space and Rocket Center, 175m away; Phil Sandoval's, visit from 19:30 to 21:00, nearest transit: Target Shopping Center, 151m away; Stage 1 - A Rocket City Retreat, stay from 21:30 to 07:00, nearest transit: Andrew Jackson at Dollar General, 1076m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Huntsville",
+        "transportation": "-",
+        "breakfast": "Metro Diner, Huntsville",
+        "attraction": "Twickenham, Huntsville; Harrison Brothers Hardware, Huntsville; Burritt on the Mountain, Huntsville",
+        "lunch": "The Boot Pizzeria, Huntsville",
+        "dinner": "Four Leaves Asian Restaurant, Huntsville",
+        "accommodation": "Stage 1 - A Rocket City Retreat, Huntsville",
+        "event": "-",
+        "point_of_interest_list": "Stage 1 - A Rocket City Retreat, stay from 07:00 to 08:00, nearest transit: Andrew Jackson at Dollar General, 1076m away; Metro Diner, visit from 08:00 to 08:45, nearest transit: Balmoral Dr at Apartments SB, 92m away; Twickenham, visit from 09:30 to 12:00, nearest transit: Gallatin St at Lowe Ave, 728m away; The Boot Pizzeria, visit from 12:30 to 13:30, nearest transit: Meadowbrook on Memorial Pkwy SB, 756m away; Harrison Brothers Hardware, visit from 14:00 to 15:30, nearest transit: Russell Erskine Apartments, 275m away; Burritt on the Mountain, visit from 16:00 to 19:00, nearest transit: Whitesburg Dr at Central Ave NB, 3246m away; Four Leaves Asian Restaurant, visit from 19:30 to 21:00, nearest transit: Walmart - University Dr, 3286m away; Stage 1 - A Rocket City Retreat, stay from 21:30 to 07:00, nearest transit: Andrew Jackson at Dollar General, 1076m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Huntsville to Indianapolis",
+        "transportation": "Self-driving, from Huntsville to Indianapolis, Departure Time: 19:00, Arrival Time: 02:31",
+        "breakfast": "City Cafe Diner, Huntsville",
+        "attraction": "Huntsville Depot Museum, Huntsville",
+        "lunch": "Pane E Vino, Huntsville",
+        "dinner": "Rosie's Cantina, Huntsville",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Stage 1 - A Rocket City Retreat, stay from 07:00 to 07:30, nearest transit: Andrew Jackson at Dollar General, 1076m away; City Cafe Diner, visit from 07:30 to 08:15, nearest transit: Drake Ave Academy Sports, 136m away; Huntsville Depot Museum, visit from 09:00 to 12:00, nearest transit: Church at Dallas (Old Depot), 111m away; Pane E Vino, visit from 12:30 to 13:15, nearest transit: Huntsville Museum of Art SB, 46m away; Rosie's Cantina, visit from 17:00 to 18:30, nearest transit: Walmart - University Dr, 303m away"
+    }
+]

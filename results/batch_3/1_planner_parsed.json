@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Hartford to Las Vegas",
+        "transportation": "Flight Number: F3772502, from Hartford to Las Vegas, Departure Time: 17:08, Arrival Time: 19:17",
+        "breakfast": "-",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "Top of the World, Las Vegas",
+        "accommodation": "Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, Las Vegas",
+        "event": "-",
+        "point_of_interest_list": "Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, stay from 19:30 to 20:00, nearest transit: The Strat, 4649m away; Top of the World, visit from 20:30 to 21:30, nearest transit: The Strat, 141m away; Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, stay from 22:00 to 07:00, nearest transit: The Strat, 4649m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Las Vegas",
+        "transportation": "-",
+        "breakfast": "Eggscellent, Las Vegas",
+        "attraction": "Wynn Las Vegas Casino, Las Vegas; The LINQ Promenade, Las Vegas",
+        "lunch": "THE Steak House, Las Vegas",
+        "dinner": "Kabuto, Las Vegas",
+        "accommodation": "Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, Las Vegas",
+        "event": "-",
+        "point_of_interest_list": "Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, stay from 07:00 to 08:30, nearest transit: The Strat, 4649m away; Eggscellent, visit from 09:00 to 09:45, nearest transit: The Strat, 4208m away; Wynn Las Vegas Casino, visit from 10:30 to 12:30, nearest transit: The Strat, 2447m away; THE Steak House, visit from 13:00 to 14:30, nearest transit: The Strat, 1364m away; The LINQ Promenade, visit from 15:00 to 17:00, nearest transit: The Strat, 3611m away; Kabuto, visit from 19:00 to 20:30, nearest transit: The Strat, 5301m away; Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, stay from 21:00 to 07:00, nearest transit: The Strat, 4649m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Las Vegas to Hartford",
+        "transportation": "Flight Number: F0278234, from Las Vegas to Hartford, Departure Time: 23:01, Arrival Time: 06:35",
+        "breakfast": "Ameribrunch Cafe, Las Vegas",
+        "attraction": "High Roller, Las Vegas",
+        "lunch": "PRIME Steakhouse, Las Vegas",
+        "dinner": "Primal Steakhouse, Las Vegas",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, stay from 07:00 to 08:30, nearest transit: The Strat, 4649m away; Ameribrunch Cafe, visit from 09:00 to 09:45, nearest transit: Fremont East Entertainment District, 394m away; High Roller, visit from 10:30 to 13:30, nearest transit: The Strat, 3481m away; PRIME Steakhouse, visit from 14:00 to 15:30, nearest transit: The Strat, 4189m away; Primal Steakhouse, visit from 19:00 to 20:30, nearest transit: The Strat, 3264m away"
+    }
+]

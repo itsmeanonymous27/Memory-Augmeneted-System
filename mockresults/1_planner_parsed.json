@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Indianapolis to Huntsville",
+        "transportation": "Self-driving, from Indianapolis to Huntsville, Departure Time: 07:00, Arrival Time: 14:32, Duration: 451.75 mins, Distance: 639.0136 km, Estimated Cost: 31.95",
+        "breakfast": "-",
+        "attraction": "U.S. Space and Rocket Center, Huntsville",
+        "lunch": "-",
+        "dinner": "Phil Sandoval's, Huntsville",
+        "accommodation": "Urban Retreat | Heart of HSV, Huntsville",
+        "event": "-",
+        "point_of_interest_list": "Urban Retreat | Heart of HSV, stay from 14:30 to 15:00, nearest transit: 3599 Bob Wallace Ave, 569m away; U.S. Space and Rocket Center, visit from 15:30 to 17:45, nearest transit: Space and Rocket Center, 175m away; Phil Sandoval's, visit from 18:30 to 20:00, nearest transit: Target Shopping Center, 151m away; Urban Retreat | Heart of HSV, stay from 20:30 to 07:00, nearest transit: 3599 Bob Wallace Ave, 569m away."
+    },
+    {
+        "days": 2,
+        "current_city": "Huntsville",
+        "transportation": "-",
+        "breakfast": "Blue Plate Cafe, Huntsville",
+        "attraction": "Twickenham, Huntsville; Harrison Brothers Hardware, Huntsville",
+        "lunch": "The Boot Pizzeria, Huntsville",
+        "dinner": "Four Leaves Asian Restaurant, Huntsville",
+        "accommodation": "Urban Retreat | Heart of HSV, Huntsville",
+        "event": "-",
+        "point_of_interest_list": "Urban Retreat | Heart of HSV, stay from 07:00 to 08:00, nearest transit: 3599 Bob Wallace Ave, 569m away; Blue Plate Cafe, visit from 08:30 to 09:30, nearest transit: Triana at 6th Ave NB, 183m away; Twickenham, visit from 10:00 to 12:30, nearest transit: Gallatin St at Lowe Ave, 728m away; The Boot Pizzeria, visit from 13:00 to 14:30, nearest transit: Meadowbrook on Memorial Pkwy SB, 756m away; Harrison Brothers Hardware, visit from 15:00 to 16:30, nearest transit: Russell Erskine Apartments, 275m away; Four Leaves Asian Restaurant, visit from 18:00 to 19:30, nearest transit: Walmart - University Dr, 3286m away; Urban Retreat | Heart of HSV, stay from 20:00 to 07:00, nearest transit: 3599 Bob Wallace Ave, 569m away."
+    },
+    {
+        "days": 3,
+        "current_city": "from Huntsville to Indianapolis",
+        "transportation": "Self-driving, from Huntsville to Indianapolis, Departure Time: 15:30, Arrival Time: 23:02, Duration: 451.38 mins, Distance: 638.8732 km, Estimated Cost: 31.94",
+        "breakfast": "City Cafe Diner, Huntsville",
+        "attraction": "Burritt on the Mountain, Huntsville",
+        "lunch": "Nick's Ristorante, Huntsville",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Urban Retreat | Heart of HSV, stay from 07:00 to 08:00, nearest transit: 3599 Bob Wallace Ave, 569m away; City Cafe Diner, visit from 08:30 to 09:30, nearest transit: Drake Ave Academy Sports, 136m away; Burritt on the Mountain, visit from 10:00 to 13:00, nearest transit: Whitesburg Dr at Central Ave NB, 3246m away; Nick's Ristorante, visit from 13:30 to 15:00, nearest transit: Weatherly at Bailey Cove SB, 74m away."
+    }
+]

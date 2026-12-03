@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Chicago to Long Beach",
+        "transportation": "Flight Number: F0097982, from Chicago to Long Beach, Departure Time: 08:54, Arrival Time: 11:11",
+        "breakfast": "-",
+        "attraction": "-",
+        "lunch": "Long Beach Cafe, Long Beach",
+        "dinner": "555 East American Steakhouse, Long Beach",
+        "accommodation": "Modern Ocean Studio w Balcony/5 min to beach, Long Beach",
+        "event": "-",
+        "point_of_interest_list": "Modern Ocean Studio w Balcony/5 min to beach, stay from 11:30 to 12:00, nearest transit: Nevada Ave, 3979160.67m away; Long Beach Cafe, visit from 12:30 to 13:30, nearest transit: Nevada Ave, 3924384.10m away; 555 East American Steakhouse, visit from 18:00 to 19:30, nearest transit: Nevada Ave, 3979102.06m away; Modern Ocean Studio w Balcony/5 min to beach, stay from 20:00 to 07:00, nearest transit: Nevada Ave, 3979160.67m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Long Beach",
+        "transportation": "-",
+        "breakfast": "Dylan's Cottage Bakery & Delicatessen, Long Beach",
+        "attraction": "Long Beach, Long Beach",
+        "lunch": "Long Beach Cafe, Long Beach",
+        "dinner": "L'Opera Ristorante, Long Beach",
+        "accommodation": "Modern Ocean Studio w Balcony/5 min to beach, Long Beach",
+        "event": "-",
+        "point_of_interest_list": "Modern Ocean Studio w Balcony/5 min to beach, stay from 07:00 to 08:30, nearest transit: Nevada Ave, 3979160.67m away; Dylan's Cottage Bakery & Delicatessen, visit from 09:00 to 09:45, nearest transit: Nevada Ave, 4054635.26m away; Long Beach, visit from 10:00 to 14:15, nearest transit: Nevada Ave, 4055419.43m away; Long Beach Cafe, visit from 14:45 to 15:45, nearest transit: Nevada Ave, 3924384.10m away; L'Opera Ristorante, visit from 19:00 to 20:30, nearest transit: Nevada Ave, 3979601.36m away; Modern Ocean Studio w Balcony/5 min to beach, stay from 21:00 to 07:00, nearest transit: Nevada Ave, 3979160.67m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Long Beach to Chicago",
+        "transportation": "Flight Number: F1589641, from Long Beach to Chicago, Departure Time: 13:06, Arrival Time: 18:53",
+        "breakfast": "Long Beach Dairy Maid, Long Beach",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Modern Ocean Studio w Balcony/5 min to beach, stay from 07:00 to 08:30, nearest transit: Nevada Ave, 3979160.67m away; Long Beach Dairy Maid, visit from 09:00 to 09:45, nearest transit: Mineola Ave & Lido Blvd, 334035.46m away"
+    }
+]

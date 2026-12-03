@@ -1,0 +1,134 @@
+query_id,model,generated_plan
+1,qwen,"Travel Plan:
+Day 1:
+Current City: from Atlanta to Cincinnati
+Transportation: Flight Number: F2026883, from Atlanta to Cincinnati, Departure Time: 08:37, Arrival Time: 09:56
+Breakfast: Boomtown Biscuits & Whiskey, Cincinnati
+Attraction: Cincinnati Museum Center, Cincinnati; Fountain Square, Cincinnati
+Lunch: Pepp & Dolores, Cincinnati
+Dinner: Taste of Belgium - OTR, Cincinnati
+Accommodation: Carter #6, Two Bedroom Apartment near Xavier, Cincinnati
+Event: Gipsy Kings featuring Nicolas Reyes, 1000 Broadway St, Cincinnati
+Point of Interest List: Carter #6, Two Bedroom Apartment near Xavier, stay from 00:00 to 08:00, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away; Boomtown Biscuits & Whiskey, visit from 10:30 to 11:15, nearest transit: SYCAMORE ST & 12TH ST, 148m away; Cincinnati Museum Center, visit from 11:30 to 14:30, nearest transit: MUSEUM CENTER, 69m away; Pepp & Dolores, visit from 14:45 to 15:30, nearest transit: VINE ST & 15TH ST, 40m away; Fountain Square, visit from 16:00 to 19:00, nearest transit: 5TH ST & FOUNTAIN SQUARE, 54m away; Taste of Belgium - OTR, visit from 21:15 to 22:00, nearest transit: 12th & Vine Station, 37m away; Carter #6, Two Bedroom Apartment near Xavier, stay from 22:30 to 07:00, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away.
+
+Day 2:
+Current City: Cincinnati
+Transportation: -
+Breakfast: Sleepy Bee Cafe - Oakley, Cincinnati
+Attraction: Cincinnati Art Museum, Cincinnati; Spring Grove Cemetery & Arboretum, Cincinnati
+Lunch: Biagio's Bistro, Cincinnati
+Dinner: Five On Vine, Cincinnati
+Accommodation: Carter #6, Two Bedroom Apartment near Xavier, Cincinnati
+Event: -
+Point of Interest List: Carter #6, Two Bedroom Apartment near Xavier, stay from 07:00 to 08:30, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away; Sleepy Bee Cafe - Oakley, visit from 09:00 to 09:45, nearest transit: MADISON RD & GILMORE AVE, 60m away; Cincinnati Art Museum, visit from 10:00 to 12:45, nearest transit: ART MUSEUM DR & MT ADAMS DR, 195m away; Biagio's Bistro, visit from 13:00 to 13:45, nearest transit: LUDLOW AVE & TELFORD ST, 69m away; Spring Grove Cemetery & Arboretum, visit from 14:00 to 17:45, nearest transit: SPRING GROVE AVE & SPRING GROVE CEMETARY, 40m away; Five On Vine, visit from 18:30 to 19:15, nearest transit: WALNUT ST & 13TH ST, 135m away; Carter #6, Two Bedroom Apartment near Xavier, stay from 20:00 to 07:00, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away.
+
+Day 3:
+Current City: from Cincinnati to Atlanta
+Transportation: Flight Number: F2949155, from Cincinnati to Atlanta, Departure Time: 16:22, Arrival Time: 17:58
+Breakfast: Oriental Wok, Cincinnati
+Attraction: National Underground Railroad Freedom Center, Cincinnati; Findlay Market, Cincinnati
+Lunch: Moerlein Lager House, Cincinnati
+Dinner: -
+Accommodation: -
+Event: -
+Point of Interest List: Carter #6, Two Bedroom Apartment near Xavier, stay from 07:00 to 08:00, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away; Oriental Wok, visit from 08:00 to 08:45, nearest transit: MADISON RD & OBSERVATORY AVE, 197m away; National Underground Railroad Freedom Center, visit from 09:00 to 12:00, nearest transit: Riverfront Transit Center Stop, 103m away; Moerlein Lager House, visit from 12:15 to 13:00, nearest transit: THE BANKS Station, 2nd & Main, 255m away; Findlay Market, visit from 13:15 to 14:45, nearest transit: FINDLAY MARKET-ELM Station, Elm & Glass Alley, 68m away."
+2,qwen,"Travel Plan:
+
+Day 1:
+Current City: from Dallas to New York
+Transportation: Flight Number: F0179776, from Dallas to New York, Departure Time: 12:20, Arrival Time: 16:33
+Breakfast: -
+Attraction: -
+Lunch: -
+Dinner: Piccola Cucina Estiatorio, New York
+Accommodation: Serenity at the Heart of NYC l No Cleaning fee, New York
+Event: -
+Point of Interest List: Serenity at the Heart of NYC l No Cleaning fee, stay from 17:00 to 17:30, nearest transit: 8 AV/W 46 ST, 51m away; Piccola Cucina Estiatorio, visit from 19:00 to 20:00, nearest transit: 6 AV/BROOME ST, 119m away; Serenity at the Heart of NYC l No Cleaning fee, stay from 21:00 to 07:00, nearest transit: 8 AV/W 46 ST, 51m away.
+
+Day 2:
+Current City: New York
+Transportation: -
+Breakfast: Times Square Diner, New York
+Attraction: Times Square, New York; Top of the Rock, New York; Rockefeller Center, New York
+Lunch: Lillie's Victorian Establishment, New York
+Dinner: La Grande Boucherie, New York
+Accommodation: Serenity at the Heart of NYC l No Cleaning fee, New York
+Event: -
+Point of Interest List: Serenity at the Heart of NYC l No Cleaning fee, stay from 07:00 to 08:30, nearest transit: 8 AV/W 46 ST, 51m away; Times Square Diner, visit from 09:00 to 09:45, nearest transit: W 49 ST/8 AV, 51m away; Times Square, visit from 10:00 to 12:30, nearest transit: 7 AV/W 44 ST, 171m away; Lillie's Victorian Establishment, visit from 13:00 to 14:00, nearest transit: 8 AV/W 49 ST, 40m away; Top of the Rock, visit from 14:30 to 17:30, nearest transit: W 50 ST/AVENUE OF THE AMERICAS, 106m away; La Grande Boucherie, visit from 18:00 to 19:00, nearest transit: 7 AV/W 54 ST, 125m away; Rockefeller Center, visit from 19:30 to 22:30, nearest transit: W 49 ST/5 AV, 89m away; Serenity at the Heart of NYC l No Cleaning fee, stay from 23:00 to 07:00, nearest transit: 8 AV/W 46 ST, 51m away.
+
+Day 3:
+Current City: from New York to Dallas
+Transportation: Flight Number: F0275290, from New York to Dallas, Departure Time: 15:58, Arrival Time: 19:00
+Breakfast: Westway Diner, New York
+Attraction: Central Park, New York
+Lunch: Central Park Boathouse, New York
+Dinner: -
+Accommodation: -
+Event: -
+Point of Interest List: Serenity at the Heart of NYC l No Cleaning fee, stay from 07:00 to 08:00, nearest transit: 8 AV/W 46 ST, 51m away; Westway Diner, visit from 08:30 to 09:15, nearest transit: 9 AV/W 44 ST, 44m away; Central Park, visit from 09:30 to 13:15, nearest transit: 79 ST TRANSVERSE RD/CENTRAL PARK, 297m away; Central Park Boathouse, visit from 13:30 to 14:30, nearest transit: 5 AV/E 75 ST, 270m away."
+3,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Tucson to Everett  
+Transportation: Flight Number: F0510917, from Tucson to Everett, Departure Time: 14:06, Arrival Time: 17:19  
+Breakfast: -  
+Attraction: -  
+Lunch: -  
+Dinner: Ray's Drive In, Everett  
+Accommodation: Cozy room/hospital, EvCC, Naval, Everett  
+Event: -  
+Point of Interest List: Cozy room/hospital, EvCC, Naval, stay from 18:00 to 18:30, nearest transit: N BROADWAY & 7TH ST - NB, 388m away; Ray's Drive In, visit from 19:00 to 20:00, nearest transit: BROADWAY & 14TH ST - SB, 43m away; Cozy room/hospital, EvCC, Naval, stay from 21:00 to 07:00, nearest transit: N BROADWAY & 7TH ST - NB, 388m away.  
+
+Day 2:  
+Current City: Everett  
+Transportation: -  
+Breakfast: Wendy's Country Cafe, Everett  
+Attraction: Museum of Flight Restoration Center, Everett; Howarth Park, Everett; Schack Art Center, Everett  
+Lunch: Curries In Everett, Everett  
+Dinner: J Ramen and Sushi, Everett  
+Accommodation: Cozy room/hospital, EvCC, Naval, Everett  
+Event: -  
+Point of Interest List: Cozy room/hospital, EvCC, Naval, stay from 07:00 to 08:30, nearest transit: N BROADWAY & 7TH ST - NB, 388m away; Wendy's Country Cafe, visit from 09:00 to 09:45, nearest transit: EVERETT AVE & OAKES AVE - EB, 120m away; Museum of Flight Restoration Center, visit from 10:30 to 13:30, nearest transit: 100TH ST SW & 29TH AVE W - WB, 60m away; Curries In Everett, visit from 14:00 to 15:00, nearest transit: EVERGREEN WAY & 73RD - SB, 35m away; Howarth Park, visit from 15:30 to 18:00, nearest transit: W MUKILTEO BLVD & SEAHURST AVE - WB, 213m away; Schack Art Center, visit from 18:30 to 20:00, nearest transit: WALL ST & HOYT AVE - WB, 78m away; J Ramen and Sushi, visit from 20:30 to 21:30, nearest transit: W MARINE VIEW DR & CALIFORNIA ST - SB, 193m away; Cozy room/hospital, EvCC, Naval, stay from 22:00 to 07:00, nearest transit: N BROADWAY & 7TH ST - NB, 388m away.  
+
+Day 3:  
+Current City: from Everett to Tucson  
+Transportation: Flight Number: F1794147, from Everett to Tucson, Departure Time: 10:24, Arrival Time: 13:32  
+Breakfast: Wendy's Country Cafe, Everett  
+Attraction: -  
+Lunch: -  
+Dinner: -  
+Accommodation: -  
+Event: -  
+Point of Interest List: Cozy room/hospital, EvCC, Naval, stay from 07:00 to 08:00, nearest transit: N BROADWAY & 7TH ST - NB, 388m away; Wendy's Country Cafe, visit from 08:15 to 09:00, nearest transit: EVERETT AVE & OAKES AVE - EB, 120m away."
+4,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Sarasota to Atlanta  
+Transportation: Flight Number: F0302270, from Sarasota to Atlanta, Departure Time: 06:59, Arrival Time: 08:21  
+Breakfast: Atlanta Breakfast Club, Atlanta  
+Attraction: High Museum of Art, Atlanta; Ponce City Market, Atlanta  
+Lunch: Cafe Agora, Atlanta  
+Dinner: Aviva by Kameel, Atlanta  
+Accommodation: Tiny House Urban Farm Stay in Heart of Atlanta, Atlanta  
+Event: -  
+Point of Interest List: Tiny House Urban Farm Stay in Heart of Atlanta, stay from 09:00 to 09:30, nearest transit: GEORGIA AVE SE @ AMI ST SE, 268m away; Atlanta Breakfast Club, visit from 09:45 to 10:30, nearest transit: IVAN ALLEN JR BLVD NW @ LUCKIE ST, 43m away; High Museum of Art, visit from 11:00 to 14:00, nearest transit: PEACHTREE ST NE @ 16TH ST NE, 81m away; Cafe Agora, visit from 14:30 to 15:30, nearest transit: PEACHTREE ST @ PEACHTREE PL, 29m away; Ponce City Market, visit from 16:00 to 17:30, nearest transit: PONCE DE LEON AVE NE @ 675, 63m away; Aviva by Kameel, visit from 19:00 to 20:00, nearest transit: PEACHTREE ST @ ANDREW YOUNG INTL BLVD (PEACHTREE CTR STN), 52m away; Tiny House Urban Farm Stay in Heart of Atlanta, stay from 21:00 to 07:00, nearest transit: GEORGIA AVE SE @ AMI ST SE, 268m away.  
+
+Day 2:  
+Current City: Atlanta  
+Transportation: -  
+Breakfast: Home Grown, Atlanta  
+Attraction: Martin Luther King Jr. National Historic Site, Atlanta; Piedmont Park, Atlanta  
+Lunch: Buttermilk Kitchen, Atlanta  
+Dinner: Murphy's Restaurant, Atlanta  
+Accommodation: Tiny House Urban Farm Stay in Heart of Atlanta, Atlanta  
+Event: -  
+Point of Interest List: Tiny House Urban Farm Stay in Heart of Atlanta, stay from 07:00 to 08:30, nearest transit: GEORGIA AVE SE @ AMI ST SE, 268m away; Home Grown, visit from 09:00 to 09:45, nearest transit: MEMORIAL DR SE @ GIBSON ST SE, 49m away; Martin Luther King Jr. National Historic Site, visit from 10:30 to 13:30, nearest transit: BOULEVARD NE @ OLD WHEAT ST NE, 113m away; Buttermilk Kitchen, visit from 14:00 to 15:00, nearest transit: ROSWELL RD NE @ RICKENBACKER DR NE, 38m away; Piedmont Park, visit from 15:30 to 20:00, nearest transit: PIEDMONT AVE NE @ PRADO, 407m away; Murphy's Restaurant, visit from 20:30 to 21:30, nearest transit: VIRGINIA AVE NE @ TODD RD NE, 30m away; Tiny House Urban Farm Stay in Heart of Atlanta, stay from 22:00 to 07:00, nearest transit: GEORGIA AVE SE @ AMI ST SE, 268m away.  
+
+Day 3:  
+Current City: from Atlanta to Sarasota  
+Transportation: Flight Number: F3498283, from Atlanta to Sarasota, Departure Time: 20:14, Arrival Time: 21:38  
+Breakfast: Home Grown, Atlanta  
+Attraction: World of Coca-Cola, Atlanta; Fox Theatre, Atlanta  
+Lunch: Poor Calvin's, Atlanta  
+Dinner: Aviva by Kameel, Atlanta  
+Accommodation: -  
+Event: -  
+Point of Interest List: Tiny House Urban Farm Stay in Heart of Atlanta, stay from 07:00 to 08:30, nearest transit: GEORGIA AVE SE @ AMI ST SE, 268m away; Home Grown, visit from 09:00 to 09:45, nearest transit: MEMORIAL DR SE @ GIBSON ST SE, 49m away; World of Coca-Cola, visit from 10:30 to 13:30, nearest transit: IVAN ALLEN JR BLVD NW @ LOVEJOY ST, 250m away; Poor Calvin's, visit from 14:00 to 15:00, nearest transit: PEACHTREE ST @ RENAISSANCE PKWY NE, 283m away; Fox Theatre, visit from 15:30 to 18:00, nearest transit: PEACHTREE ST NE @ PONCE DE LEON AVE, 42m away; Aviva by Kameel, visit from 18:30 to 19:30, nearest transit: PEACHTREE ST @ ANDREW YOUNG INTL BLVD (PEACHTREE CTR STN), 52m away."

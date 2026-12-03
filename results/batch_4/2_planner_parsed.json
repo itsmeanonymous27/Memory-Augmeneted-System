@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Dallas to New York",
+        "transportation": "Flight Number: F0179776, from Dallas to New York, Departure Time: 12:20, Arrival Time: 16:33",
+        "breakfast": "-",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "Piccola Cucina Estiatorio, New York",
+        "accommodation": "Serenity at the Heart of NYC l No Cleaning fee, New York",
+        "event": "-",
+        "point_of_interest_list": "Serenity at the Heart of NYC l No Cleaning fee, stay from 17:00 to 17:30, nearest transit: 8 AV/W 46 ST, 51m away; Piccola Cucina Estiatorio, visit from 19:00 to 20:00, nearest transit: 6 AV/BROOME ST, 119m away; Serenity at the Heart of NYC l No Cleaning fee, stay from 21:00 to 07:00, nearest transit: 8 AV/W 46 ST, 51m away."
+    },
+    {
+        "days": 2,
+        "current_city": "New York",
+        "transportation": "-",
+        "breakfast": "Times Square Diner, New York",
+        "attraction": "Times Square, New York; Top of the Rock, New York; Rockefeller Center, New York",
+        "lunch": "Lillie's Victorian Establishment, New York",
+        "dinner": "La Grande Boucherie, New York",
+        "accommodation": "Serenity at the Heart of NYC l No Cleaning fee, New York",
+        "event": "-",
+        "point_of_interest_list": "Serenity at the Heart of NYC l No Cleaning fee, stay from 07:00 to 08:30, nearest transit: 8 AV/W 46 ST, 51m away; Times Square Diner, visit from 09:00 to 09:45, nearest transit: W 49 ST/8 AV, 51m away; Times Square, visit from 10:00 to 12:30, nearest transit: 7 AV/W 44 ST, 171m away; Lillie's Victorian Establishment, visit from 13:00 to 14:00, nearest transit: 8 AV/W 49 ST, 40m away; Top of the Rock, visit from 14:30 to 17:30, nearest transit: W 50 ST/AVENUE OF THE AMERICAS, 106m away; La Grande Boucherie, visit from 18:00 to 19:00, nearest transit: 7 AV/W 54 ST, 125m away; Rockefeller Center, visit from 19:30 to 22:30, nearest transit: W 49 ST/5 AV, 89m away; Serenity at the Heart of NYC l No Cleaning fee, stay from 23:00 to 07:00, nearest transit: 8 AV/W 46 ST, 51m away."
+    },
+    {
+        "days": 3,
+        "current_city": "from New York to Dallas",
+        "transportation": "Flight Number: F0275290, from New York to Dallas, Departure Time: 15:58, Arrival Time: 19:00",
+        "breakfast": "Westway Diner, New York",
+        "attraction": "Central Park, New York",
+        "lunch": "Central Park Boathouse, New York",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Serenity at the Heart of NYC l No Cleaning fee, stay from 07:00 to 08:00, nearest transit: 8 AV/W 46 ST, 51m away; Westway Diner, visit from 08:30 to 09:15, nearest transit: 9 AV/W 44 ST, 44m away; Central Park, visit from 09:30 to 13:15, nearest transit: 79 ST TRANSVERSE RD/CENTRAL PARK, 297m away; Central Park Boathouse, visit from 13:30 to 14:30, nearest transit: 5 AV/E 75 ST, 270m away."
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from New York to Reno",
+        "transportation": "Flight Number: F0818549, from New York to Reno, Departure Time: 19:38, Arrival Time: 22:50",
+        "breakfast": "-",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "Atlantis Steakhouse, Reno",
+        "accommodation": "Deluxe King @ Grand Sierra Resort., Reno",
+        "event": "-",
+        "point_of_interest_list": "Deluxe King @ Grand Sierra Resort., stay from 23:00 to 23:15, nearest transit: Grand Sierra Resort at Sportsbook, 135m away; Atlantis Steakhouse, visit from 23:15 to 23:50, nearest transit: S Virginia Street and W Peckham Lane, 118m away; Deluxe King @ Grand Sierra Resort., stay from 23:50 to 07:00, nearest transit: Grand Sierra Resort at Sportsbook, 135m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Reno",
+        "transportation": "-",
+        "breakfast": "Two Chicks Reno, Reno",
+        "attraction": "Virginia Lake Park, Reno; Rancho San Rafael Regional Park, Reno",
+        "lunch": "Bimini Steakhouse, Reno",
+        "dinner": "Roxy, Reno",
+        "accommodation": "Deluxe King @ Grand Sierra Resort., Reno",
+        "event": "Dragon Lights Reno",
+        "point_of_interest_list": "Deluxe King @ Grand Sierra Resort., stay from 07:00 to 08:00, nearest transit: Grand Sierra Resort at Sportsbook, 135m away; Two Chicks Reno, visit from 08:30 to 09:15, nearest transit: S Virginia Street and Thoma Street, 51m away; Virginia Lake Park, visit from 09:30 to 14:00, nearest transit: Lakeside Drive and Brinkby Avenue, 39m away; Bimini Steakhouse, visit from 14:30 to 15:30, nearest transit: South Virginia Street at Peppermill Casino, 176m away; Rancho San Rafael Regional Park, visit from 16:00 to 20:30, nearest transit: Lawlor Station, 214m away; Dragon Lights Reno, visit from 21:00 to 22:30, nearest transit: Lawlor Station, 214m away; Roxy, visit from 22:45 to 23:45, nearest transit: North Virginia Street and 5th Street, 168m away; Deluxe King @ Grand Sierra Resort., stay from 23:45 to 07:00, nearest transit: Grand Sierra Resort at Sportsbook, 135m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Reno to New York",
+        "transportation": "Flight Number: F3326744, from Reno to New York, Departure Time: 23:54, Arrival Time: 07:47",
+        "breakfast": "Peg's Glorified Ham n Eggs, Reno",
+        "attraction": "Animal Ark, Reno",
+        "lunch": "Bricks Restaurant & Wine Bar, Reno",
+        "dinner": "Lulou's Restaurant, Reno",
+        "accommodation": "-",
+        "event": "Nevada Wolfpack Mens Basketball vs. Sam Houston State",
+        "point_of_interest_list": "Deluxe King @ Grand Sierra Resort., stay from 07:00 to 08:00, nearest transit: Grand Sierra Resort at Sportsbook, 135m away; Peg's Glorified Ham n Eggs, visit from 08:30 to 09:15, nearest transit: Liberty Street Station, 93m away; Animal Ark, visit from 09:30 to 14:00, nearest transit: Echo Avenue and Mt Bismark Street, 14383m away; Bricks Restaurant & Wine Bar, visit from 14:30 to 15:30, nearest transit: Regency Way Station, 81m away; Nevada Wolfpack Mens Basketball vs. Sam Houston State, visit from 19:00 to 21:00, nearest transit: N Virginia Street at Planetarium, 386m away; Lulou's Restaurant, visit from 21:30 to 22:30, nearest transit: S Virginia Street and Mt Rose Street, 96m away"
+    }
+]

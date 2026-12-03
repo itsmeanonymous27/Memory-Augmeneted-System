@@ -1,0 +1,74 @@
+[
+  {
+    "id": "c7c7e91f-d104-4d79-92a8-6ed69ad0d51b",
+    "content": "User: U4 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Economical Traveler; Location Preference: Mountains User_Text: Plan a 3-day trip for 2 people from Atlanta to Cincinnati from November 2nd to November 4th, 2024, with a budget of $1,050. Accommodations should follow house rules that allow children under 10. context: A request to plan an economical 3-day cultural exploration trip from Atlanta to Cincinnati for two people with specific accommodation constraints. keywords: Cincinnati, Atlanta, 3-day trip, budget $1,050, house rules, children under 10 tags: travel planning, budget travel, cultural tourism",
+    "metadata": {
+      "links": "[\"e10afe43-789b-4a94-9ee0-109e03018c5e\", \"996c09ed-0d20-4faf-b2bb-236ea3727c6f\", \"cf4044e2-2f1f-45ef-8d25-6c87c277db0a\"]",
+      "retrieval_count": "0",
+      "tags": "[\"travel planning\", \"budget travel\", \"cultural tourism\"]",
+      "timestamp": "2026-11-25 16:58:27",
+      "id": "c7c7e91f-d104-4d79-92a8-6ed69ad0d51b",
+      "category": "Uncategorized",
+      "keywords": "[\"Cincinnati\", \"Atlanta\", \"3-day trip\", \"budget $1,050\", \"house rules\", \"children under 10\"]",
+      "content": "User: U4 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Economical Traveler; Location Preference: Mountains User_Text: Plan a 3-day trip for 2 people from Atlanta to Cincinnati from November 2nd to November 4th, 2024, with a budget of $1,050. Accommodations should follow house rules that allow children under 10.",
+      "evolution_history": "[]",
+      "context": "A request to plan an economical 3-day cultural exploration trip from Atlanta to Cincinnati for two people with specific accommodation constraints.",
+      "last_accessed": "202611251658",
+      "enhanced_content": "User: U4 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Economical Traveler; Location Preference: Mountains User_Text: Plan a 3-day trip for 2 people from Atlanta to Cincinnati from November 2nd to November 4th, 2024, with a budget of $1,050. Accommodations should follow house rules that allow children under 10. context: A request to plan an economical 3-day cultural exploration trip from Atlanta to Cincinnati for two people with specific accommodation constraints. keywords: Cincinnati, Atlanta, 3-day trip, budget $1,050, house rules, children under 10 tags: travel planning, budget travel, cultural tourism"
+    }
+  },
+  {
+    "id": "e10afe43-789b-4a94-9ee0-109e03018c5e",
+    "content": "User: U4 User_Text: Plan a 3-day trip for 2 people from Dallas to New York from November 3rd to November 5th, 2024, with a budget of $2,550. Accommodations should be an entire home, and the itinerary should include visits to sights and landmarks. Avoid accommodations that allow parties. context: A 3-day travel itinerary for two people from Dallas to New York with specific budget, accommodation, and activity constraints. keywords: Dallas to New York, 3-day trip, budget $2,550, entire home accommodation, sights and landmarks, no parties tags: travel, itinerary planning, budget travel, accommodation preferences, travel planning, cultural tourism",
+    "metadata": {
+      "timestamp": "2026-11-25 17:00:56",
+      "last_accessed": "202611251700",
+      "content": "User: U4 User_Text: Plan a 3-day trip for 2 people from Dallas to New York from November 3rd to November 5th, 2024, with a budget of $2,550. Accommodations should be an entire home, and the itinerary should include visits to sights and landmarks. Avoid accommodations that allow parties.",
+      "keywords": "[\"Dallas to New York\", \"3-day trip\", \"budget $2,550\", \"entire home accommodation\", \"sights and landmarks\", \"no parties\"]",
+      "evolution_history": "[{\"timestamp\": \"202611251700\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"c7c7e91f-d104-4d79-92a8-6ed69ad0d51b\"]}]",
+      "retrieval_count": "0",
+      "category": "Uncategorized",
+      "links": "[\"c7c7e91f-d104-4d79-92a8-6ed69ad0d51b\", \"996c09ed-0d20-4faf-b2bb-236ea3727c6f\", \"cf4044e2-2f1f-45ef-8d25-6c87c277db0a\"]",
+      "tags": "[\"travel\", \"itinerary planning\", \"budget travel\", \"accommodation preferences\", \"travel planning\", \"cultural tourism\"]",
+      "id": "e10afe43-789b-4a94-9ee0-109e03018c5e",
+      "enhanced_content": "User: U4 User_Text: Plan a 3-day trip for 2 people from Dallas to New York from November 3rd to November 5th, 2024, with a budget of $2,550. Accommodations should be an entire home, and the itinerary should include visits to sights and landmarks. Avoid accommodations that allow parties. context: A 3-day travel itinerary for two people from Dallas to New York with specific budget, accommodation, and activity constraints. keywords: Dallas to New York, 3-day trip, budget $2,550, entire home accommodation, sights and landmarks, no parties tags: travel, itinerary planning, budget travel, accommodation preferences, travel planning, cultural tourism",
+      "context": "A 3-day travel itinerary for two people from Dallas to New York with specific budget, accommodation, and activity constraints."
+    }
+  },
+  {
+    "id": "996c09ed-0d20-4faf-b2bb-236ea3727c6f",
+    "content": "User: U4 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Economical Traveler; Location Preference: Mountains User_Text: Plan a 3-day trip for 2 people from Tucson to Everett from November 9th to November 11th, 2024, with a budget of $1,950. Accommodations should include a private room, and the trip should avoid self-driving transportation. Include visits to museums. Note that children under 10 are restricted by house rules. context: A laidback traveler planning an economical 3-day mountain adventure trip from Tucson to Everett with museum visits and no self-driving, within a $1,950 budget for two people. keywords: Tucson to Everett, 3-day trip, budget $1,950, museums, no self-driving, private room, November 2024 tags: travel, itinerary planning, budget travel, mountain destinations, cultural activities, mountain travel, museum visits, no self-driving, laidback traveler",
+    "metadata": {
+      "id": "996c09ed-0d20-4faf-b2bb-236ea3727c6f",
+      "retrieval_count": "0",
+      "timestamp": "2026-11-25 17:03:17",
+      "context": "A laidback traveler planning an economical 3-day mountain adventure trip from Tucson to Everett with museum visits and no self-driving, within a $1,950 budget for two people.",
+      "category": "Uncategorized",
+      "content": "User: U4 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Economical Traveler; Location Preference: Mountains User_Text: Plan a 3-day trip for 2 people from Tucson to Everett from November 9th to November 11th, 2024, with a budget of $1,950. Accommodations should include a private room, and the trip should avoid self-driving transportation. Include visits to museums. Note that children under 10 are restricted by house rules.",
+      "links": "[\"e10afe43-789b-4a94-9ee0-109e03018c5e\", \"c7c7e91f-d104-4d79-92a8-6ed69ad0d51b\", \"cf4044e2-2f1f-45ef-8d25-6c87c277db0a\"]",
+      "last_accessed": "202611251703",
+      "tags": "[\"travel\", \"itinerary planning\", \"budget travel\", \"mountain destinations\", \"cultural activities\", \"mountain travel\", \"museum visits\", \"no self-driving\", \"laidback traveler\"]",
+      "enhanced_content": "User: U4 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Economical Traveler; Location Preference: Mountains User_Text: Plan a 3-day trip for 2 people from Tucson to Everett from November 9th to November 11th, 2024, with a budget of $1,950. Accommodations should include a private room, and the trip should avoid self-driving transportation. Include visits to museums. Note that children under 10 are restricted by house rules. context: A laidback traveler planning an economical 3-day mountain adventure trip from Tucson to Everett with museum visits and no self-driving, within a $1,950 budget for two people. keywords: Tucson to Everett, 3-day trip, budget $1,950, museums, no self-driving, private room, November 2024 tags: travel, itinerary planning, budget travel, mountain destinations, cultural activities, mountain travel, museum visits, no self-driving, laidback traveler",
+      "evolution_history": "[{\"timestamp\": \"202611251703\", \"actions\": [\"strengthen\", \"update_neighbor\"], \"connected_memory_ids\": [\"e10afe43-789b-4a94-9ee0-109e03018c5e\", \"c7c7e91f-d104-4d79-92a8-6ed69ad0d51b\"]}]",
+      "keywords": "[\"Tucson to Everett\", \"3-day trip\", \"budget $1,950\", \"museums\", \"no self-driving\", \"private room\", \"November 2024\"]"
+    }
+  },
+  {
+    "id": "cf4044e2-2f1f-45ef-8d25-6c87c277db0a",
+    "content": "User: U4 User_Text: Plan a 3-day trip for 1 person from Sarasota to Atlanta from November 13th to November 15th, 2024, with a budget of $1,350. context: A request to plan a 3-day trip from Sarasota to Atlanta in November 2024 within a $1,350 budget for one person. keywords: Sarasota, Atlanta, November 2024, budget travel, 3-day itinerary tags: travel, itinerary planning, budget management, solo travel, Sarasota to Atlanta, November 2024",
+    "metadata": {
+      "id": "cf4044e2-2f1f-45ef-8d25-6c87c277db0a",
+      "tags": "[\"travel\", \"itinerary planning\", \"budget management\", \"solo travel\", \"Sarasota to Atlanta\", \"November 2024\"]",
+      "keywords": "[\"Sarasota\", \"Atlanta\", \"November 2024\", \"budget travel\", \"3-day itinerary\"]",
+      "links": "[\"e10afe43-789b-4a94-9ee0-109e03018c5e\", \"c7c7e91f-d104-4d79-92a8-6ed69ad0d51b\", \"996c09ed-0d20-4faf-b2bb-236ea3727c6f\"]",
+      "enhanced_content": "User: U4 User_Text: Plan a 3-day trip for 1 person from Sarasota to Atlanta from November 13th to November 15th, 2024, with a budget of $1,350. context: A request to plan a 3-day trip from Sarasota to Atlanta in November 2024 within a $1,350 budget for one person. keywords: Sarasota, Atlanta, November 2024, budget travel, 3-day itinerary tags: travel, itinerary planning, budget management, solo travel, Sarasota to Atlanta, November 2024",
+      "category": "Uncategorized",
+      "content": "User: U4 User_Text: Plan a 3-day trip for 1 person from Sarasota to Atlanta from November 13th to November 15th, 2024, with a budget of $1,350.",
+      "evolution_history": "[{\"timestamp\": \"202611251705\", \"actions\": [\"strengthen\", \"update_neighbor\"], \"connected_memory_ids\": [\"e10afe43-789b-4a94-9ee0-109e03018c5e\", \"c7c7e91f-d104-4d79-92a8-6ed69ad0d51b\", \"996c09ed-0d20-4faf-b2bb-236ea3727c6f\"]}]",
+      "retrieval_count": "0",
+      "last_accessed": "202611251705",
+      "timestamp": "2026-11-25 17:05:31",
+      "context": "A request to plan a 3-day trip from Sarasota to Atlanta in November 2024 within a $1,350 budget for one person."
+    }
+  }
+]

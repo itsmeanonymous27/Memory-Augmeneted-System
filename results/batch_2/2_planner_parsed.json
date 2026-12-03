@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Dallas to Cleveland",
+        "transportation": "Flight Number: F0217840, from Dallas to Cleveland, Departure Time: 09:03, Arrival Time: 12:40",
+        "breakfast": "-",
+        "attraction": "West Side Market, Cleveland",
+        "lunch": "Momocho, Cleveland",
+        "dinner": "EDWINS Restaurant, Cleveland",
+        "accommodation": "DT Playhouse Sq Loft | Parking | Comfy Mattress, Cleveland",
+        "event": "-",
+        "point_of_interest_list": "DT Playhouse Sq Loft | Parking | Comfy Mattress, stay from 13:00 to 13:30, nearest transit: EUCLID AV & E 19TH ST STATION, 27m away; Momocho, visit from 13:45 to 14:45, nearest transit: LORAIN AV & W 32ND ST, 232m away; West Side Market, visit from 15:15 to 17:30, nearest transit: W 25TH ST & LORAIN AV STOP #1, 54m away; EDWINS Restaurant, visit from 18:00 to 19:00, nearest transit: SHAKER SQUARE STATION, 41m away; DT Playhouse Sq Loft | Parking | Comfy Mattress, stay from 19:30 to 07:00, nearest transit: EUCLID AV & E 19TH ST STATION, 27m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Cleveland",
+        "transportation": "-",
+        "breakfast": "Lucky's Cafe, Cleveland",
+        "attraction": "Old Arcade, Cleveland; JACK Cleveland Casino, Cleveland",
+        "lunch": "The Burnham Restaurant, Cleveland",
+        "dinner": "Agave & Rye Cleveland, Cleveland",
+        "accommodation": "DT Playhouse Sq Loft | Parking | Comfy Mattress, Cleveland",
+        "event": "-",
+        "point_of_interest_list": "DT Playhouse Sq Loft | Parking | Comfy Mattress, stay from 07:00 to 08:00, nearest transit: EUCLID AV & E 19TH ST STATION, 27m away; Lucky's Cafe, visit from 08:15 to 09:15, nearest transit: STARKWEATHER AV & PROFESSOR AV, 58m away; Old Arcade, visit from 09:45 to 12:00, nearest transit: EUCLID AV & E 6TH ST STATION, 109m away; The Burnham Restaurant, visit from 12:30 to 13:30, nearest transit: ONTARIO ST & LAKESIDE AV, 58m away; JACK Cleveland Casino, visit from 14:00 to 16:00, nearest transit: ONTARIO ST & EUCLID AV, 9m away; Agave & Rye Cleveland, visit from 17:00 to 18:00, nearest transit: W 6TH ST & ST. CLAIR, 39m away; DT Playhouse Sq Loft | Parking | Comfy Mattress, stay from 18:30 to 07:00, nearest transit: EUCLID AV & E 19TH ST STATION, 27m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Cleveland to Dallas",
+        "transportation": "Flight Number: F0767922, from Cleveland to Dallas, Departure Time: 16:59, Arrival Time: 18:39",
+        "breakfast": "Grumpy's Cafe, Cleveland",
+        "attraction": "Rock & Roll Hall of Fame, Cleveland",
+        "lunch": "Bar 32, Cleveland",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "DT Playhouse Sq Loft | Parking | Comfy Mattress, stay from 07:00 to 07:45, nearest transit: EUCLID AV & E 19TH ST STATION, 27m away; Grumpy's Cafe, visit from 08:00 to 09:00, nearest transit: PROFESSOR AV & COLLEGE AV, 629m away; Rock & Roll Hall of Fame, visit from 09:30 to 12:30, nearest transit: E 9TH ST & SHOREWAY EB ON-RAMP, 218m away; Bar 32, visit from 13:00 to 14:00, nearest transit: LAKESIDE AV & W MALL DR, 44m away"
+    }
+]

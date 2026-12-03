@@ -1,0 +1,686 @@
+query_id,model,generated_plan
+1,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Indianapolis to Huntsville  
+Transportation: Self-driving, from Indianapolis to Huntsville, Departure Time: 07:00, Arrival Time: 14:32  
+Breakfast: -  
+Attraction: U.S. Space and Rocket Center, Huntsville  
+Lunch: Nick's Ristorante, Huntsville  
+Dinner: Phil Sandoval's, Huntsville  
+Accommodation: Stage 1 - A Rocket City Retreat, Huntsville  
+Event: -  
+Point of Interest List: Stage 1 - A Rocket City Retreat, stay from 14:32 to 15:00, nearest transit: Andrew Jackson at Dollar General, 1076m away; Nick's Ristorante, visit from 15:00 to 16:00, nearest transit: Weatherly at Bailey Cove SB, 74m away; U.S. Space and Rocket Center, visit from 16:30 to 18:45, nearest transit: Space and Rocket Center, 175m away; Phil Sandoval's, visit from 19:30 to 21:00, nearest transit: Target Shopping Center, 151m away; Stage 1 - A Rocket City Retreat, stay from 21:30 to 07:00, nearest transit: Andrew Jackson at Dollar General, 1076m away.  
+
+Day 2:  
+Current City: Huntsville  
+Transportation: -  
+Breakfast: Metro Diner, Huntsville  
+Attraction: Twickenham, Huntsville; Harrison Brothers Hardware, Huntsville; Burritt on the Mountain, Huntsville  
+Lunch: The Boot Pizzeria, Huntsville  
+Dinner: Four Leaves Asian Restaurant, Huntsville  
+Accommodation: Stage 1 - A Rocket City Retreat, Huntsville  
+Event: -  
+Point of Interest List: Stage 1 - A Rocket City Retreat, stay from 07:00 to 08:00, nearest transit: Andrew Jackson at Dollar General, 1076m away; Metro Diner, visit from 08:00 to 08:45, nearest transit: Balmoral Dr at Apartments SB, 92m away; Twickenham, visit from 09:30 to 12:00, nearest transit: Gallatin St at Lowe Ave, 728m away; The Boot Pizzeria, visit from 12:30 to 13:30, nearest transit: Meadowbrook on Memorial Pkwy SB, 756m away; Harrison Brothers Hardware, visit from 14:00 to 15:30, nearest transit: Russell Erskine Apartments, 275m away; Burritt on the Mountain, visit from 16:00 to 19:00, nearest transit: Whitesburg Dr at Central Ave NB, 3246m away; Four Leaves Asian Restaurant, visit from 19:30 to 21:00, nearest transit: Walmart - University Dr, 3286m away; Stage 1 - A Rocket City Retreat, stay from 21:30 to 07:00, nearest transit: Andrew Jackson at Dollar General, 1076m away.  
+
+Day 3:  
+Current City: from Huntsville to Indianapolis  
+Transportation: Self-driving, from Huntsville to Indianapolis, Departure Time: 19:00, Arrival Time: 02:31  
+Breakfast: City Cafe Diner, Huntsville  
+Attraction: Huntsville Depot Museum, Huntsville  
+Lunch: Pane E Vino, Huntsville  
+Dinner: Rosie's Cantina, Huntsville  
+Accommodation: -  
+Event: -  
+Point of Interest List: Stage 1 - A Rocket City Retreat, stay from 07:00 to 07:30, nearest transit: Andrew Jackson at Dollar General, 1076m away; City Cafe Diner, visit from 07:30 to 08:15, nearest transit: Drake Ave Academy Sports, 136m away; Huntsville Depot Museum, visit from 09:00 to 12:00, nearest transit: Church at Dallas (Old Depot), 111m away; Pane E Vino, visit from 12:30 to 13:15, nearest transit: Huntsville Museum of Art SB, 46m away; Rosie's Cantina, visit from 17:00 to 18:30, nearest transit: Walmart - University Dr, 303m away."
+2,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Washington to Savannah  
+Transportation: Self-driving, from Washington to Savannah, Departure Time: 06:00, Arrival Time: 16:41  
+Breakfast: -  
+Attraction: -  
+Lunch: -  
+Dinner: Mrs. Wilkes Dining Room, Savannah  
+Accommodation: Suite Liberty, Elegant | Refined | By Chippewa, Savannah  
+Event: -  
+Point of Interest List: Suite Liberty, Elegant | Refined | By Chippewa, stay from 17:00 to 17:30, nearest transit: DRAYTON & LIBERTY, 98m away; Mrs. Wilkes Dining Room, visit from 18:30 to 20:00, nearest transit: WHITAKER & JONES SB, 37m away; Suite Liberty, Elegant | Refined | By Chippewa, stay from 21:00 to 07:00, nearest transit: DRAYTON & LIBERTY, 98m away.  
+
+Day 2:  
+Current City: Savannah  
+Transportation: -  
+Breakfast: Goose Feathers Cafe & Bakery, Savannah  
+Attraction: Forsyth Park, Savannah; SCADstory, Savannah  
+Lunch: The Collins Quarter, Savannah  
+Dinner: 17 Hundred 90 Restaurant, Savannah  
+Accommodation: Suite Liberty, Elegant | Refined | By Chippewa, Savannah  
+Event: -  
+Point of Interest List: Suite Liberty, Elegant | Refined | By Chippewa, stay from 07:00 to 08:00, nearest transit: DRAYTON & LIBERTY, 98m away; Goose Feathers Cafe & Bakery, visit from 08:30 to 09:30, nearest transit: CONGRESS & JEFFERSON, 51m away; Forsyth Park, visit from 10:00 to 14:30, nearest transit: DRAYTON & GWINNETT, 120m away; The Collins Quarter, visit from 15:00 to 16:00, nearest transit: OGLETHORPE & BULL WB, 19m away; SCADstory, visit from 16:30 to 19:30, nearest transit: DRAYTON & CHARLTON, 101m away; 17 Hundred 90 Restaurant, visit from 20:00 to 21:00, nearest transit: OGLETHORPE & ABERCORN WB, 150m away; Suite Liberty, Elegant | Refined | By Chippewa, stay from 21:30 to 07:00, nearest transit: DRAYTON & LIBERTY, 98m away.  
+
+Day 3:  
+Current City: from Savannah to Washington  
+Transportation: Self-driving, from Savannah to Washington, Departure Time: 11:30, Arrival Time: 22:11  
+Breakfast: Vinnie Van Go-Go's, Savannah  
+Attraction: Chippewa Square, Savannah  
+Lunch: -  
+Dinner: -  
+Accommodation: -  
+Event: -  
+Point of Interest List: Suite Liberty, Elegant | Refined | By Chippewa, stay from 07:00 to 08:00, nearest transit: DRAYTON & LIBERTY, 98m away; Vinnie Van Go-Go's, visit from 08:30 to 09:30, nearest transit: CONGRESS & JEFFERSON, 134m away; Chippewa Square, visit from 10:00 to 11:00, nearest transit: WHITAKER & HULL, 118m away."
+3,qwen,"Travel Plan:
+
+Day 1:
+Current City: from Chicago to Long Beach
+Transportation: Flight Number: F0698347, from Chicago to Long Beach, Departure Time: 09:01, Arrival Time: 11:26
+Breakfast: -
+Attraction: -
+Lunch: Long Beach Cafe, Long Beach
+Dinner: 555 East American Steakhouse, Long Beach
+Accommodation: Modern Ocean Studio w Balcony/5 min to beach, Long Beach
+Event: -
+Point of Interest List: Modern Ocean Studio w Balcony/5 min to beach, stay from 12:00 to 12:30, nearest transit: Nevada Ave, 3979160.67m away; Long Beach Cafe, visit from 12:30 to 13:30, nearest transit: Nevada Ave, 3924384.10m away; 555 East American Steakhouse, visit from 19:00 to 20:00, nearest transit: Nevada Ave, 3979102.06m away; Modern Ocean Studio w Balcony/5 min to beach, stay from 21:00 to 07:00, nearest transit: Nevada Ave, 3979160.67m away.
+
+Day 2:
+Current City: Long Beach
+Transportation: -
+Breakfast: Dylan's Cottage Bakery & Delicatessen, Long Beach
+Attraction: Long Beach, Long Beach
+Lunch: Frankies At The Beach and Rye Rugby Club, Long Beach
+Dinner: L'Opera Ristorante, Long Beach
+Accommodation: Modern Ocean Studio w Balcony/5 min to beach, Long Beach
+Event: -
+Point of Interest List: Modern Ocean Studio w Balcony/5 min to beach, stay from 07:00 to 08:00, nearest transit: Nevada Ave, 3979160.67m away; Dylan's Cottage Bakery & Delicatessen, visit from 08:00 to 09:00, nearest transit: Nevada Ave, 4054635.26m away; Long Beach, visit from 09:30 to 13:45, nearest transit: Nevada Ave, 4055419.43m away; Frankies At The Beach and Rye Rugby Club, visit from 14:00 to 15:00, nearest transit: Mineola Ave & Lido Blvd, 5648215.25m away; L'Opera Ristorante, visit from 19:00 to 20:00, nearest transit: Nevada Ave, 3979601.36m away; Modern Ocean Studio w Balcony/5 min to beach, stay from 21:00 to 07:00, nearest transit: Nevada Ave, 3979160.67m away.
+
+Day 3:
+Current City: from Long Beach to Chicago
+Transportation: Flight Number: F1589641, from Long Beach to Chicago, Departure Time: 13:06, Arrival Time: 18:53
+Breakfast: Long Beach Dairy Maid, Long Beach
+Attraction: -
+Lunch: George's Greek Cafe, Long Beach
+Dinner: -
+Accommodation: -
+Event: -
+Point of Interest List: Modern Ocean Studio w Balcony/5 min to beach, stay from 07:00 to 08:00, nearest transit: Nevada Ave, 3979160.67m away; Long Beach Dairy Maid, visit from 08:00 to 09:00, nearest transit: Mineola Ave & Lido Blvd, 334035.46m away; George's Greek Cafe, visit from 09:30 to 10:30, nearest transit: Nevada Ave, 3979581.95m away."
+4,qwen,"Travel Plan:
+
+Day 1:
+Current City: from Albany to Nashville
+Transportation: Flight Number: F2564746, from Albany to Nashville, Departure Time: 11:10, Arrival Time: 12:20
+Breakfast: Gannons Nashville, Nashville
+Attraction: Country Music Hall of Fame and Museum, Nashville
+Lunch: The Southern Steak & Oyster, Nashville
+Dinner: Ole Red, Nashville
+Accommodation: 12 South Original - Restored craftsman from 1905!, Nashville
+Event: Mondo Cozmo with Special Guest Jane Leo
+Point of Interest List: 12 South Original - Restored craftsman from 1905!, stay from 12:30 to 13:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; Gannons Nashville, visit from 13:15 to 14:00, nearest transit: 4TH AVE N & CHURCH ST SB, 35.96m away; Country Music Hall of Fame and Museum, visit from 14:15 to 17:15, nearest transit: CONVENTION CENTER STATION OUTBOUND, 106.41m away; The Southern Steak & Oyster, visit from 17:30 to 18:30, nearest transit: CONVENTION CENTER STATION OUTBOUND, 153.98m away; Ole Red, visit from 19:00 to 20:00, nearest transit: BROADWAY AVE & 3RD AVE WB, 17.30m away; 12 South Original - Restored craftsman from 1905!, stay from 20:30 to 07:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away.
+
+Day 2:
+Current City: Nashville
+Transportation: -
+Breakfast: The Farm House, Nashville
+Attraction: Belmont Mansion, Nashville; Nashville Parthenon, Nashville
+Lunch: The Mockingbird, Nashville
+Dinner: Central Bar + Kitchen, Nashville
+Accommodation: 12 South Original - Restored craftsman from 1905!, Nashville
+Event: The Deslondes with Special Guest Sabine McCalla
+Point of Interest List: 12 South Original - Restored craftsman from 1905!, stay from 07:00 to 07:45, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; The Farm House, visit from 08:00 to 08:45, nearest transit: CONVENTION CENTER STATION OUTBOUND, 114.93m away; Belmont Mansion, visit from 09:00 to 12:45, nearest transit: WEDGEWOOD AVE & 16TH AVE EB, 92.02m away; The Mockingbird, visit from 13:00 to 14:00, nearest transit: BROADWAY AVE & 12TH AVE N WB, 130.11m away; Nashville Parthenon, visit from 14:15 to 17:15, nearest transit: 28TH AVE & PARK PLZ NB, 409.28m away; Central Bar + Kitchen, visit from 18:00 to 19:00, nearest transit: WEST END AVE & 25TH AVE S EB, 184.06m away; 12 South Original - Restored craftsman from 1905!, stay from 19:30 to 07:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away.
+
+Day 3:
+Current City: from Nashville to Albany
+Transportation: Flight Number: F1348960, from Nashville to Albany, Departure Time: 12:31, Arrival Time: 15:32
+Breakfast: Ole Red, Nashville
+Attraction: Ryman Auditorium, Nashville
+Lunch: -
+Dinner: -
+Accommodation: -
+Event: Three Dog Night
+Point of Interest List: 12 South Original - Restored craftsman from 1905!, stay from 07:00 to 07:30, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; Ole Red, visit from 07:45 to 08:30, nearest transit: BROADWAY AVE & 3RD AVE WB, 17.30m away; Ryman Auditorium, visit from 08:45 to 11:30, nearest transit: 5TH AVE N & COMMERCE ST NB, 76.95m away."
+5,qwen,"Travel Plan:
+
+Day 1:
+Current City: from Dallas to Key West
+Transportation: Flight Number: F1918577, from Dallas to Key West, Departure Time: 12:22, Arrival Time: 16:01
+Breakfast: -
+Attraction: Mallory Square, Key West
+Lunch: -
+Dinner: Kaya island Eats, Key West
+Accommodation: Poolside Truman Annex 2 Bed | Conch Life Condo, Key West
+Event: -
+Point of Interest List: Poolside Truman Annex 2 Bed | Conch Life Condo, stay from 16:15 to 16:45, nearest transit: Truman Waterfront Park- Water Park Area, 131m away; Mallory Square, visit from 17:00 to 18:45, nearest transit: Whitehead & Greene St., 236m away; Kaya island Eats, visit from 19:30 to 20:30, nearest transit: Petronia & Whitehead, 179m away; Poolside Truman Annex 2 Bed | Conch Life Condo, stay from 21:00 to 07:00, nearest transit: Truman Waterfront Park- Water Park Area, 131m away.
+
+Day 2:
+Current City: Key West
+Transportation: -
+Breakfast: Key West Cuban Coffee Shop, Key West
+Attraction: Key West Butterfly and Nature Conservatory, Key West; The Ernest Hemingway Home and Museum, Key West
+Lunch: The Flaming Buoy Filet Co., Key West
+Dinner: A&B Lobster House, Key West
+Accommodation: Poolside Truman Annex 2 Bed | Conch Life Condo, Key West
+Event: -
+Point of Interest List: Poolside Truman Annex 2 Bed | Conch Life Condo, stay from 07:00 to 08:00, nearest transit: Truman Waterfront Park- Water Park Area, 131m away; Key West Cuban Coffee Shop, visit from 08:30 to 09:15, nearest transit: Truman & Simonton, 47m away; Key West Butterfly and Nature Conservatory, visit from 09:30 to 14:00, nearest transit: United & Duval St., 78m away; The Flaming Buoy Filet Co., visit from 14:30 to 15:30, nearest transit: Whitehead & Eaton, 111m away; The Ernest Hemingway Home and Museum, visit from 16:00 to 19:00, nearest transit: Whitehead & Truman, 116m away; A&B Lobster House, visit from 19:30 to 21:00, nearest transit: Simonton & Dey St., 249m away; Poolside Truman Annex 2 Bed | Conch Life Condo, stay from 21:30 to 07:00, nearest transit: Truman Waterfront Park- Water Park Area, 131m away.
+
+Day 3:
+Current City: from Key West to Dallas
+Transportation: Flight Number: F1918307, from Key West to Dallas, Departure Time: 15:50, Arrival Time: 17:45
+Breakfast: The Breakfast Club, Too, Key West
+Attraction: Florida Keys Eco-Discovery Center, Key West
+Lunch: El Siboney Restaurant, Key West
+Dinner: -
+Accommodation: -
+Event: -
+Point of Interest List: Poolside Truman Annex 2 Bed | Conch Life Condo, stay from 07:00 to 07:30, nearest transit: Truman Waterfront Park- Water Park Area, 131m away; The Breakfast Club, Too, visit from 07:45 to 08:45, nearest transit: Simonton & Dey St., 85m away; Florida Keys Eco-Discovery Center, visit from 09:00 to 12:15, nearest transit: Truman Waterfront Park- Water Park Area, 161m away; El Siboney Restaurant, visit from 12:45 to 13:45, nearest transit: South Street & Reynolds, 249m away."
+6,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Dallas to Cleveland  
+Transportation: Flight Number: F0217840, from Dallas to Cleveland, Departure Time: 09:03, Arrival Time: 12:40  
+Breakfast: -  
+Attraction: West Side Market, Cleveland; JACK Cleveland Casino, Cleveland  
+Lunch: Lucky's Cafe, Cleveland  
+Dinner: Momocho, Cleveland  
+Accommodation: DT Playhouse Sq Loft | Parking | Comfy Mattress, Cleveland  
+Event: -  
+Point of Interest List: DT Playhouse Sq Loft | Parking | Comfy Mattress, stay from 13:00 to 13:30, nearest transit: EUCLID AV & E 19TH ST STATION, 27m away; Lucky's Cafe, visit from 13:45 to 14:45, nearest transit: STARKWEATHER AV & PROFESSOR AV, 58m away; West Side Market, visit from 15:15 to 17:30, nearest transit: W 25TH ST & LORAIN AV STOP #1, 54m away; JACK Cleveland Casino, visit from 18:00 to 20:00, nearest transit: ONTARIO ST & EUCLID AV, 9m away; Momocho, visit from 20:15 to 21:15, nearest transit: LORAIN AV & W 32ND ST, 232m away; DT Playhouse Sq Loft | Parking | Comfy Mattress, stay from 21:30 to 07:00, nearest transit: EUCLID AV & E 19TH ST STATION, 27m away.  
+
+Day 2:  
+Current City: Cleveland  
+Transportation: -  
+Breakfast: Grumpy's Cafe, Cleveland  
+Attraction: Rock & Roll Hall of Fame, Cleveland; Old Arcade, Cleveland; PlayhouseSquare, Cleveland  
+Lunch: EDWINS Restaurant, Cleveland  
+Dinner: The Burnham Restaurant, Cleveland  
+Accommodation: DT Playhouse Sq Loft | Parking | Comfy Mattress, Cleveland  
+Event: -  
+Point of Interest List: DT Playhouse Sq Loft | Parking | Comfy Mattress, stay from 07:00 to 08:30, nearest transit: EUCLID AV & E 19TH ST STATION, 27m away; Grumpy's Cafe, visit from 09:00 to 09:45, nearest transit: PROFESSOR AV & COLLEGE AV, 629m away; Rock & Roll Hall of Fame, visit from 10:30 to 13:30, nearest transit: E 9TH ST & SHOREWAY EB ON-RAMP, 218m away; EDWINS Restaurant, visit from 14:00 to 15:00, nearest transit: SHAKER SQUARE STATION, 41m away; Old Arcade, visit from 15:30 to 17:45, nearest transit: EUCLID AV & E 6TH ST STATION, 109m away; PlayhouseSquare, visit from 18:15 to 20:45, nearest transit: EUCLID AV & E 14TH ST STATION, 147m away; The Burnham Restaurant, visit from 21:00 to 22:00, nearest transit: ONTARIO ST & LAKESIDE AV, 58m away; DT Playhouse Sq Loft | Parking | Comfy Mattress, stay from 22:15 to 07:00, nearest transit: EUCLID AV & E 19TH ST STATION, 27m away.  
+
+Day 3:  
+Current City: from Cleveland to Dallas  
+Transportation: Flight Number: F3281876, from Cleveland to Dallas, Departure Time: 15:45, Arrival Time: 17:21  
+Breakfast: Slyman's Deli, Cleveland  
+Attraction: Great Lakes Science Center, Cleveland  
+Lunch: Agave & Rye Cleveland, Cleveland  
+Dinner: -  
+Accommodation: -  
+Event: -  
+Point of Interest List: DT Playhouse Sq Loft | Parking | Comfy Mattress, stay from 07:00 to 07:45, nearest transit: EUCLID AV & E 19TH ST STATION, 27m away; Slyman's Deli, visit from 08:00 to 09:00, nearest transit: ST. CLAIR AV & E 30TH ST, 81m away; Great Lakes Science Center, visit from 09:30 to 12:30, nearest transit: NORTH COAST STATION, 237m away; Agave & Rye Cleveland, visit from 12:45 to 13:45, nearest transit: W 6TH ST & ST. CLAIR, 39m away."
+7,qwen,"Travel Plan:
+
+Day 1:
+Current City: from Seattle to Nashville
+Transportation: Flight Number: F0252116, from Seattle to Nashville, Departure Time: 08:55, Arrival Time: 15:09
+Breakfast: -
+Attraction: Ryman Auditorium, Nashville
+Lunch: -
+Dinner: Gannons Nashville, Nashville
+Accommodation: The Modern Johnny Nash-Walk To Broadway- HOT POOL, Nashville
+Event: Dawes w/ Winnetka Bowling League, 510 East 10th Ave., Nashville
+Point of Interest List: The Modern Johnny Nash-Walk To Broadway- HOT POOL, stay from 16:00 to 16:30, nearest transit: LAFAYETTE ST & EWING AVE SB, 176m away; Ryman Auditorium, visit from 16:30 to 19:05, nearest transit: 5TH AVE N & COMMERCE ST NB, 77m away; Gannons Nashville, visit from 19:30 to 21:00, nearest transit: 4TH AVE N & CHURCH ST SB, 36m away; The Modern Johnny Nash-Walk To Broadway- HOT POOL, stay from 21:30 to 07:00, nearest transit: LAFAYETTE ST & EWING AVE SB, 176m away.
+
+Day 2:
+Current City: Nashville
+Transportation: -
+Breakfast: Harriet's Rooftop, Nashville
+Attraction: Radnor Lake State Park, Nashville; Centennial Park, Nashville
+Lunch: The Catbird Seat, Nashville
+Dinner: Luogo, Nashville
+Accommodation: The Modern Johnny Nash-Walk To Broadway- HOT POOL, Nashville
+Event: Happy Landing The Golden Tour with Special Guest Arts Fishing Club, 56-58 South 12th Street, Nashville
+Point of Interest List: The Modern Johnny Nash-Walk To Broadway- HOT POOL, stay from 07:00 to 08:30, nearest transit: LAFAYETTE ST & EWING AVE SB, 176m away; Harriet's Rooftop, visit from 09:00 to 09:45, nearest transit: 8TH AVE S & DEMONBREUN ST SB, 67m away; Radnor Lake State Park, visit from 10:00 to 14:30, nearest transit: SHACKLEFORD RD & BELMONT BLVD EB, 4533m away; The Catbird Seat, visit from 15:00 to 16:30, nearest transit: BROADWAY AVE & 17TH AVE S EB, 189m away; Centennial Park, visit from 17:00 to 21:15, nearest transit: WEST END AVE & 27TH AVE S WB, 442m away; Luogo, visit from 21:30 to 23:00, nearest transit: 12TH AVE & LAUREL ST NB, 86m away; The Modern Johnny Nash-Walk To Broadway- HOT POOL, stay from 23:30 to 07:00, nearest transit: LAFAYETTE ST & EWING AVE SB, 176m away.
+
+Day 3:
+Current City: from Nashville to Seattle
+Transportation: Flight Number: F0813816, from Nashville to Seattle, Departure Time: 19:15, Arrival Time: 22:18
+Breakfast: Pelato, Nashville
+Attraction: Cheekwood, Nashville; Ryman Auditorium, Nashville
+Lunch: The Chef And I, Nashville
+Dinner: -
+Accommodation: -
+Event: Cris Jacobs with Special Guest Magnolia Boulevard, 56-58 South 12th Street, Nashville
+Point of Interest List: The Modern Johnny Nash-Walk To Broadway- HOT POOL, stay from 07:00 to 08:30, nearest transit: LAFAYETTE ST & EWING AVE SB, 176m away; Pelato, visit from 09:00 to 09:45, nearest transit: 3RD AVE N & MONROE ST SB, 32m away; Cheekwood, visit from 10:00 to 13:30, nearest transit: HWY 70 S & BROOK HOLLOW RD EB, 833m away; The Chef And I, visit from 14:00 to 15:30, nearest transit: 21ST AVE & BROADWAY AVE SB, 158m away; Ryman Auditorium, visit from 16:00 to 18:45, nearest transit: 5TH AVE N & COMMERCE ST NB, 77m away."
+8,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Boston to Tampa  
+Transportation: Flight Number: F0306319, from Boston to Tampa, Departure Time: 07:05, Arrival Time: 10:09  
+Breakfast: Daily Eats, Tampa  
+Attraction: Tampa Riverwalk, Tampa; The Florida Aquarium, Tampa  
+Lunch: Columbia Restaurant, Tampa
+Dinner: Ocean Prime, Tampa
+Accommodation: The Gardens, Tampa
+Event: -  
+Point of Interest List: The Gardens, stay from 10:30 to 11:00, nearest transit: U Mall to MSC, 13888m away; Daily Eats, visit from 11:00 to 11:45, nearest transit: Busch Gardens Employee Entrance, 13493m away; Tampa Riverwalk, visit from 12:00 to 15:00, nearest transit: Busch Gardens Employee Entrance, 11564m away; Columbia Restaurant, visit from 15:30 to 16:30, nearest transit: Busch Gardens Employee Entrance, 9370m away; The Florida Aquarium, visit from 17:00 to 20:30, nearest transit: Busch Gardens Employee Entrance, 11276m away; Ocean Prime, visit from 21:00 to 22:00, nearest transit: Busch Gardens Employee Entrance, 13591m away; The Gardens, stay from 22:30 to 07:00, nearest transit: U Mall to MSC, 13888m away.  
+
+Day 2:  
+Current City: Tampa  
+Transportation: -  
+Breakfast: Oxford Exchange, Tampa  
+Attraction: Busch Gardens, Tampa; Tampa Theatre, Tampa  
+Lunch: Bella's Italian Cafe, Tampa  
+Dinner: Bern's Steak House, Tampa  
+Accommodation: The Gardens, Tampa  
+Event: -  
+Point of Interest List: The Gardens, stay from 07:00 to 08:30, nearest transit: U Mall to MSC, 13888m away; Oxford Exchange, visit from 09:00 to 09:45, nearest transit: Busch Gardens Employee Entrance, 11713m away; Busch Gardens, visit from 10:00 to 15:00, nearest transit: Busch Gardens Employee Entrance, 618m away; Bella's Italian Cafe, visit from 15:30 to 16:30, nearest transit: Busch Gardens Employee Entrance, 14152m away; Tampa Theatre, visit from 17:00 to 19:30, nearest transit: Busch Gardens Employee Entrance, 10975m away; Bern's Steak House, visit from 20:00 to 21:00, nearest transit: Busch Gardens Employee Entrance, 13852m away; The Gardens, stay from 21:30 to 07:00, nearest transit: U Mall to MSC, 13888m away.  
+
+Day 3:  
+Current City: from Tampa to Boston  
+Transportation: Flight Number: F0278933, from Tampa to Boston, Departure Time: 15:53, Arrival Time: 18:50  
+Breakfast: Daily Eats, Tampa  
+Attraction: Tampa Bay History Center, Tampa  
+Lunch: Yummy House China Bistro, Tampa  
+Dinner: -  
+Accommodation: -  
+Event: -  
+Point of Interest List: The Gardens, stay from 07:00 to 08:30, nearest transit: U Mall to MSC, 13888m away; Daily Eats, visit from 09:00 to 09:45, nearest transit: Busch Gardens Employee Entrance, 13493m away; Tampa Bay History Center, visit from 10:00 to 13:00, nearest transit: Busch Gardens Employee Entrance, 11559m away; Yummy House China Bistro, visit from 13:30 to 14:30, nearest transit: Busch Gardens Employee Entrance, 5275m away."
+9,qwen,"Based on the provided data and the traveler's persona (Luxury Traveler, Adventure, Laidback), here is the detailed travel plan.
+
+**Budget Analysis:**
+*   **Flights:** 2 people * $759 (F3772502) + 2 people * $665 (F0278234) = $1,518 + $1,330 = $2,848.
+*   **Accommodation:** Luxury Suite Las Vegas (Entire home, max 10, rating 5). Price is N/A in data, but given the ""Luxury"" preference and budget remaining ($4,050 - $2,848 = $1,202), we assume a reasonable nightly rate or that the budget covers the stay. *Note: Since specific prices for N/A accommodations are not provided, we select the highest-rated luxury option that fits the group size and persona.*
+*   **Food:** Selected high-rated restaurants.
+*   **Total Estimated:** The flight costs alone are $2,848. The remaining budget is $1,202 for 2 nights of luxury accommodation and food. This is tight for ""Luxury"" dining, but we will select highly-rated options.
+
+**Travel Plan:**
+
+**Day 1:**
+Current City: from Hartford to Las Vegas
+Transportation: Flight Number: F3772502, from Hartford to Las Vegas, Departure Time: 17:08, Arrival Time: 19:17
+Breakfast: -
+Attraction: -
+Lunch: -
+Dinner: Primal Steakhouse, Las Vegas
+Accommodation: Luxury Suite Las Vegas, Las Vegas
+Event: -
+Point of Interest List: Luxury Suite Las Vegas, stay from 20:00 to 07:00, nearest transit: Fremont East Entertainment District, 5075.72m away; Primal Steakhouse, visit from 19:30 to 21:00, nearest transit: The Strat, 3264.11m away.
+
+**Day 2:**
+Current City: Las Vegas
+Transportation: -
+Breakfast: Eggscellent, Las Vegas
+Attraction: Wynn Las Vegas Casino, Las Vegas; The LINQ Promenade, Las Vegas
+Lunch: Gordon Ramsay Burger, Las Vegas
+Dinner: Kabuto, Las Vegas
+Accommodation: Luxury Suite Las Vegas, Las Vegas
+Event: -
+Point of Interest List: Luxury Suite Las Vegas, stay from 07:00 to 08:30, nearest transit: Fremont East Entertainment District, 5075.72m away; Eggscellent, visit from 09:00 to 10:00, nearest transit: The Strat, 4208.46m away; Wynn Las Vegas Casino, visit from 10:30 to 12:30, nearest transit: The Strat, 2447.07m away; Gordon Ramsay Burger, visit from 13:00 to 14:00, nearest transit: The Strat, 4292.75m away; The LINQ Promenade, visit from 14:30 to 16:30, nearest transit: The Strat, 3611.25m away; Kabuto, visit from 19:00 to 21:00, nearest transit: The Strat, 5300.92m away; Luxury Suite Las Vegas, stay from 21:30 to 07:00, nearest transit: Fremont East Entertainment District, 5075.72m away.
+
+**Day 3:**
+Current City: from Las Vegas to Hartford
+Transportation: Flight Number: F0278234, from Las Vegas to Hartford, Departure Time: 23:01, Arrival Time: 06:35
+Breakfast: Ameribrunch Cafe, Las Vegas
+Attraction: The Neon Museum, Las Vegas
+Lunch: -
+Dinner: -
+Accommodation: -
+Event: -
+Point of Interest List: Luxury Suite Las Vegas, stay from 07:00 to 08:30, nearest transit: Fremont East Entertainment District, 5075.72m away; Ameribrunch Cafe, visit from 09:00 to 10:00, nearest transit: Fremont East Entertainment District, 393.75m away; The Neon Museum, visit from 10:30 to 13:30, nearest transit: Mob Museum, 752.88m away.
+
+**Notes:**
+1.  **Accommodation Choice:** ""Luxury Suite Las Vegas"" was chosen because it is an `entire_home`, has a max occupancy of 10 (fitting 2 people easily), a rating of 5, and fits the ""Luxury"" persona.
+2.  **Attractions:** ""Wynn Las Vegas Casino"" and ""The LINQ Promenade"" were selected as they fall under the 'Fun & Games' subcategory, aligning with the query's focus.
+3.  **Restaurants:** ""Primal Steakhouse"" (Rating 5.0), ""Kabuto"" (Rating 5.0), and ""Eggscellent"" (Rating 5.0) were selected to align with the ""Luxury"" spending preference and high quality.
+4.  **Flight Selection:** F3772502 was chosen for Day 1 as it is the cheapest option ($759) and arrives in the evening, allowing for a relaxed start. F0278234 was chosen for Day 3 as it is the cheapest option ($665) and departs late at night, maximizing the last day's activities.
+5.  **Transit:** The nearest transit stops are derived from the ""Nearest Public Transit Stop from Point of Interest"" data. Distances are in meters.
+6.  **Budget:** The total flight cost is $2,848. The remaining budget is $1,202. This must cover accommodation and food. Given the ""Luxury"" persona, the accommodation cost is likely significant, but the plan adheres to the available data constraints. The user should be aware that the budget is tight for luxury accommodation and dining, but the plan prioritizes the requested attributes."
+10,qwen,"Travel Plan:
+
+Day 1:
+Current City: from Charlotte to Houston
+Transportation: Flight Number: F1073412, from Charlotte to Houston, Departure Time: 06:24, Arrival Time: 07:57
+Breakfast: The Breakfast Klub, Houston
+Attraction: Hermann Park, Houston; Discovery Green, Houston
+Lunch: Hugo's, Houston
+Dinner: The Original Ninfa's, Houston
+Accommodation: The Rustic Traveler | 83 Walkability Score, Houston
+Event: -
+Point of Interest List: The Rustic Traveler | 83 Walkability Score, stay from 09:00 to 09:30, nearest transit: W 11th St @ Rutland St, 179m away; The Breakfast Klub, visit from 09:30 to 10:15, nearest transit: Ensemble/Hcc Stn SB, 128m away; Hermann Park, visit from 10:30 to 14:45, nearest transit: Cambridge St @ Ben Taub Loop, 356m away; Hugo's, visit from 15:00 to 16:00, nearest transit: Westheimer Rd @ Mandell St, 26m away; Discovery Green, visit from 16:30 to 19:30, nearest transit: Lamar St @ Austin St, 232m away; The Original Ninfa's, visit from 20:00 to 21:00, nearest transit: Canal St @ N Delano St, 153m away; The Rustic Traveler | 83 Walkability Score, stay from 21:30 to 07:00, nearest transit: W 11th St @ Rutland St, 179m away.
+
+Day 2:
+Current City: Houston
+Transportation: -
+Breakfast: Goode Company Seafood, Houston
+Attraction: Buffalo Bayou Park, Houston; Cockrell Butterfly Center, Houston
+Lunch: Goode Company BBQ, Houston
+Dinner: Kenny & Ziggy's New York Deli, Houston
+Accommodation: The Rustic Traveler | 83 Walkability Score, Houston
+Event: -
+Point of Interest List: The Rustic Traveler | 83 Walkability Score, stay from 07:00 to 08:30, nearest transit: W 11th St @ Rutland St, 179m away; Goode Company Seafood, visit from 09:00 to 09:45, nearest transit: Westpark Dr @ Wakeforest St, 142m away; Buffalo Bayou Park, visit from 10:00 to 14:30, nearest transit: Waugh Dr @ Allen Pkwy, 136m away; Goode Company BBQ, visit from 15:00 to 16:00, nearest transit: Kirby Dr @ South Blvd, 43m away; Cockrell Butterfly Center, visit from 16:30 to 20:15, nearest transit: Main St @ Remington Ln, 161m away; Kenny & Ziggy's New York Deli, visit from 20:45 to 21:45, nearest transit: Ambassador Station NB, 181m away; The Rustic Traveler | 83 Walkability Score, stay from 22:00 to 07:00, nearest transit: W 11th St @ Rutland St, 179m away.
+
+Day 3:
+Current City: from Houston to Charlotte
+Transportation: Flight Number: F3446080, from Houston to Charlotte, Departure Time: 19:56, Arrival Time: 23:04
+Breakfast: Houston's, Houston
+Attraction: Houston Zoo, Houston
+Lunch: Brennan's of Houston, Houston
+Dinner: Taste of Texas, Houston
+Accommodation: -
+Event: -
+Point of Interest List: The Rustic Traveler | 83 Walkability Score, stay from 07:00 to 08:30, nearest transit: W 11th St @ Rutland St, 179m away; Houston's, visit from 09:00 to 09:45, nearest transit: Kirby Dr @ Westpark Dr, 23m away; Houston Zoo, visit from 10:00 to 13:40, nearest transit: Cambridge St @ Ben Taub Loop, 473m away; Brennan's of Houston, visit from 14:00 to 15:00, nearest transit: Elgin St @ Smith St, 102m away; Taste of Texas, visit from 16:30 to 17:30, nearest transit: Katy Freeway @ Town And Country Way, 261m away."
+11,qwen,"Travel Plan:
+
+Day 1:
+Current City: from New York to Reno
+Transportation: Flight Number: F3771295, from New York to Reno, Departure Time: 20:11, Arrival Time: 23:11
+Breakfast: -
+Attraction: -
+Lunch: -
+Dinner: -
+Accommodation: Deluxe King @ Grand Sierra Resort., Reno
+Event: -
+Point of Interest List: Deluxe King @ Grand Sierra Resort., stay from 23:30 to 07:00, nearest transit: Grand Sierra Resort at Sportsbook, 135m away.
+
+Day 2:
+Current City: Reno
+Transportation: -
+Breakfast: Peg's Glorified Ham n Eggs, Reno
+Attraction: Virginia Lake Park, Reno
+Lunch: Twisted Fork, Reno
+Dinner: Atlantis Steakhouse, Reno
+Accommodation: Deluxe King @ Grand Sierra Resort., Reno
+Event: Dragon Lights Reno, Reno
+Point of Interest List: Deluxe King @ Grand Sierra Resort., stay from 07:00 to 08:30, nearest transit: Grand Sierra Resort at Sportsbook, 135m away; Peg's Glorified Ham n Eggs, visit from 09:00 to 09:45, nearest transit: Liberty Street Station, 93m away; Virginia Lake Park, visit from 10:30 to 15:00, nearest transit: Lakeside Drive and Brinkby Avenue, 39m away; Twisted Fork, visit from 15:30 to 16:30, nearest transit: Double R Boulevard and Double Diamond Parkway, 1366m away; Dragon Lights Reno, visit from 17:00 to 19:00, nearest transit: Lawlor Station, 214m away; Atlantis Steakhouse, visit from 19:30 to 21:00, nearest transit: S Virginia Street and W Peckham Lane, 118m away; Deluxe King @ Grand Sierra Resort., stay from 21:30 to 07:00, nearest transit: Grand Sierra Resort at Sportsbook, 135m away.
+
+Day 3:
+Current City: from Reno to New York
+Transportation: Flight Number: F3326744, from Reno to New York, Departure Time: 23:54, Arrival Time: 07:47
+Breakfast: Squeeze In NW Reno, Reno
+Attraction: Rancho San Rafael Regional Park, Reno
+Lunch: The Brew Brothers, Reno
+Dinner: Roxy, Reno
+Accommodation: -
+Event: Dragon Lights Reno, Reno
+Point of Interest List: Deluxe King @ Grand Sierra Resort., stay from 07:00 to 08:30, nearest transit: Grand Sierra Resort at Sportsbook, 135m away; Squeeze In NW Reno, visit from 09:00 to 09:45, nearest transit: W 7th Street and N McCarran Boulevard, 411m away; Rancho San Rafael Regional Park, visit from 10:30 to 15:00, nearest transit: Lawlor Station, 214m away; The Brew Brothers, visit from 15:30 to 16:30, nearest transit: North Virginia Street and 5th Street, 176m away; Dragon Lights Reno, visit from 17:00 to 19:00, nearest transit: Lawlor Station, 214m away; Roxy, visit from 19:30 to 21:00, nearest transit: North Virginia Street and 5th Street, 168m away."
+12,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Denver to San Diego  
+Transportation: Flight Number: F0530134, from Denver to San Diego, Departure Time: 08:00, Arrival Time: 09:10  
+Breakfast: Morning Glory, San Diego  
+Attraction: Balboa Park, San Diego; Little Italy, San Diego  
+Lunch: Bencotto Italian Kitchen, San Diego
+Dinner: Buon Appetito, San Diego
+Accommodation: South Mission Beach - Hotel Style Unit w/ AC, San Diego
+Event: -  
+Point of Interest List: South Mission Beach - Hotel Style Unit w/ AC, stay from 09:30 to 10:00, nearest transit: W Mission Bay Dr & Mariners Wy, 1172m away; Morning Glory, visit from 10:00 to 10:45, nearest transit: India St & Cedar St, 93m away; Balboa Park, visit from 11:00 to 14:00, nearest transit: Park Bl & Village Pl, 372m away; Bencotto Italian Kitchen, visit from 14:15 to 15:15, nearest transit: Kettner Bl & Grape St, 102m away; Little Italy, visit from 15:30 to 18:00, nearest transit: Kettner Bl & Grape St, 155m away; Buon Appetito, visit from 19:00 to 20:00, nearest transit: India St & Cedar St, 11m away; South Mission Beach - Hotel Style Unit w/ AC, stay from 21:00 to 07:00, nearest transit: W Mission Bay Dr & Mariners Wy, 1172m away.  
+
+Day 2:  
+Current City: San Diego  
+Transportation: -  
+Breakfast: Ironside Fish & Oyster, San Diego  
+Attraction: San Diego Zoo, San Diego; USS Midway Museum, San Diego  
+Lunch: The Fish Market - San Diego, San Diego
+Dinner: The Fishery, San Diego
+Accommodation: South Mission Beach - Hotel Style Unit w/ AC, San Diego
+Event: -  
+Point of Interest List: South Mission Beach - Hotel Style Unit w/ AC, stay from 07:00 to 08:00, nearest transit: W Mission Bay Dr & Mariners Wy, 1172m away; Ironside Fish & Oyster, visit from 08:00 to 08:45, nearest transit: India St & Cedar St, 57m away; San Diego Zoo, visit from 09:00 to 12:40, nearest transit: Park Bl & Zoo Pl, 301m away; The Fish Market - San Diego, visit from 13:00 to 14:00, nearest transit: Broadway Pier, 443m away; USS Midway Museum, visit from 14:30 to 17:30, nearest transit: Broadway Pier, 288m away; The Fishery, visit from 19:00 to 20:00, nearest transit: Mission Bl & Opal St, 347m away; South Mission Beach - Hotel Style Unit w/ AC, stay from 21:00 to 07:00, nearest transit: W Mission Bay Dr & Mariners Wy, 1172m away.  
+
+Day 3:  
+Current City: from San Diego to Denver  
+Transportation: Flight Number: F0367762, from San Diego to Denver, Departure Time: 15:38, Arrival Time: 18:49  
+Breakfast: Mimmo's, San Diego  
+Attraction: Seaport Village, San Diego  
+Lunch: Vessel Restaurant + Bar, San Diego
+Dinner: -
+Accommodation: -
+Event: -  
+Point of Interest List: South Mission Beach - Hotel Style Unit w/ AC, stay from 07:00 to 08:00, nearest transit: W Mission Bay Dr & Mariners Wy, 1172m away; Mimmo's, visit from 08:00 to 08:45, nearest transit: India St & Cedar St, 149m away; Seaport Village, visit from 09:00 to 12:00, nearest transit: Seaport Village Station, 377m away; Vessel Restaurant + Bar, visit from 12:15 to 13:00, nearest transit: Rosecrans St & McCall St, 576m away."
+13,qwen,"Travel Plan:
+Day 1:
+Current City: from Atlanta to Cincinnati
+Transportation: Flight Number: F2026883, from Atlanta to Cincinnati, Departure Time: 08:37, Arrival Time: 09:56
+Breakfast: Boomtown Biscuits & Whiskey, Cincinnati
+Attraction: Cincinnati Museum Center, Cincinnati; Cincinnati Art Museum, Cincinnati
+Lunch: Pepp & Dolores, Cincinnati
+Dinner: Ambar India, Cincinnati
+Accommodation: Carter #6, Two Bedroom Apartment near Xavier, Cincinnati
+Event: Gipsy Kings featuring Nicolas Reyes, 1000 Broadway St, Cincinnati
+Point of Interest List: Carter #6, Two Bedroom Apartment near Xavier, stay from 10:00 to 10:30, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away; Boomtown Biscuits & Whiskey, visit from 10:30 to 11:15, nearest transit: SYCAMORE ST & 12TH ST, 148m away; Cincinnati Museum Center, visit from 11:30 to 14:30, nearest transit: MUSEUM CENTER, 69m away; Pepp & Dolores, visit from 14:30 to 15:30, nearest transit: VINE ST & 15TH ST, 40m away; Cincinnati Art Museum, visit from 16:00 to 18:45, nearest transit: ART MUSEUM DR & MT ADAMS DR, 195m away; Ambar India, visit from 19:00 to 20:00, nearest transit: LUDLOW AVE & ORMOND AVE, 50m away; Carter #6, Two Bedroom Apartment near Xavier, stay from 22:30 to 07:00, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away.
+
+Day 2:
+Current City: Cincinnati
+Transportation: -
+Breakfast: Sleepy Bee Cafe - Oakley, Cincinnati
+Attraction: Spring Grove Cemetery & Arboretum, Cincinnati; Cincinnati Zoo & Botanical Garden, Cincinnati
+Lunch: Five On Vine, Cincinnati
+Dinner: Biagio's Bistro, Cincinnati
+Accommodation: Carter #6, Two Bedroom Apartment near Xavier, Cincinnati
+Event: -
+Point of Interest List: Carter #6, Two Bedroom Apartment near Xavier, stay from 07:00 to 08:30, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away; Sleepy Bee Cafe - Oakley, visit from 09:00 to 09:45, nearest transit: MADISON RD & GILMORE AVE, 60m away; Spring Grove Cemetery & Arboretum, visit from 10:00 to 13:45, nearest transit: SPRING GROVE AVE & SPRING GROVE CEMETARY, 40m away; Five On Vine, visit from 14:00 to 15:00, nearest transit: WALNUT ST & 13TH ST, 135m away; Cincinnati Zoo & Botanical Garden, visit from 15:30 to 19:15, nearest transit: VINE ST & ERKENBRECHER AVE, 15m away; Biagio's Bistro, visit from 19:30 to 20:30, nearest transit: LUDLOW AVE & TELFORD ST, 69m away; Carter #6, Two Bedroom Apartment near Xavier, stay from 21:00 to 07:00, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away.
+
+Day 3:
+Current City: from Cincinnati to Atlanta
+Transportation: Flight Number: F0339319, from Cincinnati to Atlanta, Departure Time: 19:52, Arrival Time: 21:16
+Breakfast: Cafe Mediterranean, Cincinnati
+Attraction: Riverwalk, Cincinnati; Smale Riverfront Park, Cincinnati
+Lunch: Taste of Belgium - OTR, Cincinnati
+Dinner: The Eagle Food and Beer Hall, Cincinnati
+Accommodation: -
+Event: -
+Point of Interest List: Carter #6, Two Bedroom Apartment near Xavier, stay from 07:00 to 08:00, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away; Cafe Mediterranean, visit from 08:00 to 08:45, nearest transit: MARBURG AVE & ERIE AVE, 323m away; Riverwalk, visit from 09:00 to 13:15, nearest transit: THE BANKS Station, 2nd & Main, 295m away; Taste of Belgium - OTR, visit from 13:30 to 14:30, nearest transit: 12th & Vine Station, 37m away; Smale Riverfront Park, visit from 14:30 to 17:00, nearest transit: THE BANKS Station, 2nd & Main, 240m away; The Eagle Food and Beer Hall, visit from 17:15 to 18:15, nearest transit: VINE ST & 15TH ST, 115m away."
+14,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Dallas to New York  
+Transportation: Flight Number: F0009345, from Dallas to New York, Departure Time: 06:01, Arrival Time: 10:08  
+Breakfast: Times Square Diner, New York  
+Attraction: Times Square, New York; Broadway, New York  
+Lunch: Westway Diner, New York  
+Dinner: Trattoria Trecolori, New York  
+Accommodation: Serenity at the Heart of NYC l No Cleaning fee, New York  
+Event: -  
+Point of Interest List: Serenity at the Heart of NYC l No Cleaning fee, stay from 11:00 to 11:30, nearest transit: 8 AV/W 46 ST, 51m away; Times Square Diner, visit from 11:30 to 12:15, nearest transit: W 49 ST/8 AV, 51m away; Times Square, visit from 12:30 to 15:00, nearest transit: 7 AV/W 44 ST, 171m away; Westway Diner, visit from 15:30 to 16:15, nearest transit: 9 AV/W 44 ST, 44m away; Broadway, visit from 16:30 to 19:30, nearest transit: 7 AV/W 44 ST, 64m away; Trattoria Trecolori, visit from 20:00 to 21:00, nearest transit: 8 AV/W 46 ST, 97m away; Serenity at the Heart of NYC l No Cleaning fee, stay from 21:30 to 07:00, nearest transit: 8 AV/W 46 ST, 51m away.  
+
+Day 2:  
+Current City: New York  
+Transportation: -  
+Breakfast: Times Square Diner, New York  
+Attraction: Central Park, New York; The High Line, New York  
+Lunch: Central Park Boathouse, New York  
+Dinner: Lillie's Victorian Establishment, New York  
+Accommodation: Serenity at the Heart of NYC l No Cleaning fee, New York  
+Event: -  
+Point of Interest List: Serenity at the Heart of NYC l No Cleaning fee, stay from 07:00 to 08:00, nearest transit: 8 AV/W 46 ST, 51m away; Times Square Diner, visit from 08:30 to 09:15, nearest transit: W 49 ST/8 AV, 51m away; Central Park, visit from 09:30 to 13:15, nearest transit: 79 ST TRANSVERSE RD/CENTRAL PARK, 297m away; Central Park Boathouse, visit from 13:30 to 14:30, nearest transit: 5 AV/E 75 ST, 270m away; The High Line, visit from 15:00 to 18:45, nearest transit: GREENWICH ST/HORATIO ST, 185m away; Lillie's Victorian Establishment, visit from 19:30 to 20:30, nearest transit: 8 AV/W 49 ST, 40m away; Serenity at the Heart of NYC l No Cleaning fee, stay from 21:00 to 07:00, nearest transit: 8 AV/W 46 ST, 51m away.  
+
+Day 3:  
+Current City: from New York to Dallas  
+Transportation: Flight Number: F0741855, from New York to Dallas, Departure Time: 19:37, Arrival Time: 22:15  
+Breakfast: Westway Diner, New York  
+Attraction: Grand Central Terminal, New York  
+Lunch: Times Square Diner, New York  
+Dinner: Westway Diner, New York  
+Accommodation: -  
+Event: -  
+Point of Interest List: Serenity at the Heart of NYC l No Cleaning fee, stay from 07:00 to 07:30, nearest transit: 8 AV/W 46 ST, 51m away; Westway Diner, visit from 08:00 to 08:45, nearest transit: 9 AV/W 44 ST, 44m away; Grand Central Terminal, visit from 09:00 to 12:00, nearest transit: E 42 ST / PARK AV, 75m away; Times Square Diner, visit from 12:30 to 13:15, nearest transit: W 49 ST/8 AV, 51m away; Westway Diner, visit from 13:30 to 14:15, nearest transit: 9 AV/W 44 ST, 44m away."
+15,qwen,"Travel Plan:
+
+Day 1:
+Current City: from Tucson to Everett
+Transportation: Flight Number: F0510917, from Tucson to Everett, Departure Time: 14:06, Arrival Time: 17:19
+Breakfast: -
+Attraction: -
+Lunch: -
+Dinner: Ray's Drive In, Everett
+Accommodation: Large Room with Private Bathroom, Everett
+Event: -
+Point of Interest List: Large Room with Private Bathroom, stay from 18:00 to 18:30, nearest transit: BROADWAY & 79TH ST SE - NB, 85m away; Ray's Drive In, visit from 19:00 to 20:00, nearest transit: BROADWAY & 14TH ST - SB, 43m away; Large Room with Private Bathroom, stay from 21:00 to 07:00, nearest transit: BROADWAY & 79TH ST SE - NB, 85m away.
+
+Day 2:
+Current City: Everett
+Transportation: -
+Breakfast: Wendy's Country Cafe, Everett
+Attraction: Flying Heritage & Combat Armor Museum, Everett; Schack Art Center, Everett; Howarth Park, Everett
+Lunch: Curries In Everett, Everett
+Dinner: Shawn O'Donnell's American Grill and Irish Pub, Everett
+Accommodation: Large Room with Private Bathroom, Everett
+Event: -
+Point of Interest List: Large Room with Private Bathroom, stay from 07:00 to 08:00, nearest transit: BROADWAY & 79TH ST SE - NB, 85m away; Wendy's Country Cafe, visit from 08:15 to 09:00, nearest transit: EVERETT AVE & OAKES AVE - EB, 120m away; Flying Heritage & Combat Armor Museum, visit from 09:30 to 12:30, nearest transit: PAINE FIELD AIRPORT TERMINAL - EB, 983m away; Curries In Everett, visit from 13:00 to 14:00, nearest transit: EVERGREEN WAY & 73RD - SB, 35m away; Schack Art Center, visit from 14:30 to 16:45, nearest transit: WALL ST & HOYT AVE - WB, 78m away; Howarth Park, visit from 17:00 to 18:30, nearest transit: W MUKILTEO BLVD & SEAHURST AVE - WB, 213m away; Shawn O'Donnell's American Grill and Irish Pub, visit from 19:00 to 20:00, nearest transit: MARINER PARK AND RIDE - Bay 4, 661m away; Large Room with Private Bathroom, stay from 21:00 to 07:00, nearest transit: BROADWAY & 79TH ST SE - NB, 85m away.
+
+Day 3:
+Current City: from Everett to Tucson
+Transportation: Flight Number: F1794147, from Everett to Tucson, Departure Time: 10:24, Arrival Time: 13:32
+Breakfast: Nick's Jr Burgers and Gyros, Everett
+Attraction: -
+Lunch: -
+Dinner: -
+Accommodation: -
+Event: -
+Point of Interest List: Large Room with Private Bathroom, stay from 07:00 to 07:30, nearest transit: BROADWAY & 79TH ST SE - NB, 85m away; Nick's Jr Burgers and Gyros, visit from 07:45 to 08:30, nearest transit: EVERGREEN WAY & 59TH ST SE - SB, 69m away."
+16,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Sarasota to Atlanta  
+Transportation: Flight Number: F0302270, from Sarasota to Atlanta, Departure Time: 06:59, Arrival Time: 08:21  
+Breakfast: Atlanta Breakfast Club, Atlanta  
+Attraction: Georgia Aquarium, Atlanta; World of Coca-Cola, Atlanta  
+Lunch: Max's Coal Oven Pizzeria, Atlanta  
+Dinner: By George restaurant and bar, Atlanta  
+Accommodation: Designer Suite Piedmont Park/Beltline & Parking, Atlanta  
+Event: -  
+Point of Interest List: Designer Suite Piedmont Park/Beltline & Parking, stay from 09:00 to 09:30, nearest transit: MONROE DR NE @ COOLEDGE AVE NE, 236m away; Atlanta Breakfast Club, visit from 09:30 to 10:15, nearest transit: IVAN ALLEN JR BLVD NW @ LUCKIE ST, 43m away; Georgia Aquarium, visit from 10:30 to 14:00, nearest transit: IVAN ALLEN JR BLVD NW @ LUCKIE ST, 131m away; Max's Coal Oven Pizzeria, visit from 14:15 to 15:15, nearest transit: MARIETTA ST @ BAKER ST NW, 34m away; World of Coca-Cola, visit from 15:30 to 18:30, nearest transit: IVAN ALLEN JR BLVD NW @ LOVEJOY ST, 250m away; By George restaurant and bar, visit from 19:00 to 20:00, nearest transit: PEACHTREE ST NE @ JOHN WESLEY DOBBS AVE NE, 33m away; Designer Suite Piedmont Park/Beltline & Parking, stay from 20:30 to 07:00, nearest transit: MONROE DR NE @ COOLEDGE AVE NE, 236m away.  
+
+Day 2:  
+Current City: Atlanta  
+Transportation: -  
+Breakfast: Cafe Agora, Atlanta  
+Attraction: Piedmont Park, Atlanta; Atlanta Botanical Garden, Atlanta  
+Lunch: La Tavola Trattoria, Atlanta  
+Dinner: Murphy's Restaurant, Atlanta  
+Accommodation: Designer Suite Piedmont Park/Beltline & Parking, Atlanta  
+Event: -  
+Point of Interest List: Designer Suite Piedmont Park/Beltline & Parking, stay from 07:00 to 08:30, nearest transit: MONROE DR NE @ COOLEDGE AVE NE, 236m away; Cafe Agora, visit from 09:00 to 09:45, nearest transit: PEACHTREE ST @ PEACHTREE PL, 29m away; Piedmont Park, visit from 10:00 to 14:30, nearest transit: PIEDMONT AVE NE @ PRADO, 407m away; La Tavola Trattoria, visit from 14:45 to 15:45, nearest transit: VIRGINIA AVE NE @ TODD RD NE, 27m away; Atlanta Botanical Garden, visit from 16:00 to 20:30, nearest transit: PIEDMONT AVE NE @ THE PRADO, 229m away; Murphy's Restaurant, visit from 20:45 to 21:45, nearest transit: VIRGINIA AVE NE @ TODD RD NE, 30m away; Designer Suite Piedmont Park/Beltline & Parking, stay from 22:00 to 07:00, nearest transit: MONROE DR NE @ COOLEDGE AVE NE, 236m away.  
+
+Day 3:  
+Current City: from Atlanta to Sarasota  
+Transportation: Flight Number: F3498283, from Atlanta to Sarasota, Departure Time: 20:14, Arrival Time: 21:38  
+Breakfast: Aviva by Kameel, Atlanta  
+Attraction: High Museum of Art, Atlanta; Fox Theatre, Atlanta  
+Lunch: Ray's in the City, Atlanta  
+Dinner: White Oak Kitchen & Cocktails, Atlanta  
+Accommodation: -  
+Event: -  
+Point of Interest List: Designer Suite Piedmont Park/Beltline & Parking, stay from 07:00 to 08:30, nearest transit: MONROE DR NE @ COOLEDGE AVE NE, 236m away; Aviva by Kameel, visit from 09:00 to 09:45, nearest transit: PEACHTREE ST @ ANDREW YOUNG INTL BLVD (PEACHTREE CTR STN), 52m away; High Museum of Art, visit from 10:00 to 13:00, nearest transit: PEACHTREE ST NE @ 16TH ST NE, 81m away; Ray's in the City, visit from 13:15 to 14:15, nearest transit: PEACHTREE ST @ JOHN PORTMAN BLVD (P'TREE CTR STATION), 16m away; Fox Theatre, visit from 14:30 to 17:15, nearest transit: PEACHTREE ST NE @ PONCE DE LEON AVE, 42m away; White Oak Kitchen & Cocktails, visit from 17:30 to 18:30, nearest transit: PEACHTREE ST NW @ BAKER ST, 79m away."
+17,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Houston to Tucson  
+Transportation: Flight Number: F0634946, from Houston to Tucson, Departure Time: 09:13, Arrival Time: 10:59  
+Breakfast: Bobo's Restaurant, Tucson  
+Attraction: Tucson Botanical Gardens, Tucson  
+Lunch: Contigo Latin Kitchen, Tucson  
+Dinner: Rocco's Little Chicago, Tucson  
+Accommodation: Travel Space, Tucson  
+Event: Jurassic Quest | Tucson Convention Center | Tucson, AZ 2024  
+Point of Interest List: Travel Space, stay from 11:30 to 12:00, nearest transit: 9006 Lot, 2518m away; Bobo's Restaurant, visit from 12:15 to 13:00, nearest transit: AHSL/ Health Sciences Innovation Building, 2169m away; Tucson Botanical Gardens, visit from 13:30 to 18:00, nearest transit: El Con Center, 2932m away; Contigo Latin Kitchen, visit from 18:30 to 19:30, nearest transit: 9004 Lot, 5635m away; Rocco's Little Chicago, visit from 20:00 to 21:00, nearest transit: 9008 Lot, 799m away; Travel Space, stay from 21:30 to 07:00, nearest transit: 9006 Lot, 2518m away.  
+
+Day 2:  
+Current City: Tucson  
+Transportation: -  
+Breakfast: 5 Points Market and Restaurant, Tucson  
+Attraction: Saguaro National Park, Tucson  
+Lunch: Guadalajara Original Grill, Tucson  
+Dinner: Locale Neighborhood Italian, Tucson  
+Accommodation: Travel Space, Tucson  
+Event: Ballet Tucson - Spirit Garden  
+Point of Interest List: Travel Space, stay from 07:00 to 08:00, nearest transit: 9006 Lot, 2518m away; 5 Points Market and Restaurant, visit from 08:15 to 09:00, nearest transit: USA Building, 1927m away; Saguaro National Park, visit from 09:30 to 14:00, nearest transit: El Con Center, 29268m away; Guadalajara Original Grill, visit from 14:30 to 15:30, nearest transit: 9004 Lot, 238m away; Locale Neighborhood Italian, visit from 19:00 to 20:00, nearest transit: El Con Center, 1020m away; Travel Space, stay from 20:30 to 07:00, nearest transit: 9006 Lot, 2518m away.  
+
+Day 3:  
+Current City: from Tucson to Houston  
+Transportation: Flight Number: F3478549, from Tucson to Houston, Departure Time: 15:16, Arrival Time: 18:53  
+Breakfast: Prep & Pastry, Tucson  
+Attraction: Tohono Chul, Tucson  
+Lunch: El Charro Cafe - The Original, Tucson  
+Dinner: -  
+Accommodation: -  
+Event: -  
+Point of Interest List: Travel Space, stay from 07:00 to 07:30, nearest transit: 9006 Lot, 2518m away; Prep & Pastry, visit from 07:30 to 08:15, nearest transit: Copper East, 852m away; Tohono Chul, visit from 08:30 to 13:00, nearest transit: 9004 Lot, 8057m away; El Charro Cafe - The Original, visit from 13:15 to 14:00, nearest transit: USA Building, 340m away."
+18,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Albuquerque to San Francisco  
+Transportation: Flight Number: F0616169, from Albuquerque to San Francisco, Departure Time: 07:24, Arrival Time: 09:08  
+Breakfast: Good Mong Kok Bakery, San Francisco  
+Attraction: Ferry Building Marketplace, San Francisco  
+Lunch: Mo's Grill, San Francisco  
+Dinner: Capital Restaurant, San Francisco  
+Accommodation: Updated Private Bedroom with Ensuite Bathroom., San Francisco  
+Event: -  
+Point of Interest List: Updated Private Bedroom with Ensuite Bathroom., stay from 09:30 to 10:00, nearest transit: 1111 8th Street (CCA/Adobe), 5986m away; Good Mong Kok Bakery, visit from 10:30 to 11:15, nearest transit: Powell @ 22 4th, 1142m away; Ferry Building Marketplace, visit from 11:45 to 14:00, nearest transit: Mission @ Spear (Embarcadero), 334m away; Mo's Grill, visit from 14:30 to 15:30, nearest transit: Mission @ Spear (Embarcadero), 1392m away; Capital Restaurant, visit from 19:00 to 20:00, nearest transit: Powell @ 22 4th, 972m away; Updated Private Bedroom with Ensuite Bathroom., stay from 21:00 to 07:00, nearest transit: 1111 8th Street (CCA/Adobe), 5986m away.  
+
+Day 2:  
+Current City: San Francisco  
+Transportation: -  
+Breakfast: The Codmother Fish & Chips, San Francisco  
+Attraction: Palace of Fine Arts Theatre, San Francisco; Ghirardelli Square, San Francisco  
+Lunch: Good Mong Kok Bakery, San Francisco  
+Dinner: Mo's Grill, San Francisco  
+Accommodation: Updated Private Bedroom with Ensuite Bathroom., San Francisco  
+Event: -  
+Point of Interest List: Updated Private Bedroom with Ensuite Bathroom., stay from 07:00 to 08:30, nearest transit: 1111 8th Street (CCA/Adobe), 5986m away; The Codmother Fish & Chips, visit from 09:00 to 09:45, nearest transit: Mission @ Spear (Embarcadero), 2616m away; Palace of Fine Arts Theatre, visit from 10:30 to 13:00, nearest transit: Civic Center BART (9th and Market), 4025m away; Good Mong Kok Bakery, visit from 13:30 to 14:30, nearest transit: Powell @ 22 4th, 1142m away; Ghirardelli Square, visit from 15:00 to 17:15, nearest transit: Powell @ 22 4th, 2688m away; Mo's Grill, visit from 19:00 to 20:00, nearest transit: Mission @ Spear (Embarcadero), 1392m away; Updated Private Bedroom with Ensuite Bathroom., stay from 21:00 to 07:00, nearest transit: 1111 8th Street (CCA/Adobe), 5986m away.  
+
+Day 3:  
+Current City: from San Francisco to Albuquerque  
+Transportation: Flight Number: F0584696, from San Francisco to Albuquerque, Departure Time: 19:29, Arrival Time: 22:47  
+Breakfast: Capital Restaurant, San Francisco  
+Attraction: Exploratorium, San Francisco  
+Lunch: The Codmother Fish & Chips, San Francisco  
+Dinner: Good Mong Kok Bakery, San Francisco  
+Accommodation: -  
+Event: -  
+Point of Interest List: Updated Private Bedroom with Ensuite Bathroom., stay from 07:00 to 08:00, nearest transit: 1111 8th Street (CCA/Adobe), 5986m away; Capital Restaurant, visit from 08:30 to 09:15, nearest transit: Powell @ 22 4th, 972m away; Exploratorium, visit from 10:00 to 12:15, nearest transit: Mission @ Spear (Embarcadero), 1042m away; The Codmother Fish & Chips, visit from 12:45 to 13:45, nearest transit: Mission @ Spear (Embarcadero), 2616m away; Good Mong Kok Bakery, visit from 16:00 to 17:00, nearest transit: Powell @ 22 4th, 1142m away."
+19,qwen,"Travel Plan:
+
+Day 1:
+Current City: from Los Angeles to Reno
+Transportation: Flight Number: F3164054, from Los Angeles to Reno, Departure Time: 12:43, Arrival Time: 14:04
+Breakfast: -
+Attraction: Truckee River Walk, Reno
+Lunch: Two Chicks Reno, Reno
+Dinner: Purple Parrot, Reno
+Accommodation: Evie's Studio, Reno
+Event: -
+Point of Interest List: Evie's Studio, stay from 14:30 to 15:00, nearest transit: Prater Way and Shriver Boulevard, 255m away; Two Chicks Reno, visit from 15:30 to 16:30, nearest transit: S Virginia Street and Thoma Street, 51m away; Truckee River Walk, visit from 17:00 to 20:00, nearest transit: Arlington Avenue at Wingfield Park, 157m away; Purple Parrot, visit from 20:30 to 21:30, nearest transit: S Virginia Street and W Peckham Lane, 36m away; Evie's Studio, stay from 22:00 to 07:00, nearest transit: Prater Way and Shriver Boulevard, 255m away.
+
+Day 2:
+Current City: Reno
+Transportation: -
+Breakfast: Peg's Glorified Ham n Eggs, Reno
+Attraction: Virginia Lake Park, Reno
+Lunch: The Buffet, Reno
+Dinner: Twisted Fork, Reno
+Accommodation: Evie's Studio, Reno
+Event: Dragon Lights Reno Arts & Theatre, 1595 N Sierra St, 2024-11-08
+Point of Interest List: Evie's Studio, stay from 07:00 to 08:30, nearest transit: Prater Way and Shriver Boulevard, 255m away; Peg's Glorified Ham n Eggs, visit from 09:00 to 10:00, nearest transit: Liberty Street Station, 93m away; Virginia Lake Park, visit from 10:30 to 15:00, nearest transit: Lakeside Drive and Brinkby Avenue, 39m away; The Buffet, visit from 15:30 to 16:30, nearest transit: W 4th Street and N Arlington Avenue, 105m away; Dragon Lights Reno Arts & Theatre, visit from 17:00 to 19:30, nearest transit: Lawlor Station, 214m away; Twisted Fork, visit from 20:00 to 21:00, nearest transit: Double R Boulevard and Double Diamond Parkway, 1366m away; Evie's Studio, stay from 21:30 to 07:00, nearest transit: Prater Way and Shriver Boulevard, 255m away.
+
+Day 3:
+Current City: from Reno to Los Angeles
+Transportation: Flight Number: F0625645, from Reno to Los Angeles, Departure Time: 17:56, Arrival Time: 19:19
+Breakfast: Squeeze In NW Reno, Reno
+Attraction: Reno Riverwalk District, Reno
+Lunch: Stone House Cafe, Reno
+Dinner: -
+Accommodation: -
+Event: -
+Point of Interest List: Evie's Studio, stay from 07:00 to 08:30, nearest transit: Prater Way and Shriver Boulevard, 255m away; Squeeze In NW Reno, visit from 09:00 to 10:00, nearest transit: W 7th Street and N McCarran Boulevard, 411m away; Reno Riverwalk District, visit from 10:30 to 13:30, nearest transit: N Arlington Avenue and W 2nd Street, 218m away; Stone House Cafe, visit from 14:00 to 15:00, nearest transit: W Plumb Lane and S Arlington Avenue, 68m away."
+20,qwen,"Travel Plan:
+Day 1:
+Current City: from Nashville to Charleston
+Transportation: Flight Number: F0656100, from Nashville to Charleston, Departure Time: 09:40, Arrival Time: 11:47
+Breakfast: -
+Attraction: Charleston Waterfront Park, Charleston
+Lunch: Church and Union Charleston, Charleston
+Dinner: Revival, Charleston
+Accommodation: Lodge Alley Inn Steps to Charleston Harbor -Studio, Charleston
+Event: -
+Point of Interest List: Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 12:30 to 13:00, nearest transit: East Bay St / Vendue Range, 68.87m away; Church and Union Charleston, visit from 13:30 to 14:30, nearest transit: Market St / East Bay St, 68.44m away; Charleston Waterfront Park, visit from 15:00 to 18:45, nearest transit: Vendue Range / Concord St, 19.17m away; Revival, visit from 19:30 to 20:30, nearest transit: East Bay St / Vendue Range, 37.70m away; Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 21:00 to 07:00, nearest transit: East Bay St / Vendue Range, 68.87m away.
+
+Day 2:
+Current City: Charleston
+Transportation: -
+Breakfast: Toast! All Day, Charleston
+Attraction: The Citadel, Charleston; Rainbow Row, Charleston
+Lunch: Peninsula Grill, Charleston
+Dinner: Halls Chophouse Charleston, Charleston
+Accommodation: Lodge Alley Inn Steps to Charleston Harbor -Studio, Charleston
+Event: -
+Point of Interest List: Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 07:00 to 08:30, nearest transit: East Bay St / Vendue Range, 68.87m away; Toast! All Day, visit from 09:00 to 09:45, nearest transit: Warren St / St Philip St, 116.47m away; The Citadel, visit from 10:30 to 13:30, nearest transit: Elmwood Ave / Moultrie St, 174.87m away; Peninsula Grill, visit from 14:00 to 15:00, nearest transit: Market St / Meeting St, 23.88m away; Rainbow Row, visit from 15:30 to 18:30, nearest transit: Broad St / Church St, 215.05m away; Halls Chophouse Charleston, visit from 19:30 to 21:00, nearest transit: King St / Vanderhorst St, 123.37m away; Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 21:30 to 07:00, nearest transit: East Bay St / Vendue Range, 68.87m away.
+
+Day 3:
+Current City: from Charleston to Nashville
+Transportation: Flight Number: F3131938, from Charleston to Nashville, Departure Time: 19:44, Arrival Time: 20:16
+Breakfast: Eli's Table, Charleston
+Attraction: The Charleston Museum, Charleston; Charleston City Market, Charleston
+Lunch: 167 Raw Oyster Bar, Charleston
+Dinner: -
+Accommodation: -
+Event: -
+Point of Interest List: Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 07:00 to 08:30, nearest transit: East Bay St / Vendue Range, 68.87m away; Eli's Table, visit from 09:00 to 09:45, nearest transit: Meeting St / Queen St, 19.72m away; The Charleston Museum, visit from 10:30 to 13:30, nearest transit: Charleston Museum / Visitors Center, 4.15m away; 167 Raw Oyster Bar, visit from 14:00 to 15:00, nearest transit: King St / Clifford St, 22.69m away; Charleston City Market, visit from 15:30 to 17:45, nearest transit: Market St / Meeting St, 50.09m away."

@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Boston to Tampa",
+        "transportation": "Flight Number: F0306319, from Boston to Tampa, Departure Time: 07:05, Arrival Time: 10:09",
+        "breakfast": "Daily Eats, Tampa",
+        "attraction": "Tampa Riverwalk, Tampa; The Florida Aquarium, Tampa",
+        "lunch": "Columbia Restaurant, Tampa",
+        "dinner": "Ocean Prime, Tampa",
+        "accommodation": "The Gardens, Tampa",
+        "event": "-",
+        "point_of_interest_list": "The Gardens, stay from 10:30 to 11:00, nearest transit: U Mall to MSC, 13888m away; Daily Eats, visit from 11:00 to 11:45, nearest transit: Busch Gardens Employee Entrance, 13493m away; Tampa Riverwalk, visit from 12:00 to 15:00, nearest transit: Busch Gardens Employee Entrance, 11564m away; Columbia Restaurant, visit from 15:30 to 16:30, nearest transit: Busch Gardens Employee Entrance, 9370m away; The Florida Aquarium, visit from 17:00 to 20:30, nearest transit: Busch Gardens Employee Entrance, 11276m away; Ocean Prime, visit from 21:00 to 22:00, nearest transit: Busch Gardens Employee Entrance, 13591m away; The Gardens, stay from 22:30 to 07:00, nearest transit: U Mall to MSC, 13888m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Tampa",
+        "transportation": "-",
+        "breakfast": "Oxford Exchange, Tampa",
+        "attraction": "Busch Gardens, Tampa; Tampa Theatre, Tampa",
+        "lunch": "Bella's Italian Cafe, Tampa",
+        "dinner": "Bern's Steak House, Tampa",
+        "accommodation": "The Gardens, Tampa",
+        "event": "-",
+        "point_of_interest_list": "The Gardens, stay from 07:00 to 08:30, nearest transit: U Mall to MSC, 13888m away; Oxford Exchange, visit from 09:00 to 09:45, nearest transit: Busch Gardens Employee Entrance, 11713m away; Busch Gardens, visit from 10:00 to 15:00, nearest transit: Busch Gardens Employee Entrance, 618m away; Bella's Italian Cafe, visit from 15:30 to 16:30, nearest transit: Busch Gardens Employee Entrance, 14152m away; Tampa Theatre, visit from 17:00 to 19:30, nearest transit: Busch Gardens Employee Entrance, 10975m away; Bern's Steak House, visit from 20:00 to 21:00, nearest transit: Busch Gardens Employee Entrance, 13852m away; The Gardens, stay from 21:30 to 07:00, nearest transit: U Mall to MSC, 13888m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Tampa to Boston",
+        "transportation": "Flight Number: F0278933, from Tampa to Boston, Departure Time: 15:53, Arrival Time: 18:50",
+        "breakfast": "Daily Eats, Tampa",
+        "attraction": "Tampa Bay History Center, Tampa",
+        "lunch": "Yummy House China Bistro, Tampa",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "The Gardens, stay from 07:00 to 08:30, nearest transit: U Mall to MSC, 13888m away; Daily Eats, visit from 09:00 to 09:45, nearest transit: Busch Gardens Employee Entrance, 13493m away; Tampa Bay History Center, visit from 10:00 to 13:00, nearest transit: Busch Gardens Employee Entrance, 11559m away; Yummy House China Bistro, visit from 13:30 to 14:30, nearest transit: Busch Gardens Employee Entrance, 5275m away"
+    }
+]

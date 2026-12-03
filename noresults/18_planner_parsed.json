@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Albuquerque to San Francisco",
+        "transportation": "Flight Number: F0616169, from Albuquerque to San Francisco, Departure Time: 07:24, Arrival Time: 09:08",
+        "breakfast": "Good Mong Kok Bakery, San Francisco",
+        "attraction": "Ferry Building Marketplace, San Francisco",
+        "lunch": "Mo's Grill, San Francisco",
+        "dinner": "Capital Restaurant, San Francisco",
+        "accommodation": "Updated Private Bedroom with Ensuite Bathroom., San Francisco",
+        "event": "-",
+        "point_of_interest_list": "Updated Private Bedroom with Ensuite Bathroom., stay from 09:30 to 10:00, nearest transit: 1111 8th Street (CCA/Adobe), 5986m away; Good Mong Kok Bakery, visit from 10:30 to 11:15, nearest transit: Powell @ 22 4th, 1142m away; Ferry Building Marketplace, visit from 11:45 to 14:00, nearest transit: Mission @ Spear (Embarcadero), 334m away; Mo's Grill, visit from 14:30 to 15:30, nearest transit: Mission @ Spear (Embarcadero), 1392m away; Capital Restaurant, visit from 19:00 to 20:00, nearest transit: Powell @ 22 4th, 972m away; Updated Private Bedroom with Ensuite Bathroom., stay from 21:00 to 07:00, nearest transit: 1111 8th Street (CCA/Adobe), 5986m away"
+    },
+    {
+        "days": 2,
+        "current_city": "San Francisco",
+        "transportation": "-",
+        "breakfast": "The Codmother Fish & Chips, San Francisco",
+        "attraction": "Palace of Fine Arts Theatre, San Francisco; Ghirardelli Square, San Francisco",
+        "lunch": "Good Mong Kok Bakery, San Francisco",
+        "dinner": "Mo's Grill, San Francisco",
+        "accommodation": "Updated Private Bedroom with Ensuite Bathroom., San Francisco",
+        "event": "-",
+        "point_of_interest_list": "Updated Private Bedroom with Ensuite Bathroom., stay from 07:00 to 08:30, nearest transit: 1111 8th Street (CCA/Adobe), 5986m away; The Codmother Fish & Chips, visit from 09:00 to 09:45, nearest transit: Mission @ Spear (Embarcadero), 2616m away; Palace of Fine Arts Theatre, visit from 10:30 to 13:00, nearest transit: Civic Center BART (9th and Market), 4025m away; Good Mong Kok Bakery, visit from 13:30 to 14:30, nearest transit: Powell @ 22 4th, 1142m away; Ghirardelli Square, visit from 15:00 to 17:15, nearest transit: Powell @ 22 4th, 2688m away; Mo's Grill, visit from 19:00 to 20:00, nearest transit: Mission @ Spear (Embarcadero), 1392m away; Updated Private Bedroom with Ensuite Bathroom., stay from 21:00 to 07:00, nearest transit: 1111 8th Street (CCA/Adobe), 5986m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from San Francisco to Albuquerque",
+        "transportation": "Flight Number: F0584696, from San Francisco to Albuquerque, Departure Time: 19:29, Arrival Time: 22:47",
+        "breakfast": "Capital Restaurant, San Francisco",
+        "attraction": "Exploratorium, San Francisco",
+        "lunch": "The Codmother Fish & Chips, San Francisco",
+        "dinner": "Good Mong Kok Bakery, San Francisco",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Updated Private Bedroom with Ensuite Bathroom., stay from 07:00 to 08:00, nearest transit: 1111 8th Street (CCA/Adobe), 5986m away; Capital Restaurant, visit from 08:30 to 09:15, nearest transit: Powell @ 22 4th, 972m away; Exploratorium, visit from 10:00 to 12:15, nearest transit: Mission @ Spear (Embarcadero), 1042m away; The Codmother Fish & Chips, visit from 12:45 to 13:45, nearest transit: Mission @ Spear (Embarcadero), 2616m away; Good Mong Kok Bakery, visit from 16:00 to 17:00, nearest transit: Powell @ 22 4th, 1142m away"
+    }
+]

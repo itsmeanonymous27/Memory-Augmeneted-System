@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Tucson to Everett",
+        "transportation": "Flight Number: F0510917, from Tucson to Everett, Departure Time: 14:06, Arrival Time: 17:19",
+        "breakfast": "-",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "Ray's Drive In, Everett",
+        "accommodation": "Large Room with Private Bathroom, Everett",
+        "event": "-",
+        "point_of_interest_list": "Large Room with Private Bathroom, stay from 18:00 to 18:30, nearest transit: BROADWAY & 79TH ST SE - NB, 85m away; Ray's Drive In, visit from 19:00 to 20:00, nearest transit: BROADWAY & 14TH ST - SB, 43m away; Large Room with Private Bathroom, stay from 21:00 to 07:00, nearest transit: BROADWAY & 79TH ST SE - NB, 85m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Everett",
+        "transportation": "-",
+        "breakfast": "Wendy's Country Cafe, Everett",
+        "attraction": "Flying Heritage & Combat Armor Museum, Everett; Schack Art Center, Everett; Howarth Park, Everett",
+        "lunch": "Curries In Everett, Everett",
+        "dinner": "Shawn O'Donnell's American Grill and Irish Pub, Everett",
+        "accommodation": "Large Room with Private Bathroom, Everett",
+        "event": "-",
+        "point_of_interest_list": "Large Room with Private Bathroom, stay from 07:00 to 08:00, nearest transit: BROADWAY & 79TH ST SE - NB, 85m away; Wendy's Country Cafe, visit from 08:15 to 09:00, nearest transit: EVERETT AVE & OAKES AVE - EB, 120m away; Flying Heritage & Combat Armor Museum, visit from 09:30 to 12:30, nearest transit: PAINE FIELD AIRPORT TERMINAL - EB, 983m away; Curries In Everett, visit from 13:00 to 14:00, nearest transit: EVERGREEN WAY & 73RD - SB, 35m away; Schack Art Center, visit from 14:30 to 16:45, nearest transit: WALL ST & HOYT AVE - WB, 78m away; Howarth Park, visit from 17:00 to 18:30, nearest transit: W MUKILTEO BLVD & SEAHURST AVE - WB, 213m away; Shawn O'Donnell's American Grill and Irish Pub, visit from 19:00 to 20:00, nearest transit: MARINER PARK AND RIDE - Bay 4, 661m away; Large Room with Private Bathroom, stay from 21:00 to 07:00, nearest transit: BROADWAY & 79TH ST SE - NB, 85m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Everett to Tucson",
+        "transportation": "Flight Number: F1794147, from Everett to Tucson, Departure Time: 10:24, Arrival Time: 13:32",
+        "breakfast": "Nick's Jr Burgers and Gyros, Everett",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Large Room with Private Bathroom, stay from 07:00 to 07:30, nearest transit: BROADWAY & 79TH ST SE - NB, 85m away; Nick's Jr Burgers and Gyros, visit from 07:45 to 08:30, nearest transit: EVERGREEN WAY & 59TH ST SE - SB, 69m away"
+    }
+]

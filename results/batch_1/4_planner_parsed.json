@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Albany to Nashville",
+        "transportation": "Flight Number: F2564746, from Albany to Nashville, Departure Time: 11:10, Arrival Time: 12:20",
+        "breakfast": "-",
+        "attraction": "Country Music Hall of Fame and Museum, Nashville",
+        "lunch": "The Farm House, Nashville",
+        "dinner": "Ole Red, Nashville",
+        "accommodation": "12 South Original - Restored craftsman from 1905!, Nashville",
+        "event": "-",
+        "point_of_interest_list": "12 South Original - Restored craftsman from 1905!, stay from 12:30 to 13:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; The Farm House, visit from 13:00 to 14:00, nearest transit: CONVENTION CENTER STATION OUTBOUND, 114.93m away; Country Music Hall of Fame and Museum, visit from 14:30 to 17:30, nearest transit: CONVENTION CENTER STATION OUTBOUND, 106.41m away; Ole Red, visit from 19:00 to 20:00, nearest transit: BROADWAY AVE & 3RD AVE WB, 17.30m away; 12 South Original - Restored craftsman from 1905!, stay from 21:00 to 07:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Nashville",
+        "transportation": "-",
+        "breakfast": "1 Kitchen, Nashville",
+        "attraction": "Ryman Auditorium, Nashville; Centennial Park, Nashville",
+        "lunch": "Pelato, Nashville",
+        "dinner": "The Southern Steak & Oyster, Nashville",
+        "accommodation": "12 South Original - Restored craftsman from 1905!, Nashville",
+        "event": "The Deslondes with Special Guest Sabine McCalla, 56-58 South 12th Street",
+        "point_of_interest_list": "12 South Original - Restored craftsman from 1905!, stay from 07:00 to 08:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; 1 Kitchen, visit from 08:00 to 09:00, nearest transit: 8TH AVE S & DEMONBREUN ST SB, 67.82m away; Ryman Auditorium, visit from 09:30 to 12:15, nearest transit: 5TH AVE N & COMMERCE ST NB, 76.95m away; Pelato, visit from 12:45 to 13:45, nearest transit: 3RD AVE N & MONROE ST SB, 31.56m away; Centennial Park, visit from 14:00 to 18:15, nearest transit: WEST END AVE & 27TH AVE S WB, 441.64m away; The Southern Steak & Oyster, visit from 19:00 to 20:00, nearest transit: CONVENTION CENTER STATION OUTBOUND, 153.98m away; 12 South Original - Restored craftsman from 1905!, stay from 21:00 to 07:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Nashville to Albany",
+        "transportation": "Flight Number: F1348960, from Nashville to Albany, Departure Time: 12:31, Arrival Time: 15:32",
+        "breakfast": "Puckett's 5th & Church, Nashville",
+        "attraction": "Downtown Nashville, Nashville",
+        "lunch": "-",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "12 South Original - Restored craftsman from 1905!, stay from 07:00 to 07:30, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; Puckett's 5th & Church, visit from 07:30 to 08:30, nearest transit: 5TH AVE N & CHURCH ST NB, 39.47m away; Downtown Nashville, visit from 08:45 to 11:15, nearest transit: 5TH AVE N & COMMERCE ST NB, 140.94m away"
+    }
+]

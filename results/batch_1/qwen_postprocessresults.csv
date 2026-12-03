@@ -1,0 +1,153 @@
+query_id,model,generated_plan
+1,qwen,"[
+  {
+    ""days"": 1,
+    ""current_city"": ""from Indianapolis to Huntsville"",
+    ""transportation"": ""Self-driving, from Indianapolis to Huntsville, Departure Time: 07:00, Arrival Time: 14:32"",
+    ""breakfast"": ""-"",
+    ""attraction"": ""Twickenham, Huntsville"",
+    ""lunch"": ""-"",
+    ""dinner"": ""Phil Sandoval's, Huntsville"",
+    ""accommodation"": ""The Nest: Downtown Huntsville, Walk Everywhere, Huntsville"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""The Nest: Downtown Huntsville, Walk Everywhere, stay from 14:32 to 15:00, nearest transit: Andrew Jackson at Ward SB, 64m away; Twickenham, visit from 15:00 to 17:30, nearest transit: Gallatin St at Lowe Ave, 728m away; Phil Sandoval's, visit from 18:30 to 20:00, nearest transit: Target Shopping Center, 151m away; The Nest: Downtown Huntsville, Walk Everywhere, stay from 20:30 to 07:00, nearest transit: Andrew Jackson at Ward SB, 64m away.""
+  },
+  {
+    ""days"": 2,
+    ""current_city"": ""Huntsville"",
+    ""transportation"": ""-"",
+    ""breakfast"": ""Blue Plate Cafe, Huntsville"",
+    ""attraction"": ""U.S. Space and Rocket Center, Huntsville; Burritt on the Mountain, Huntsville"",
+    ""lunch"": ""The Boot Pizzeria, Huntsville"",
+    ""dinner"": ""Nick's Ristorante, Huntsville"",
+    ""accommodation"": ""The Nest: Downtown Huntsville, Walk Everywhere, Huntsville"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""The Nest: Downtown Huntsville, Walk Everywhere, stay from 07:00 to 08:00, nearest transit: Andrew Jackson at Ward SB, 64m away; Blue Plate Cafe, visit from 08:00 to 09:00, nearest transit: Triana at 6th Ave NB, 183m away; U.S. Space and Rocket Center, visit from 09:30 to 11:45, nearest transit: Space and Rocket Center, 175m away; The Boot Pizzeria, visit from 12:00 to 13:30, nearest transit: Meadowbrook on Memorial Pkwy SB, 756m away; Burritt on the Mountain, visit from 14:00 to 17:00, nearest transit: Whitesburg Dr at Central Ave NB, 3246m away; Nick's Ristorante, visit from 18:00 to 19:30, nearest transit: Weatherly at Bailey Cove SB, 74m away; The Nest: Downtown Huntsville, Walk Everywhere, stay from 20:00 to 07:00, nearest transit: Andrew Jackson at Ward SB, 64m away.""
+  },
+  {
+    ""days"": 3,
+    ""current_city"": ""from Huntsville to Indianapolis"",
+    ""transportation"": ""Self-driving, from Huntsville to Indianapolis, Departure Time: 13:00, Arrival Time: 20:32"",
+    ""breakfast"": ""City Cafe Diner, Huntsville"",
+    ""attraction"": ""Harrison Brothers Hardware, Huntsville"",
+    ""lunch"": ""Four Leaves Asian Restaurant, Huntsville"",
+    ""dinner"": ""-"",
+    ""accommodation"": ""-"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""The Nest: Downtown Huntsville, Walk Everywhere, stay from 07:00 to 07:30, nearest transit: Andrew Jackson at Ward SB, 64m away; City Cafe Diner, visit from 07:30 to 08:30, nearest transit: Drake Ave Academy Sports, 136m away; Harrison Brothers Hardware, visit from 09:00 to 10:30, nearest transit: Russell Erskine Apartments, 275m away; Four Leaves Asian Restaurant, visit from 11:00 to 12:30, nearest transit: Walmart - University Dr, 3286m away.""
+  }
+]"
+2,qwen,"[
+  {
+    ""days"": 1,
+    ""current_city"": ""from Washington to Savannah"",
+    ""transportation"": ""Self-driving, from Washington to Savannah, Departure Time: 06:00, Arrival Time: 16:42"",
+    ""breakfast"": ""-"",
+    ""attraction"": ""-"",
+    ""lunch"": ""-"",
+    ""dinner"": ""17 Hundred 90 Restaurant, Savannah"",
+    ""accommodation"": ""Luxe Townhome in Historic Downtown Savannah, Savannah"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Luxe Townhome in Historic Downtown Savannah, stay from 17:00 to 17:30, nearest transit: PRICE & LIBERTY SB, 57m away; 17 Hundred 90 Restaurant, visit from 18:00 to 19:30, nearest transit: OGLETHORPE & ABERCORN WB, 150m away; Luxe Townhome in Historic Downtown Savannah, stay from 20:00 to 07:00, nearest transit: PRICE & LIBERTY SB, 57m away.""
+  },
+  {
+    ""days"": 2,
+    ""current_city"": ""Savannah"",
+    ""transportation"": ""-"",
+    ""breakfast"": ""Goose Feathers Cafe & Bakery, Savannah"",
+    ""attraction"": ""SCADstory, Savannah; City Market, Savannah"",
+    ""lunch"": ""The Collins Quarter, Savannah"",
+    ""dinner"": ""Stone & Webster Chophouse, Savannah"",
+    ""accommodation"": ""Luxe Townhome in Historic Downtown Savannah, Savannah"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Luxe Townhome in Historic Downtown Savannah, stay from 07:00 to 08:30, nearest transit: PRICE & LIBERTY SB, 57m away; Goose Feathers Cafe & Bakery, visit from 09:00 to 09:45, nearest transit: CONGRESS & JEFFERSON, 51m away; SCADstory, visit from 10:30 to 13:30, nearest transit: DRAYTON & CHARLTON, 101m away; The Collins Quarter, visit from 14:00 to 15:00, nearest transit: OGLETHORPE & BULL WB, 19m away; City Market, visit from 15:30 to 17:45, nearest transit: CONGRESS & JEFFERSON, 52m away; Stone & Webster Chophouse, visit from 19:00 to 20:30, nearest transit: CONGRESS & JEFFERSON, 441m away; Luxe Townhome in Historic Downtown Savannah, stay from 21:00 to 07:00, nearest transit: PRICE & LIBERTY SB, 57m away.""
+  },
+  {
+    ""days"": 3,
+    ""current_city"": ""from Savannah to Washington"",
+    ""transportation"": ""Self-driving, from Savannah to Washington, Departure Time: 08:00, Arrival Time: 18:42"",
+    ""breakfast"": ""Little Duck Diner, Savannah"",
+    ""attraction"": ""-"",
+    ""lunch"": ""-"",
+    ""dinner"": ""-"",
+    ""accommodation"": ""-"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Luxe Townhome in Historic Downtown Savannah, stay from 06:30 to 07:00, nearest transit: PRICE & LIBERTY SB, 57m away; Little Duck Diner, visit from 07:00 to 07:45, nearest transit: BRYAN & BULL, 123m away.""
+  }
+]"
+3,qwen,"[
+  {
+    ""days"": 1,
+    ""current_city"": ""from Chicago to Long Beach"",
+    ""transportation"": ""Flight Number: F0097982, from Chicago to Long Beach, Departure Time: 08:54, Arrival Time: 11:11"",
+    ""breakfast"": ""-"",
+    ""attraction"": ""-"",
+    ""lunch"": ""Long Beach Cafe, Long Beach"",
+    ""dinner"": ""555 East American Steakhouse, Long Beach"",
+    ""accommodation"": ""Modern Ocean Studio w Balcony/5 min to beach, Long Beach"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Modern Ocean Studio w Balcony/5 min to beach, stay from 11:30 to 12:00, nearest transit: Nevada Ave, 3979160.67m away; Long Beach Cafe, visit from 12:30 to 13:30, nearest transit: Nevada Ave, 3924384.10m away; 555 East American Steakhouse, visit from 18:00 to 19:30, nearest transit: Nevada Ave, 3979102.06m away; Modern Ocean Studio w Balcony/5 min to beach, stay from 20:00 to 07:00, nearest transit: Nevada Ave, 3979160.67m away""
+  },
+  {
+    ""days"": 2,
+    ""current_city"": ""Long Beach"",
+    ""transportation"": ""-"",
+    ""breakfast"": ""Dylan's Cottage Bakery & Delicatessen, Long Beach"",
+    ""attraction"": ""Long Beach, Long Beach"",
+    ""lunch"": ""Long Beach Cafe, Long Beach"",
+    ""dinner"": ""L'Opera Ristorante, Long Beach"",
+    ""accommodation"": ""Modern Ocean Studio w Balcony/5 min to beach, Long Beach"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Modern Ocean Studio w Balcony/5 min to beach, stay from 07:00 to 08:30, nearest transit: Nevada Ave, 3979160.67m away; Dylan's Cottage Bakery & Delicatessen, visit from 09:00 to 09:45, nearest transit: Nevada Ave, 4054635.26m away; Long Beach, visit from 10:00 to 14:15, nearest transit: Nevada Ave, 4055419.43m away; Long Beach Cafe, visit from 14:45 to 15:45, nearest transit: Nevada Ave, 3924384.10m away; L'Opera Ristorante, visit from 19:00 to 20:30, nearest transit: Nevada Ave, 3979601.36m away; Modern Ocean Studio w Balcony/5 min to beach, stay from 21:00 to 07:00, nearest transit: Nevada Ave, 3979160.67m away""
+  },
+  {
+    ""days"": 3,
+    ""current_city"": ""from Long Beach to Chicago"",
+    ""transportation"": ""Flight Number: F1589641, from Long Beach to Chicago, Departure Time: 13:06, Arrival Time: 18:53"",
+    ""breakfast"": ""Long Beach Dairy Maid, Long Beach"",
+    ""attraction"": ""-"",
+    ""lunch"": ""-"",
+    ""dinner"": ""-"",
+    ""accommodation"": ""-"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Modern Ocean Studio w Balcony/5 min to beach, stay from 07:00 to 08:30, nearest transit: Nevada Ave, 3979160.67m away; Long Beach Dairy Maid, visit from 09:00 to 09:45, nearest transit: Mineola Ave & Lido Blvd, 334035.46m away""
+  }
+]"
+4,qwen,"[
+  {
+    ""days"": 1,
+    ""current_city"": ""from Albany to Nashville"",
+    ""transportation"": ""Flight Number: F2564746, from Albany to Nashville, Departure Time: 11:10, Arrival Time: 12:20"",
+    ""breakfast"": ""-"",
+    ""attraction"": ""Country Music Hall of Fame and Museum, Nashville"",
+    ""lunch"": ""The Farm House, Nashville"",
+    ""dinner"": ""Ole Red, Nashville"",
+    ""accommodation"": ""12 South Original - Restored craftsman from 1905!, Nashville"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""12 South Original - Restored craftsman from 1905!, stay from 12:30 to 13:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; The Farm House, visit from 13:00 to 14:00, nearest transit: CONVENTION CENTER STATION OUTBOUND, 114.93m away; Country Music Hall of Fame and Museum, visit from 14:30 to 17:30, nearest transit: CONVENTION CENTER STATION OUTBOUND, 106.41m away; Ole Red, visit from 19:00 to 20:00, nearest transit: BROADWAY AVE & 3RD AVE WB, 17.30m away; 12 South Original - Restored craftsman from 1905!, stay from 21:00 to 07:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away""
+  },
+  {
+    ""days"": 2,
+    ""current_city"": ""Nashville"",
+    ""transportation"": ""-"",
+    ""breakfast"": ""1 Kitchen, Nashville"",
+    ""attraction"": ""Ryman Auditorium, Nashville; Centennial Park, Nashville"",
+    ""lunch"": ""Pelato, Nashville"",
+    ""dinner"": ""The Southern Steak & Oyster, Nashville"",
+    ""accommodation"": ""12 South Original - Restored craftsman from 1905!, Nashville"",
+    ""event"": ""The Deslondes with Special Guest Sabine McCalla, 56-58 South 12th Street"",
+    ""point_of_interest_list"": ""12 South Original - Restored craftsman from 1905!, stay from 07:00 to 08:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; 1 Kitchen, visit from 08:00 to 09:00, nearest transit: 8TH AVE S & DEMONBREUN ST SB, 67.82m away; Ryman Auditorium, visit from 09:30 to 12:15, nearest transit: 5TH AVE N & COMMERCE ST NB, 76.95m away; Pelato, visit from 12:45 to 13:45, nearest transit: 3RD AVE N & MONROE ST SB, 31.56m away; Centennial Park, visit from 14:00 to 18:15, nearest transit: WEST END AVE & 27TH AVE S WB, 441.64m away; The Southern Steak & Oyster, visit from 19:00 to 20:00, nearest transit: CONVENTION CENTER STATION OUTBOUND, 153.98m away; 12 South Original - Restored craftsman from 1905!, stay from 21:00 to 07:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away""
+  },
+  {
+    ""days"": 3,
+    ""current_city"": ""from Nashville to Albany"",
+    ""transportation"": ""Flight Number: F1348960, from Nashville to Albany, Departure Time: 12:31, Arrival Time: 15:32"",
+    ""breakfast"": ""Puckett's 5th & Church, Nashville"",
+    ""attraction"": ""Downtown Nashville, Nashville"",
+    ""lunch"": ""-"",
+    ""dinner"": ""-"",
+    ""accommodation"": ""-"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""12 South Original - Restored craftsman from 1905!, stay from 07:00 to 07:30, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; Puckett's 5th & Church, visit from 07:30 to 08:30, nearest transit: 5TH AVE N & CHURCH ST NB, 39.47m away; Downtown Nashville, visit from 08:45 to 11:15, nearest transit: 5TH AVE N & COMMERCE ST NB, 140.94m away""
+  }
+]"

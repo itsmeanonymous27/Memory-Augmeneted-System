@@ -1,0 +1,79 @@
+query_id,model,generated_plan
+1,qwen,"[{""days"":1,""current_city"":""from Hartford to Las Vegas"",""transportation"":""Flight Number: F3772502, from Hartford to Las Vegas, Departure Time: 17:08, Arrival Time: 19:17"",""breakfast"":""-"",""attraction"":""-"",""lunch"":""-"",""dinner"":""Top of the World, Las Vegas"",""accommodation"":""Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, Las Vegas"",""event"":""-"",""point_of_interest_list"":""Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, stay from 19:30 to 20:00, nearest transit: The Strat, 4649m away; Top of the World, visit from 20:30 to 21:30, nearest transit: The Strat, 141m away; Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, stay from 22:00 to 07:00, nearest transit: The Strat, 4649m away""},{""days"":2,""current_city"":""Las Vegas"",""transportation"":""-"",""breakfast"":""Eggscellent, Las Vegas"",""attraction"":""Wynn Las Vegas Casino, Las Vegas; The LINQ Promenade, Las Vegas"",""lunch"":""THE Steak House, Las Vegas"",""dinner"":""Kabuto, Las Vegas"",""accommodation"":""Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, Las Vegas"",""event"":""-"",""point_of_interest_list"":""Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, stay from 07:00 to 08:30, nearest transit: The Strat, 4649m away; Eggscellent, visit from 09:00 to 09:45, nearest transit: The Strat, 4208m away; Wynn Las Vegas Casino, visit from 10:30 to 12:30, nearest transit: The Strat, 2447m away; THE Steak House, visit from 13:00 to 14:30, nearest transit: The Strat, 1364m away; The LINQ Promenade, visit from 15:00 to 17:00, nearest transit: The Strat, 3611m away; Kabuto, visit from 19:00 to 20:30, nearest transit: The Strat, 5301m away; Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, stay from 21:00 to 07:00, nearest transit: The Strat, 4649m away""},{""days"":3,""current_city"":""from Las Vegas to Hartford"",""transportation"":""Flight Number: F0278234, from Las Vegas to Hartford, Departure Time: 23:01, Arrival Time: 06:35"",""breakfast"":""Ameribrunch Cafe, Las Vegas"",""attraction"":""High Roller, Las Vegas"",""lunch"":""PRIME Steakhouse, Las Vegas"",""dinner"":""Primal Steakhouse, Las Vegas"",""accommodation"":""-"",""event"":""-"",""point_of_interest_list"":""Vdara Studio 52nd FL Bellagio Ftns NO RESORT FEES, stay from 07:00 to 08:30, nearest transit: The Strat, 4649m away; Ameribrunch Cafe, visit from 09:00 to 09:45, nearest transit: Fremont East Entertainment District, 394m away; High Roller, visit from 10:30 to 13:30, nearest transit: The Strat, 3481m away; PRIME Steakhouse, visit from 14:00 to 15:30, nearest transit: The Strat, 4189m away; Primal Steakhouse, visit from 19:00 to 20:30, nearest transit: The Strat, 3264m away""}]"
+2,qwen,"[
+  {
+    ""days"": 1,
+    ""current_city"": ""from Charlotte to Houston"",
+    ""transportation"": ""Flight Number: F1073412, from Charlotte to Houston, Departure Time: 06:24, Arrival Time: 07:57"",
+    ""breakfast"": ""The Breakfast Klub, Houston"",
+    ""attraction"": ""Hermann Park, Houston; Houston Zoo, Houston"",
+    ""lunch"": ""The Original Ninfa's, Houston"",
+    ""dinner"": ""Houston's, Houston"",
+    ""accommodation"": ""The Rustic Traveler | 83 Walkability Score, Houston"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""The Rustic Traveler | 83 Walkability Score, stay from 08:00 to 08:30, nearest transit: W 11th St @ Rutland St, 179m away; The Breakfast Klub, visit from 09:00 to 09:45, nearest transit: Ensemble/Hcc Stn SB, 128m away; Hermann Park, visit from 10:00 to 14:15, nearest transit: Cambridge St @ Ben Taub Loop, 356m away; The Original Ninfa's, visit from 14:30 to 15:30, nearest transit: Canal St @ N Delano St, 153m away; Houston Zoo, visit from 16:00 to 19:40, nearest transit: Cambridge St @ Ben Taub Loop, 473m away; Houston's, visit from 20:00 to 21:00, nearest transit: Kirby Dr @ Westpark Dr, 23m away; The Rustic Traveler | 83 Walkability Score, stay from 21:30 to 07:00, nearest transit: W 11th St @ Rutland St, 179m away""
+  },
+  {
+    ""days"": 2,
+    ""current_city"": ""Houston"",
+    ""transportation"": ""-"",
+    ""breakfast"": ""Kenny & Ziggy's New York Deli, Houston"",
+    ""attraction"": ""Buffalo Bayou Park, Houston; Gerald D. Hines Waterwall Park, Houston"",
+    ""lunch"": ""Hugo's, Houston"",
+    ""dinner"": ""Goode Company BBQ, Houston"",
+    ""accommodation"": ""The Rustic Traveler | 83 Walkability Score, Houston"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""The Rustic Traveler | 83 Walkability Score, stay from 07:00 to 08:30, nearest transit: W 11th St @ Rutland St, 179m away; Kenny & Ziggy's New York Deli, visit from 09:00 to 09:45, nearest transit: Ambassador Station NB, 181m away; Buffalo Bayou Park, visit from 10:00 to 14:30, nearest transit: Waugh Dr @ Allen Pkwy, 136m away; Hugo's, visit from 14:45 to 15:45, nearest transit: Westheimer Rd @ Mandell St, 26m away; Gerald D. Hines Waterwall Park, visit from 16:00 to 20:30, nearest transit: West Alabama / Galleria Station SB, 200m away; Goode Company BBQ, visit from 20:45 to 21:45, nearest transit: Kirby Dr @ South Blvd, 43m away; The Rustic Traveler | 83 Walkability Score, stay from 22:00 to 07:00, nearest transit: W 11th St @ Rutland St, 179m away""
+  },
+  {
+    ""days"": 3,
+    ""current_city"": ""from Houston to Charlotte"",
+    ""transportation"": ""Flight Number: F0781496, from Houston to Charlotte, Departure Time: 16:25, Arrival Time: 19:28"",
+    ""breakfast"": ""Goode Company Seafood, Houston"",
+    ""attraction"": ""Discovery Green, Houston"",
+    ""lunch"": ""The Original Ninfa's, Houston"",
+    ""dinner"": ""Houston's, Houston"",
+    ""accommodation"": ""-"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""The Rustic Traveler | 83 Walkability Score, stay from 07:00 to 08:00, nearest transit: W 11th St @ Rutland St, 179m away; Goode Company Seafood, visit from 08:15 to 09:00, nearest transit: Westpark Dr @ Wakeforest St, 142m away; Discovery Green, visit from 09:30 to 12:30, nearest transit: Lamar St @ Austin St, 232m away; The Original Ninfa's, visit from 12:45 to 13:45, nearest transit: Canal St @ N Delano St, 153m away; Houston's, visit from 14:00 to 14:45, nearest transit: Kirby Dr @ Westpark Dr, 23m away""
+  }
+]"
+3,qwen,"[{""days"":1,""current_city"":""from New York to Reno"",""transportation"":""Flight Number: F0818549, from New York to Reno, Departure Time: 19:38, Arrival Time: 22:50"",""breakfast"":""-"",""attraction"":""-"",""lunch"":""-"",""dinner"":""Atlantis Steakhouse, Reno"",""accommodation"":""Deluxe King @ Grand Sierra Resort., Reno"",""event"":""-"",""point_of_interest_list"":""Deluxe King @ Grand Sierra Resort., stay from 23:00 to 23:15, nearest transit: Grand Sierra Resort at Sportsbook, 135m away; Atlantis Steakhouse, visit from 23:15 to 23:50, nearest transit: S Virginia Street and W Peckham Lane, 118m away; Deluxe King @ Grand Sierra Resort., stay from 23:50 to 07:00, nearest transit: Grand Sierra Resort at Sportsbook, 135m away""},{""days"":2,""current_city"":""Reno"",""transportation"":""-"",""breakfast"":""Two Chicks Reno, Reno"",""attraction"":""Virginia Lake Park, Reno; Rancho San Rafael Regional Park, Reno"",""lunch"":""Bimini Steakhouse, Reno"",""dinner"":""Roxy, Reno"",""accommodation"":""Deluxe King @ Grand Sierra Resort., Reno"",""event"":""Dragon Lights Reno"",""point_of_interest_list"":""Deluxe King @ Grand Sierra Resort., stay from 07:00 to 08:00, nearest transit: Grand Sierra Resort at Sportsbook, 135m away; Two Chicks Reno, visit from 08:30 to 09:15, nearest transit: S Virginia Street and Thoma Street, 51m away; Virginia Lake Park, visit from 09:30 to 14:00, nearest transit: Lakeside Drive and Brinkby Avenue, 39m away; Bimini Steakhouse, visit from 14:30 to 15:30, nearest transit: South Virginia Street at Peppermill Casino, 176m away; Rancho San Rafael Regional Park, visit from 16:00 to 20:30, nearest transit: Lawlor Station, 214m away; Dragon Lights Reno, visit from 21:00 to 22:30, nearest transit: Lawlor Station, 214m away; Roxy, visit from 22:45 to 23:45, nearest transit: North Virginia Street and 5th Street, 168m away; Deluxe King @ Grand Sierra Resort., stay from 23:45 to 07:00, nearest transit: Grand Sierra Resort at Sportsbook, 135m away""},{""days"":3,""current_city"":""from Reno to New York"",""transportation"":""Flight Number: F3326744, from Reno to New York, Departure Time: 23:54, Arrival Time: 07:47"",""breakfast"":""Peg's Glorified Ham n Eggs, Reno"",""attraction"":""Animal Ark, Reno"",""lunch"":""Bricks Restaurant & Wine Bar, Reno"",""dinner"":""Lulou's Restaurant, Reno"",""accommodation"":""-"",""event"":""Nevada Wolfpack Mens Basketball vs. Sam Houston State"",""point_of_interest_list"":""Deluxe King @ Grand Sierra Resort., stay from 07:00 to 08:00, nearest transit: Grand Sierra Resort at Sportsbook, 135m away; Peg's Glorified Ham n Eggs, visit from 08:30 to 09:15, nearest transit: Liberty Street Station, 93m away; Animal Ark, visit from 09:30 to 14:00, nearest transit: Echo Avenue and Mt Bismark Street, 14383m away; Bricks Restaurant & Wine Bar, visit from 14:30 to 15:30, nearest transit: Regency Way Station, 81m away; Nevada Wolfpack Mens Basketball vs. Sam Houston State, visit from 19:00 to 21:00, nearest transit: N Virginia Street at Planetarium, 386m away; Lulou's Restaurant, visit from 21:30 to 22:30, nearest transit: S Virginia Street and Mt Rose Street, 96m away""}]"
+4,qwen,"[
+  {
+    ""days"": 1,
+    ""current_city"": ""from Denver to San Diego"",
+    ""transportation"": ""Flight Number: F0531438, from Denver to San Diego, Departure Time: 11:12, Arrival Time: 12:23"",
+    ""breakfast"": ""-"",
+    ""attraction"": ""Sunset Cliffs Natural Park, San Diego"",
+    ""lunch"": ""Casa Guadalajara, San Diego"",
+    ""dinner"": ""El Agave Restaurant & Tequileria, San Diego"",
+    ""accommodation"": ""Safe Hip Quiet GARDEN STUDIO / Northpark, San Diego"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Safe Hip Quiet GARDEN STUDIO / Northpark, stay from 12:45 to 13:15, nearest transit: 30th St & Dwight St, 532m away; Casa Guadalajara, visit from 13:30 to 14:30, nearest transit: Taylor St & Juan St, 51m away; Sunset Cliffs Natural Park, visit from 15:00 to 19:30, nearest transit: Catalina Bl & Garden Ln, 722m away; El Agave Restaurant & Tequileria, visit from 20:00 to 21:00, nearest transit: Sunset Bl & Witherby St, 470m away; Safe Hip Quiet GARDEN STUDIO / Northpark, stay from 21:30 to 07:00, nearest transit: 30th St & Dwight St, 532m away""
+  },
+  {
+    ""days"": 2,
+    ""current_city"": ""San Diego"",
+    ""transportation"": ""-"",
+    ""breakfast"": ""Morning Glory, San Diego"",
+    ""attraction"": ""La Jolla Cove, San Diego; Mission Beach, San Diego"",
+    ""lunch"": ""The Butcher Shop, San Diego"",
+    ""dinner"": ""Covewood Restaurant, San Diego"",
+    ""accommodation"": ""Safe Hip Quiet GARDEN STUDIO / Northpark, San Diego"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Safe Hip Quiet GARDEN STUDIO / Northpark, stay from 07:00 to 08:30, nearest transit: 30th St & Dwight St, 532m away; Morning Glory, visit from 09:00 to 09:45, nearest transit: India St & Cedar St, 93m away; La Jolla Cove, visit from 10:30 to 14:45, nearest transit: Silverado St & Herschel Av, 579m away; The Butcher Shop, visit from 15:00 to 16:00, nearest transit: Kearny Villa Rd & Kearny Villa Way, 78m away; Mission Beach, visit from 16:30 to 20:45, nearest transit: W Mission Bay Dr & Mission Bl, 219m away; Covewood Restaurant, visit from 21:00 to 22:00, nearest transit: Morena Bl & Asher St, 355m away; Safe Hip Quiet GARDEN STUDIO / Northpark, stay from 22:30 to 07:00, nearest transit: 30th St & Dwight St, 532m away""
+  },
+  {
+    ""days"": 3,
+    ""current_city"": ""from San Diego to Denver"",
+    ""transportation"": ""Flight Number: F0367762, from San Diego to Denver, Departure Time: 15:38, Arrival Time: 18:49"",
+    ""breakfast"": ""Morning Glory, San Diego"",
+    ""attraction"": ""Balboa Park, San Diego"",
+    ""lunch"": ""La Puerta, San Diego"",
+    ""dinner"": ""-"",
+    ""accommodation"": ""-"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Safe Hip Quiet GARDEN STUDIO / Northpark, stay from 07:00 to 08:00, nearest transit: 30th St & Dwight St, 532m away; Morning Glory, visit from 08:30 to 09:15, nearest transit: India St & Cedar St, 93m away; Balboa Park, visit from 09:30 to 12:30, nearest transit: Park Bl & Village Pl, 372m away; La Puerta, visit from 12:45 to 13:45, nearest transit: 4th Av & G St, 127m away""
+  }
+]"

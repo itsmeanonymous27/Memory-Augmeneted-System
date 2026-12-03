@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Denver to San Diego",
+        "transportation": "Flight Number: F0531438, from Denver to San Diego, Departure Time: 11:12, Arrival Time: 12:23",
+        "breakfast": "-",
+        "attraction": "Sunset Cliffs Natural Park, San Diego",
+        "lunch": "Casa Guadalajara, San Diego",
+        "dinner": "El Agave Restaurant & Tequileria, San Diego",
+        "accommodation": "Safe Hip Quiet GARDEN STUDIO / Northpark, San Diego",
+        "event": "-",
+        "point_of_interest_list": "Safe Hip Quiet GARDEN STUDIO / Northpark, stay from 12:45 to 13:15, nearest transit: 30th St & Dwight St, 532m away; Casa Guadalajara, visit from 13:30 to 14:30, nearest transit: Taylor St & Juan St, 51m away; Sunset Cliffs Natural Park, visit from 15:00 to 19:30, nearest transit: Catalina Bl & Garden Ln, 722m away; El Agave Restaurant & Tequileria, visit from 20:00 to 21:00, nearest transit: Sunset Bl & Witherby St, 470m away; Safe Hip Quiet GARDEN STUDIO / Northpark, stay from 21:30 to 07:00, nearest transit: 30th St & Dwight St, 532m away"
+    },
+    {
+        "days": 2,
+        "current_city": "San Diego",
+        "transportation": "-",
+        "breakfast": "Morning Glory, San Diego",
+        "attraction": "La Jolla Cove, San Diego; Mission Beach, San Diego",
+        "lunch": "The Butcher Shop, San Diego",
+        "dinner": "Covewood Restaurant, San Diego",
+        "accommodation": "Safe Hip Quiet GARDEN STUDIO / Northpark, San Diego",
+        "event": "-",
+        "point_of_interest_list": "Safe Hip Quiet GARDEN STUDIO / Northpark, stay from 07:00 to 08:30, nearest transit: 30th St & Dwight St, 532m away; Morning Glory, visit from 09:00 to 09:45, nearest transit: India St & Cedar St, 93m away; La Jolla Cove, visit from 10:30 to 14:45, nearest transit: Silverado St & Herschel Av, 579m away; The Butcher Shop, visit from 15:00 to 16:00, nearest transit: Kearny Villa Rd & Kearny Villa Way, 78m away; Mission Beach, visit from 16:30 to 20:45, nearest transit: W Mission Bay Dr & Mission Bl, 219m away; Covewood Restaurant, visit from 21:00 to 22:00, nearest transit: Morena Bl & Asher St, 355m away; Safe Hip Quiet GARDEN STUDIO / Northpark, stay from 22:30 to 07:00, nearest transit: 30th St & Dwight St, 532m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from San Diego to Denver",
+        "transportation": "Flight Number: F0367762, from San Diego to Denver, Departure Time: 15:38, Arrival Time: 18:49",
+        "breakfast": "Morning Glory, San Diego",
+        "attraction": "Balboa Park, San Diego",
+        "lunch": "La Puerta, San Diego",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Safe Hip Quiet GARDEN STUDIO / Northpark, stay from 07:00 to 08:00, nearest transit: 30th St & Dwight St, 532m away; Morning Glory, visit from 08:30 to 09:15, nearest transit: India St & Cedar St, 93m away; Balboa Park, visit from 09:30 to 12:30, nearest transit: Park Bl & Village Pl, 372m away; La Puerta, visit from 12:45 to 13:45, nearest transit: 4th Av & G St, 127m away"
+    }
+]

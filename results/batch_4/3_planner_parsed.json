@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Tucson to Everett",
+        "transportation": "Flight Number: F0510917, from Tucson to Everett, Departure Time: 14:06, Arrival Time: 17:19",
+        "breakfast": "-",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "Ray's Drive In, Everett",
+        "accommodation": "Cozy room/hospital, EvCC, Naval, Everett",
+        "event": "-",
+        "point_of_interest_list": "Cozy room/hospital, EvCC, Naval, stay from 18:00 to 18:30, nearest transit: N BROADWAY & 7TH ST - NB, 388m away; Ray's Drive In, visit from 19:00 to 20:00, nearest transit: BROADWAY & 14TH ST - SB, 43m away; Cozy room/hospital, EvCC, Naval, stay from 21:00 to 07:00, nearest transit: N BROADWAY & 7TH ST - NB, 388m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Everett",
+        "transportation": "-",
+        "breakfast": "Wendy's Country Cafe, Everett",
+        "attraction": "Museum of Flight Restoration Center, Everett; Howarth Park, Everett; Schack Art Center, Everett",
+        "lunch": "Curries In Everett, Everett",
+        "dinner": "J Ramen and Sushi, Everett",
+        "accommodation": "Cozy room/hospital, EvCC, Naval, Everett",
+        "event": "-",
+        "point_of_interest_list": "Cozy room/hospital, EvCC, Naval, stay from 07:00 to 08:30, nearest transit: N BROADWAY & 7TH ST - NB, 388m away; Wendy's Country Cafe, visit from 09:00 to 09:45, nearest transit: EVERETT AVE & OAKES AVE - EB, 120m away; Museum of Flight Restoration Center, visit from 10:30 to 13:30, nearest transit: 100TH ST SW & 29TH AVE W - WB, 60m away; Curries In Everett, visit from 14:00 to 15:00, nearest transit: EVERGREEN WAY & 73RD - SB, 35m away; Howarth Park, visit from 15:30 to 18:00, nearest transit: W MUKILTEO BLVD & SEAHURST AVE - WB, 213m away; Schack Art Center, visit from 18:30 to 20:00, nearest transit: WALL ST & HOYT AVE - WB, 78m away; J Ramen and Sushi, visit from 20:30 to 21:30, nearest transit: W MARINE VIEW DR & CALIFORNIA ST - SB, 193m away; Cozy room/hospital, EvCC, Naval, stay from 22:00 to 07:00, nearest transit: N BROADWAY & 7TH ST - NB, 388m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Everett to Tucson",
+        "transportation": "Flight Number: F1794147, from Everett to Tucson, Departure Time: 10:24, Arrival Time: 13:32",
+        "breakfast": "Wendy's Country Cafe, Everett",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Cozy room/hospital, EvCC, Naval, stay from 07:00 to 08:00, nearest transit: N BROADWAY & 7TH ST - NB, 388m away; Wendy's Country Cafe, visit from 08:15 to 09:00, nearest transit: EVERETT AVE & OAKES AVE - EB, 120m away"
+    }
+]

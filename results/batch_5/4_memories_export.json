@@ -1,0 +1,74 @@
+[
+  {
+    "id": "2c866a85-c5f9-4ad7-86db-9045cfcebb1d",
+    "content": "User: U5 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Relaxation; Spending Preference: Economical Traveler; Location Preference: Beaches User_Text: Plan a 3-day trip for 4 people from Houston to Tucson from November 1st to November 3rd, 2024, with a budget of $3,150. Accommodations should be an entire home, and the house rules should allow parties. Include dining options with American, Mexican, and Italian cuisines. context: A 3-day trip from Houston to Tucson for 4 people with a $3,150 budget, requiring an entire home with party permissions and diverse dining options. keywords: Tucson, Houston, 3-day trip, entire home, party-friendly, budget $3,150, American cuisine, options, Mexican cuisine, Italian cuisine tags: travel, itinerary, accommodation, dining, budgeting",
+    "metadata": {
+      "category": "Uncategorized",
+      "keywords": "[\"Tucson\", \"Houston\", \"3-day trip\", \"entire home\", \"party-friendly\", \"budget $3,150\", \"American cuisine\", \"options\", \"Mexican cuisine\", \"Italian cuisine\"]",
+      "context": "A 3-day trip from Houston to Tucson for 4 people with a $3,150 budget, requiring an entire home with party permissions and diverse dining options.",
+      "links": "[\"d21158c5-febe-40a1-a663-1378eb45ef34\", \"e426d024-fc81-4f5a-bd4f-30f66d4290a5\", \"22958f46-08aa-4a67-a75e-39b56d192dba\"]",
+      "timestamp": "2026-11-25 17:08:32",
+      "last_accessed": "202611251708",
+      "content": "User: U5 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Relaxation; Spending Preference: Economical Traveler; Location Preference: Beaches User_Text: Plan a 3-day trip for 4 people from Houston to Tucson from November 1st to November 3rd, 2024, with a budget of $3,150. Accommodations should be an entire home, and the house rules should allow parties. Include dining options with American, Mexican, and Italian cuisines.",
+      "tags": "[\"travel\", \"itinerary\", \"accommodation\", \"dining\", \"budgeting\"]",
+      "id": "2c866a85-c5f9-4ad7-86db-9045cfcebb1d",
+      "enhanced_content": "User: U5 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Relaxation; Spending Preference: Economical Traveler; Location Preference: Beaches User_Text: Plan a 3-day trip for 4 people from Houston to Tucson from November 1st to November 3rd, 2024, with a budget of $3,150. Accommodations should be an entire home, and the house rules should allow parties. Include dining options with American, Mexican, and Italian cuisines. context: A 3-day trip from Houston to Tucson for 4 people with a $3,150 budget, requiring an entire home with party permissions and diverse dining options. keywords: Tucson, Houston, 3-day trip, entire home, party-friendly, budget $3,150, American cuisine, options, Mexican cuisine, Italian cuisine tags: travel, itinerary, accommodation, dining, budgeting",
+      "evolution_history": "[]",
+      "retrieval_count": "0"
+    }
+  },
+  {
+    "id": "d21158c5-febe-40a1-a663-1378eb45ef34",
+    "content": "User: U5 User_Text: Plan a 3-day trip for 2 people from Albuquerque to San Francisco from November 8th to November 10th, 2024, with a budget of $1,800. The trip should avoid self-driving transportation and include activities such as shopping and attending concerts or shows. Accommodations must allow visitors. context: A 3-day travel plan from Albuquerque to San Francisco for two people in November 2024, with a $1,800 budget, avoiding self-driving, and including shopping and concert activities. keywords: Albuquerque to San Francisco, 3-day trip, November 2024, budget $1,800, no self-driving, shopping, concerts, accommodations with visitor access tags: travel planning, itinerary, budget travel, entertainment, accommodation, transportation, shopping, concerts, budgeting, travel",
+    "metadata": {
+      "links": "[\"2c866a85-c5f9-4ad7-86db-9045cfcebb1d\", \"e426d024-fc81-4f5a-bd4f-30f66d4290a5\", \"22958f46-08aa-4a67-a75e-39b56d192dba\"]",
+      "evolution_history": "[{\"timestamp\": \"202611251711\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"2c866a85-c5f9-4ad7-86db-9045cfcebb1d\"]}]",
+      "id": "d21158c5-febe-40a1-a663-1378eb45ef34",
+      "category": "Uncategorized",
+      "context": "A 3-day travel plan from Albuquerque to San Francisco for two people in November 2024, with a $1,800 budget, avoiding self-driving, and including shopping and concert activities.",
+      "content": "User: U5 User_Text: Plan a 3-day trip for 2 people from Albuquerque to San Francisco from November 8th to November 10th, 2024, with a budget of $1,800. The trip should avoid self-driving transportation and include activities such as shopping and attending concerts or shows. Accommodations must allow visitors.",
+      "retrieval_count": "0",
+      "last_accessed": "202611251711",
+      "enhanced_content": "User: U5 User_Text: Plan a 3-day trip for 2 people from Albuquerque to San Francisco from November 8th to November 10th, 2024, with a budget of $1,800. The trip should avoid self-driving transportation and include activities such as shopping and attending concerts or shows. Accommodations must allow visitors. context: A 3-day travel plan from Albuquerque to San Francisco for two people in November 2024, with a $1,800 budget, avoiding self-driving, and including shopping and concert activities. keywords: Albuquerque to San Francisco, 3-day trip, November 2024, budget $1,800, no self-driving, shopping, concerts, accommodations with visitor access tags: travel planning, itinerary, budget travel, entertainment, accommodation, transportation, shopping, concerts, budgeting, travel",
+      "tags": "[\"travel planning\", \"itinerary\", \"budget travel\", \"entertainment\", \"accommodation\", \"transportation\", \"shopping\", \"concerts\", \"budgeting\", \"travel\"]",
+      "keywords": "[\"Albuquerque to San Francisco\", \"3-day trip\", \"November 2024\", \"budget $1,800\", \"no self-driving\", \"shopping\", \"concerts\", \"accommodations with visitor access\"]",
+      "timestamp": "2026-11-25 17:11:33"
+    }
+  },
+  {
+    "id": "e426d024-fc81-4f5a-bd4f-30f66d4290a5",
+    "content": "User: U5 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Relaxation; Spending Preference: Economical Traveler; Location Preference: Beaches User_Text: Plan a 3-day trip for 1 person from Los Angeles to Reno from November 7th to November 9th, 2024, with a budget of $1,050. The trip should include American cuisine and transportation by flight. context: A laidback, economical traveler seeks a 3-day flight-based trip from Los Angeles to Reno with American dining and a $1,050 budget. keywords: Reno, Los Angeles, 3-day trip, American cuisine, flight, budget travel tags: travel, itinerary planning, budget travel, travel planning, itinerary, dining, transportation, accommodation",
+    "metadata": {
+      "timestamp": "2026-11-25 17:14:12",
+      "tags": "[\"travel\", \"itinerary planning\", \"budget travel\", \"travel planning\", \"itinerary\", \"dining\", \"transportation\", \"accommodation\"]",
+      "context": "A laidback, economical traveler seeks a 3-day flight-based trip from Los Angeles to Reno with American dining and a $1,050 budget.",
+      "links": "[\"d21158c5-febe-40a1-a663-1378eb45ef34\", \"2c866a85-c5f9-4ad7-86db-9045cfcebb1d\", \"22958f46-08aa-4a67-a75e-39b56d192dba\"]",
+      "retrieval_count": "0",
+      "keywords": "[\"Reno\", \"Los Angeles\", \"3-day trip\", \"American cuisine\", \"flight\", \"budget travel\"]",
+      "evolution_history": "[{\"timestamp\": \"202611251714\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"d21158c5-febe-40a1-a663-1378eb45ef34\", \"2c866a85-c5f9-4ad7-86db-9045cfcebb1d\"]}]",
+      "enhanced_content": "User: U5 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Relaxation; Spending Preference: Economical Traveler; Location Preference: Beaches User_Text: Plan a 3-day trip for 1 person from Los Angeles to Reno from November 7th to November 9th, 2024, with a budget of $1,050. The trip should include American cuisine and transportation by flight. context: A laidback, economical traveler seeks a 3-day flight-based trip from Los Angeles to Reno with American dining and a $1,050 budget. keywords: Reno, Los Angeles, 3-day trip, American cuisine, flight, budget travel tags: travel, itinerary planning, budget travel, travel planning, itinerary, dining, transportation, accommodation",
+      "id": "e426d024-fc81-4f5a-bd4f-30f66d4290a5",
+      "category": "Uncategorized",
+      "content": "User: U5 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Relaxation; Spending Preference: Economical Traveler; Location Preference: Beaches User_Text: Plan a 3-day trip for 1 person from Los Angeles to Reno from November 7th to November 9th, 2024, with a budget of $1,050. The trip should include American cuisine and transportation by flight.",
+      "last_accessed": "202611251714"
+    }
+  },
+  {
+    "id": "22958f46-08aa-4a67-a75e-39b56d192dba",
+    "content": "User: U5 User_Text: Plan a 3-day trip for 1 person from Nashville to Charleston from November 22nd to November 24th, 2024, with a budget of $2,250. context: A solo traveler planning a 3-day trip from Nashville to Charleston in late November 2024 with a specific budget constraint. keywords: Nashville, Charleston, November 2024, budget travel, 3-day itinerary tags: travel, itinerary planning, budget management, solo travel, Nashville to Charleston, November 2024, budget $2,250",
+    "metadata": {
+      "retrieval_count": "0",
+      "evolution_history": "[{\"timestamp\": \"202611251716\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"e426d024-fc81-4f5a-bd4f-30f66d4290a5\", \"d21158c5-febe-40a1-a663-1378eb45ef34\", \"2c866a85-c5f9-4ad7-86db-9045cfcebb1d\"]}]",
+      "enhanced_content": "User: U5 User_Text: Plan a 3-day trip for 1 person from Nashville to Charleston from November 22nd to November 24th, 2024, with a budget of $2,250. context: A solo traveler planning a 3-day trip from Nashville to Charleston in late November 2024 with a specific budget constraint. keywords: Nashville, Charleston, November 2024, budget travel, 3-day itinerary tags: travel, itinerary planning, budget management, solo travel, Nashville to Charleston, November 2024, budget $2,250",
+      "id": "22958f46-08aa-4a67-a75e-39b56d192dba",
+      "context": "A solo traveler planning a 3-day trip from Nashville to Charleston in late November 2024 with a specific budget constraint.",
+      "tags": "[\"travel\", \"itinerary planning\", \"budget management\", \"solo travel\", \"Nashville to Charleston\", \"November 2024\", \"budget $2,250\"]",
+      "category": "Uncategorized",
+      "keywords": "[\"Nashville\", \"Charleston\", \"November 2024\", \"budget travel\", \"3-day itinerary\"]",
+      "last_accessed": "202611251716",
+      "content": "User: U5 User_Text: Plan a 3-day trip for 1 person from Nashville to Charleston from November 22nd to November 24th, 2024, with a budget of $2,250.",
+      "timestamp": "2026-11-25 17:16:43",
+      "links": "[\"e426d024-fc81-4f5a-bd4f-30f66d4290a5\", \"d21158c5-febe-40a1-a663-1378eb45ef34\", \"2c866a85-c5f9-4ad7-86db-9045cfcebb1d\"]"
+    }
+  }
+]

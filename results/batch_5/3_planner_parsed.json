@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Los Angeles to Reno",
+        "transportation": "Flight Number: F0684787, from Los Angeles to Reno, Departure Time: 10:33, Arrival Time: 11:41",
+        "breakfast": "-",
+        "attraction": "Reno Riverwalk District, Reno",
+        "lunch": "Two Chicks Reno, Reno",
+        "dinner": "Purple Parrot, Reno",
+        "accommodation": "Evie's Studio, Reno",
+        "event": "Dragon Lights Reno Arts & Theatre, 1595 N Sierra St, Reno",
+        "point_of_interest_list": "Evie's Studio, stay from 12:00 to 12:30, nearest transit: Prater Way and Shriver Boulevard, 255m away; Two Chicks Reno, visit from 13:00 to 14:00, nearest transit: S Virginia Street and Thoma Street, 51m away; Reno Riverwalk District, visit from 14:30 to 17:30, nearest transit: N Arlington Avenue and W 2nd Street, 218m away; Purple Parrot, visit from 18:00 to 19:00, nearest transit: S Virginia Street and W Peckham Lane, 36m away; Evie's Studio, stay from 21:30 to 07:00, nearest transit: Prater Way and Shriver Boulevard, 255m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Reno",
+        "transportation": "-",
+        "breakfast": "Peg's Glorified Ham n Eggs, Reno",
+        "attraction": "Virginia Lake Park, Reno; Truckee River Walk, Reno",
+        "lunch": "Stone House Cafe, Reno",
+        "dinner": "The Brew Brothers, Reno",
+        "accommodation": "Evie's Studio, Reno",
+        "event": "Dragon Lights Reno Arts & Theatre, 1595 N Sierra St, Reno",
+        "point_of_interest_list": "Evie's Studio, stay from 07:00 to 08:00, nearest transit: Prater Way and Shriver Boulevard, 255m away; Peg's Glorified Ham n Eggs, visit from 08:30 to 09:30, nearest transit: Liberty Street Station, 93m away; Virginia Lake Park, visit from 10:00 to 14:30, nearest transit: Lakeside Drive and Brinkby Avenue, 39m away; Stone House Cafe, visit from 15:00 to 16:00, nearest transit: W Plumb Lane and S Arlington Avenue, 68m away; Truckee River Walk, visit from 16:30 to 19:30, nearest transit: Arlington Avenue at Wingfield Park, 157m away; The Brew Brothers, visit from 20:00 to 21:00, nearest transit: North Virginia Street and 5th Street, 176m away; Evie's Studio, stay from 21:30 to 07:00, nearest transit: Prater Way and Shriver Boulevard, 255m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Reno to Los Angeles",
+        "transportation": "Flight Number: F3408644, from Reno to Los Angeles, Departure Time: 15:45, Arrival Time: 17:14",
+        "breakfast": "Squeeze In NW Reno, Reno",
+        "attraction": "Nevada Museum of Art, Reno",
+        "lunch": "Wild River Grille, Reno",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Evie's Studio, stay from 07:00 to 08:00, nearest transit: Prater Way and Shriver Boulevard, 255m away; Squeeze In NW Reno, visit from 08:30 to 09:30, nearest transit: W 7th Street and N McCarran Boulevard, 411m away; Nevada Museum of Art, visit from 10:00 to 13:00, nearest transit: Liberty Street Station, 213m away; Wild River Grille, visit from 13:30 to 14:30, nearest transit: S Center Street and State Street, 157m away"
+    }
+]

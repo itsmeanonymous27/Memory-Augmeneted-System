@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Sarasota to Atlanta",
+        "transportation": "Flight Number: F0302270, from Sarasota to Atlanta, Departure Time: 06:59, Arrival Time: 08:21",
+        "breakfast": "Atlanta Breakfast Club, Atlanta",
+        "attraction": "High Museum of Art, Atlanta; Ponce City Market, Atlanta",
+        "lunch": "Cafe Agora, Atlanta",
+        "dinner": "Aviva by Kameel, Atlanta",
+        "accommodation": "Tiny House Urban Farm Stay in Heart of Atlanta, Atlanta",
+        "event": "-",
+        "point_of_interest_list": "Tiny House Urban Farm Stay in Heart of Atlanta, stay from 09:00 to 09:30, nearest transit: GEORGIA AVE SE @ AMI ST SE, 268m away; Atlanta Breakfast Club, visit from 09:45 to 10:30, nearest transit: IVAN ALLEN JR BLVD NW @ LUCKIE ST, 43m away; High Museum of Art, visit from 11:00 to 14:00, nearest transit: PEACHTREE ST NE @ 16TH ST NE, 81m away; Cafe Agora, visit from 14:30 to 15:30, nearest transit: PEACHTREE ST @ PEACHTREE PL, 29m away; Ponce City Market, visit from 16:00 to 17:30, nearest transit: PONCE DE LEON AVE NE @ 675, 63m away; Aviva by Kameel, visit from 19:00 to 20:00, nearest transit: PEACHTREE ST @ ANDREW YOUNG INTL BLVD (PEACHTREE CTR STN), 52m away; Tiny House Urban Farm Stay in Heart of Atlanta, stay from 21:00 to 07:00, nearest transit: GEORGIA AVE SE @ AMI ST SE, 268m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Atlanta",
+        "transportation": "-",
+        "breakfast": "Home Grown, Atlanta",
+        "attraction": "Martin Luther King Jr. National Historic Site, Atlanta; Piedmont Park, Atlanta",
+        "lunch": "Buttermilk Kitchen, Atlanta",
+        "dinner": "Murphy's Restaurant, Atlanta",
+        "accommodation": "Tiny House Urban Farm Stay in Heart of Atlanta, Atlanta",
+        "event": "-",
+        "point_of_interest_list": "Tiny House Urban Farm Stay in Heart of Atlanta, stay from 07:00 to 08:30, nearest transit: GEORGIA AVE SE @ AMI ST SE, 268m away; Home Grown, visit from 09:00 to 09:45, nearest transit: MEMORIAL DR SE @ GIBSON ST SE, 49m away; Martin Luther King Jr. National Historic Site, visit from 10:30 to 13:30, nearest transit: BOULEVARD NE @ OLD WHEAT ST NE, 113m away; Buttermilk Kitchen, visit from 14:00 to 15:00, nearest transit: ROSWELL RD NE @ RICKENBACKER DR NE, 38m away; Piedmont Park, visit from 15:30 to 20:00, nearest transit: PIEDMONT AVE NE @ PRADO, 407m away; Murphy's Restaurant, visit from 20:30 to 21:30, nearest transit: VIRGINIA AVE NE @ TODD RD NE, 30m away; Tiny House Urban Farm Stay in Heart of Atlanta, stay from 22:00 to 07:00, nearest transit: GEORGIA AVE SE @ AMI ST SE, 268m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Atlanta to Sarasota",
+        "transportation": "Flight Number: F3498283, from Atlanta to Sarasota, Departure Time: 20:14, Arrival Time: 21:38",
+        "breakfast": "Home Grown, Atlanta",
+        "attraction": "World of Coca-Cola, Atlanta; Fox Theatre, Atlanta",
+        "lunch": "Poor Calvin's, Atlanta",
+        "dinner": "Aviva by Kameel, Atlanta",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Tiny House Urban Farm Stay in Heart of Atlanta, stay from 07:00 to 08:30, nearest transit: GEORGIA AVE SE @ AMI ST SE, 268m away; Home Grown, visit from 09:00 to 09:45, nearest transit: MEMORIAL DR SE @ GIBSON ST SE, 49m away; World of Coca-Cola, visit from 10:30 to 13:30, nearest transit: IVAN ALLEN JR BLVD NW @ LOVEJOY ST, 250m away; Poor Calvin's, visit from 14:00 to 15:00, nearest transit: PEACHTREE ST @ RENAISSANCE PKWY NE, 283m away; Fox Theatre, visit from 15:30 to 18:00, nearest transit: PEACHTREE ST NE @ PONCE DE LEON AVE, 42m away; Aviva by Kameel, visit from 18:30 to 19:30, nearest transit: PEACHTREE ST @ ANDREW YOUNG INTL BLVD (PEACHTREE CTR STN), 52m away"
+    }
+]

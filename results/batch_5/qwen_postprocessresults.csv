@@ -1,0 +1,79 @@
+query_id,model,generated_plan
+1,qwen,"[
+  {
+    ""days"": 1,
+    ""current_city"": ""from Houston to Tucson"",
+    ""transportation"": ""Flight Number: F0634946, from Houston to Tucson, Departure Time: 09:13, Arrival Time: 10:59"",
+    ""breakfast"": ""Bobo's Restaurant, Tucson"",
+    ""attraction"": ""Tucson Botanical Gardens, Tucson"",
+    ""lunch"": ""El Charro Cafe - The Original, Tucson"",
+    ""dinner"": ""Rocco's Little Chicago, Tucson"",
+    ""accommodation"": ""Travel Space, Tucson"",
+    ""event"": ""Ballet Tucson - Spirit Garden"",
+    ""point_of_interest_list"": ""Travel Space, stay from 07:00 to 08:00, nearest transit: 9006 Lot, 2518m away; Bobo's Restaurant, visit from 11:30 to 12:15, nearest transit: AHSL/ Health Sciences Innovation Building, 2169m away; El Charro Cafe - The Original, visit from 12:30 to 13:30, nearest transit: USA Building, 340m away; Tucson Botanical Gardens, visit from 14:00 to 18:30, nearest transit: El Con Center, 2932m away; Rocco's Little Chicago, visit from 19:30 to 20:30, nearest transit: 9008 Lot, 799m away; Travel Space, stay from 21:00 to 07:00, nearest transit: 9006 Lot, 2518m away.""
+  },
+  {
+    ""days"": 2,
+    ""current_city"": ""Tucson"",
+    ""transportation"": ""-"",
+    ""breakfast"": ""5 Points Market and Restaurant, Tucson"",
+    ""attraction"": ""Saguaro National Park, Tucson"",
+    ""lunch"": ""Guadalajara Original Grill, Tucson"",
+    ""dinner"": ""Locale Neighborhood Italian, Tucson"",
+    ""accommodation"": ""Travel Space, Tucson"",
+    ""event"": ""Jurassic Quest | Tucson Convention Center | Tucson, AZ 2024"",
+    ""point_of_interest_list"": ""Travel Space, stay from 07:00 to 08:00, nearest transit: 9006 Lot, 2518m away; 5 Points Market and Restaurant, visit from 08:30 to 09:15, nearest transit: USA Building, 1927m away; Saguaro National Park, visit from 09:30 to 14:00, nearest transit: El Con Center, 29268m away; Guadalajara Original Grill, visit from 14:30 to 15:30, nearest transit: 9004 Lot, 238m away; Locale Neighborhood Italian, visit from 19:00 to 20:00, nearest transit: El Con Center, 1020m away; Travel Space, stay from 21:00 to 07:00, nearest transit: 9006 Lot, 2518m away.""
+  },
+  {
+    ""days"": 3,
+    ""current_city"": ""from Tucson to Houston"",
+    ""transportation"": ""Flight Number: F3478549, from Tucson to Houston, Departure Time: 15:16, Arrival Time: 18:53"",
+    ""breakfast"": ""Cafe a La C'Art, Tucson"",
+    ""attraction"": ""Reid Park Zoo, Tucson"",
+    ""lunch"": ""Contigo Latin Kitchen, Tucson"",
+    ""dinner"": ""-"",
+    ""accommodation"": ""-"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Travel Space, stay from 07:00 to 07:45, nearest transit: 9006 Lot, 2518m away; Cafe a La C'Art, visit from 08:00 to 08:45, nearest transit: USA Building, 555m away; Reid Park Zoo, visit from 09:00 to 12:40, nearest transit: El Con Center, 1508m away; Contigo Latin Kitchen, visit from 13:00 to 13:45, nearest transit: 9004 Lot, 5635m away.""
+  }
+]"
+2,qwen,"[
+  {
+    ""days"": 1,
+    ""current_city"": ""from Albuquerque to San Francisco"",
+    ""transportation"": ""Flight Number: F0616169, from Albuquerque to San Francisco, Departure Time: 07:24, Arrival Time: 09:08"",
+    ""breakfast"": ""-"",
+    ""attraction"": ""Ferry Building Marketplace, San Francisco; Palace of Fine Arts Theatre, San Francisco"",
+    ""lunch"": ""Capital Restaurant, San Francisco"",
+    ""dinner"": ""The Codmother Fish & Chips, San Francisco"",
+    ""accommodation"": ""Modern Double Studio with Bay Window, San Francisco"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Modern Double Studio with Bay Window, stay from 09:30 to 10:00, nearest transit: Powell @ 22 4th, 1318m away; Ferry Building Marketplace, visit from 10:30 to 12:45, nearest transit: Mission @ Spear (Embarcadero), 334m away; Capital Restaurant, visit from 13:00 to 14:00, nearest transit: Powell @ 22 4th, 972m away; Palace of Fine Arts Theatre, visit from 14:30 to 17:00, nearest transit: Civic Center BART (9th and Market), 4025m away; The Codmother Fish & Chips, visit from 17:30 to 19:00, nearest transit: Mission @ Spear (Embarcadero), 2616m away; Modern Double Studio with Bay Window, stay from 19:30 to 07:00, nearest transit: Powell @ 22 4th, 1318m away""
+  },
+  {
+    ""days"": 2,
+    ""current_city"": ""San Francisco"",
+    ""transportation"": ""-"",
+    ""breakfast"": ""Mo's Grill, San Francisco"",
+    ""attraction"": ""Golden Gate Bridge, San Francisco; Ghirardelli Square, San Francisco"",
+    ""lunch"": ""Capital Restaurant, San Francisco"",
+    ""dinner"": ""Scoma's Restaurant, San Francisco"",
+    ""accommodation"": ""Modern Double Studio with Bay Window, San Francisco"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Modern Double Studio with Bay Window, stay from 07:00 to 08:30, nearest transit: Powell @ 22 4th, 1318m away; Mo's Grill, visit from 09:00 to 09:45, nearest transit: Mission @ Spear (Embarcadero), 1392m away; Golden Gate Bridge, visit from 10:30 to 13:30, nearest transit: Civic Center BART (9th and Market), 7262m away; Capital Restaurant, visit from 14:00 to 15:00, nearest transit: Powell @ 22 4th, 972m away; Ghirardelli Square, visit from 15:30 to 17:45, nearest transit: Powell @ 22 4th, 2688m away; Scoma's Restaurant, visit from 18:00 to 20:00, nearest transit: Mission @ Spear (Embarcadero), 2812m away; Modern Double Studio with Bay Window, stay from 20:30 to 07:00, nearest transit: Powell @ 22 4th, 1318m away""
+  },
+  {
+    ""days"": 3,
+    ""current_city"": ""from San Francisco to Albuquerque"",
+    ""transportation"": ""Flight Number: F3887929, from San Francisco to Albuquerque, Departure Time: 10:50, Arrival Time: 14:06"",
+    ""breakfast"": ""Good Mong Kok Bakery, San Francisco"",
+    ""attraction"": ""-"",
+    ""lunch"": ""-"",
+    ""dinner"": ""-"",
+    ""accommodation"": ""-"",
+    ""event"": ""-"",
+    ""point_of_interest_list"": ""Modern Double Studio with Bay Window, stay from 07:00 to 08:00, nearest transit: Powell @ 22 4th, 1318m away; Good Mong Kok Bakery, visit from 08:00 to 08:45, nearest transit: Powell @ 22 4th, 1142m away""
+  }
+]"
+3,qwen,"[{""days"":1,""current_city"":""from Los Angeles to Reno"",""transportation"":""Flight Number: F0684787, from Los Angeles to Reno, Departure Time: 10:33, Arrival Time: 11:41"",""breakfast"":""-"",""attraction"":""Reno Riverwalk District, Reno"",""lunch"":""Two Chicks Reno, Reno"",""dinner"":""Purple Parrot, Reno"",""accommodation"":""Evie's Studio, Reno"",""event"":""Dragon Lights Reno Arts & Theatre, 1595 N Sierra St, Reno"",""point_of_interest_list"":""Evie's Studio, stay from 12:00 to 12:30, nearest transit: Prater Way and Shriver Boulevard, 255m away; Two Chicks Reno, visit from 13:00 to 14:00, nearest transit: S Virginia Street and Thoma Street, 51m away; Reno Riverwalk District, visit from 14:30 to 17:30, nearest transit: N Arlington Avenue and W 2nd Street, 218m away; Purple Parrot, visit from 18:00 to 19:00, nearest transit: S Virginia Street and W Peckham Lane, 36m away; Evie's Studio, stay from 21:30 to 07:00, nearest transit: Prater Way and Shriver Boulevard, 255m away""},{""days"":2,""current_city"":""Reno"",""transportation"":""-"",""breakfast"":""Peg's Glorified Ham n Eggs, Reno"",""attraction"":""Virginia Lake Park, Reno; Truckee River Walk, Reno"",""lunch"":""Stone House Cafe, Reno"",""dinner"":""The Brew Brothers, Reno"",""accommodation"":""Evie's Studio, Reno"",""event"":""Dragon Lights Reno Arts & Theatre, 1595 N Sierra St, Reno"",""point_of_interest_list"":""Evie's Studio, stay from 07:00 to 08:00, nearest transit: Prater Way and Shriver Boulevard, 255m away; Peg's Glorified Ham n Eggs, visit from 08:30 to 09:30, nearest transit: Liberty Street Station, 93m away; Virginia Lake Park, visit from 10:00 to 14:30, nearest transit: Lakeside Drive and Brinkby Avenue, 39m away; Stone House Cafe, visit from 15:00 to 16:00, nearest transit: W Plumb Lane and S Arlington Avenue, 68m away; Truckee River Walk, visit from 16:30 to 19:30, nearest transit: Arlington Avenue at Wingfield Park, 157m away; The Brew Brothers, visit from 20:00 to 21:00, nearest transit: North Virginia Street and 5th Street, 176m away; Evie's Studio, stay from 21:30 to 07:00, nearest transit: Prater Way and Shriver Boulevard, 255m away""},{""days"":3,""current_city"":""from Reno to Los Angeles"",""transportation"":""Flight Number: F3408644, from Reno to Los Angeles, Departure Time: 15:45, Arrival Time: 17:14"",""breakfast"":""Squeeze In NW Reno, Reno"",""attraction"":""Nevada Museum of Art, Reno"",""lunch"":""Wild River Grille, Reno"",""dinner"":""-"",""accommodation"":""-"",""event"":""-"",""point_of_interest_list"":""Evie's Studio, stay from 07:00 to 08:00, nearest transit: Prater Way and Shriver Boulevard, 255m away; Squeeze In NW Reno, visit from 08:30 to 09:30, nearest transit: W 7th Street and N McCarran Boulevard, 411m away; Nevada Museum of Art, visit from 10:00 to 13:00, nearest transit: Liberty Street Station, 213m away; Wild River Grille, visit from 13:30 to 14:30, nearest transit: S Center Street and State Street, 157m away""}]"
+4,qwen,"[{""days"":1,""current_city"":""from Nashville to Charleston"",""transportation"":""Flight Number: F0656100, from Nashville to Charleston, Departure Time: 09:40, Arrival Time: 11:47"",""breakfast"":""-"",""attraction"":""The Charleston Museum, Charleston"",""lunch"":""Toast! All Day, Charleston"",""dinner"":""Gingerline, Charleston"",""accommodation"":""Lodge Alley Inn Steps to Charleston Harbor -Studio, Charleston"",""event"":""-"",""point_of_interest_list"":""Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 12:00 to 12:30, nearest transit: East Bay St / Vendue Range, 69m away; Toast! All Day, visit from 13:00 to 14:00, nearest transit: Warren St / St Philip St, 116m away; The Charleston Museum, visit from 14:30 to 17:30, nearest transit: Charleston Museum / Visitors Center, 4m away; Gingerline, visit from 19:00 to 20:00, nearest transit: Market St / Meeting St, 185m away; Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 21:00 to 07:00, nearest transit: East Bay St / Vendue Range, 69m away""},{""days"":2,""current_city"":""Charleston"",""transportation"":""-"",""breakfast"":""Eli's Table, Charleston"",""attraction"":""Battery & White Point Gardens, Charleston; Rainbow Row, Charleston"",""lunch"":""Fleet Landing Restaurant, Charleston"",""dinner"":""Charleston Crab House-Market Street, Charleston"",""accommodation"":""Lodge Alley Inn Steps to Charleston Harbor -Studio, Charleston"",""event"":""-"",""point_of_interest_list"":""Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 07:00 to 08:00, nearest transit: East Bay St / Vendue Range, 69m away; Eli's Table, visit from 08:30 to 09:30, nearest transit: Meeting St / Queen St, 20m away; Battery & White Point Gardens, visit from 10:00 to 14:30, nearest transit: Broad St / Meeting St, 758m away; Fleet Landing Restaurant, visit from 15:00 to 16:00, nearest transit: Concord St / Cumberland St, 73m away; Rainbow Row, visit from 16:30 to 19:30, nearest transit: Broad St / Church St, 215m away; Charleston Crab House-Market Street, visit from 20:00 to 21:00, nearest transit: East Bay St / S. Market St, 114m away; Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 21:30 to 07:00, nearest transit: East Bay St / Vendue Range, 69m away""},{""days"":3,""current_city"":""from Charleston to Nashville"",""transportation"":""Flight Number: F3131938, from Charleston to Nashville, Departure Time: 19:44, Arrival Time: 20:16"",""breakfast"":""Poogan's Porch, Charleston"",""attraction"":""Charleston City Market, Charleston; Old Exchange & Provost Dungeon, Charleston"",""lunch"":""167 Raw Oyster Bar, Charleston"",""dinner"":""Swamp Fox Restaurant, Charleston"",""accommodation"":""-"",""event"":""-"",""point_of_interest_list"":""Lodge Alley Inn Steps to Charleston Harbor -Studio, stay from 07:00 to 08:00, nearest transit: East Bay St / Vendue Range, 69m away; Poogan's Porch, visit from 08:30 to 09:30, nearest transit: Meeting St / Queen St, 57m away; Charleston City Market, visit from 10:00 to 12:15, nearest transit: Market St / Meeting St, 50m away; 167 Raw Oyster Bar, visit from 12:30 to 13:30, nearest transit: King St / Clifford St, 23m away; Old Exchange & Provost Dungeon, visit from 14:00 to 17:00, nearest transit: E Bay St / N Atlantic Wharf, 95m away; Swamp Fox Restaurant, visit from 17:30 to 18:30, nearest transit: Calhoun St / King St, 45m away""}]"

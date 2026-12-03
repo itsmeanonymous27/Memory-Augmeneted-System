@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Albuquerque to San Francisco",
+        "transportation": "Flight Number: F0616169, from Albuquerque to San Francisco, Departure Time: 07:24, Arrival Time: 09:08",
+        "breakfast": "-",
+        "attraction": "Ferry Building Marketplace, San Francisco; Palace of Fine Arts Theatre, San Francisco",
+        "lunch": "Capital Restaurant, San Francisco",
+        "dinner": "The Codmother Fish & Chips, San Francisco",
+        "accommodation": "Modern Double Studio with Bay Window, San Francisco",
+        "event": "-",
+        "point_of_interest_list": "Modern Double Studio with Bay Window, stay from 09:30 to 10:00, nearest transit: Powell @ 22 4th, 1318m away; Ferry Building Marketplace, visit from 10:30 to 12:45, nearest transit: Mission @ Spear (Embarcadero), 334m away; Capital Restaurant, visit from 13:00 to 14:00, nearest transit: Powell @ 22 4th, 972m away; Palace of Fine Arts Theatre, visit from 14:30 to 17:00, nearest transit: Civic Center BART (9th and Market), 4025m away; The Codmother Fish & Chips, visit from 17:30 to 19:00, nearest transit: Mission @ Spear (Embarcadero), 2616m away; Modern Double Studio with Bay Window, stay from 19:30 to 07:00, nearest transit: Powell @ 22 4th, 1318m away"
+    },
+    {
+        "days": 2,
+        "current_city": "San Francisco",
+        "transportation": "-",
+        "breakfast": "Mo's Grill, San Francisco",
+        "attraction": "Golden Gate Bridge, San Francisco; Ghirardelli Square, San Francisco",
+        "lunch": "Capital Restaurant, San Francisco",
+        "dinner": "Scoma's Restaurant, San Francisco",
+        "accommodation": "Modern Double Studio with Bay Window, San Francisco",
+        "event": "-",
+        "point_of_interest_list": "Modern Double Studio with Bay Window, stay from 07:00 to 08:30, nearest transit: Powell @ 22 4th, 1318m away; Mo's Grill, visit from 09:00 to 09:45, nearest transit: Mission @ Spear (Embarcadero), 1392m away; Golden Gate Bridge, visit from 10:30 to 13:30, nearest transit: Civic Center BART (9th and Market), 7262m away; Capital Restaurant, visit from 14:00 to 15:00, nearest transit: Powell @ 22 4th, 972m away; Ghirardelli Square, visit from 15:30 to 17:45, nearest transit: Powell @ 22 4th, 2688m away; Scoma's Restaurant, visit from 18:00 to 20:00, nearest transit: Mission @ Spear (Embarcadero), 2812m away; Modern Double Studio with Bay Window, stay from 20:30 to 07:00, nearest transit: Powell @ 22 4th, 1318m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from San Francisco to Albuquerque",
+        "transportation": "Flight Number: F3887929, from San Francisco to Albuquerque, Departure Time: 10:50, Arrival Time: 14:06",
+        "breakfast": "Good Mong Kok Bakery, San Francisco",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Modern Double Studio with Bay Window, stay from 07:00 to 08:00, nearest transit: Powell @ 22 4th, 1318m away; Good Mong Kok Bakery, visit from 08:00 to 08:45, nearest transit: Powell @ 22 4th, 1142m away"
+    }
+]

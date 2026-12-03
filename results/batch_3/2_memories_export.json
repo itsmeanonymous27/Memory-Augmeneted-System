@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a3b1b315-c389-4333-9345-2f1f5a5ce1a2",
+    "content": "User: U3 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from Hartford to Las Vegas from November 23rd to November 25th, 2024, with a budget of $4,050. Include activities focused on 'Fun & Games' attractions. context: A 3-day luxury travel itinerary from Hartford to Las Vegas in November 2024, focusing on Fun & Games attractions for two travelers. keywords: Las Vegas, Hartford, 3-day trip, Fun & Games, luxury travel, November 2024 tags: travel, itinerary, luxury, entertainment",
+    "metadata": {
+      "keywords": "[\"Las Vegas\", \"Hartford\", \"3-day trip\", \"Fun & Games\", \"luxury travel\", \"November 2024\"]",
+      "content": "User: U3 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from Hartford to Las Vegas from November 23rd to November 25th, 2024, with a budget of $4,050. Include activities focused on 'Fun & Games' attractions.",
+      "links": "[\"c48668d9-acff-4aab-b5e0-24c60abfb27a\", \"5d1f1b5c-5d16-46c4-ba4f-3f90631ee9f9\", \"a9bff079-6949-42a7-9dff-d4071809efb4\"]",
+      "id": "a3b1b315-c389-4333-9345-2f1f5a5ce1a2",
+      "retrieval_count": "0",
+      "enhanced_content": "User: U3 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from Hartford to Las Vegas from November 23rd to November 25th, 2024, with a budget of $4,050. Include activities focused on 'Fun & Games' attractions. context: A 3-day luxury travel itinerary from Hartford to Las Vegas in November 2024, focusing on Fun & Games attractions for two travelers. keywords: Las Vegas, Hartford, 3-day trip, Fun & Games, luxury travel, November 2024 tags: travel, itinerary, luxury, entertainment",
+      "last_accessed": "202611251648",
+      "context": "A 3-day luxury travel itinerary from Hartford to Las Vegas in November 2024, focusing on Fun & Games attractions for two travelers.",
+      "timestamp": "2026-11-25 16:48:15",
+      "category": "Uncategorized",
+      "tags": "[\"travel\", \"itinerary\", \"luxury\", \"entertainment\"]",
+      "evolution_history": "[]"
+    }
+  },
+  {
+    "id": "c48668d9-acff-4aab-b5e0-24c60abfb27a",
+    "content": "User: U3 User_Text: Plan a 3-day trip for 6 people traveling from Charlotte to Houston from November 16th to November 18th, 2024, with a budget of $5,400. Accommodations should include an entire home. The itinerary should feature American and Mexican cuisine and visits to nature and parks attractions. context: A detailed travel itinerary planning request for a group of six traveling from Charlotte to Houston with specific budget, accommodation, and dining preferences. keywords: Charlotte to Houston, 3-day trip, 6 people, November 16-18, 2024, budget $5,400, entire home accommodation, American and Mexican cuisine, nature and parks attractions tags: travel, itinerary planning, group travel, budgeting, accommodation, budget planning, cuisine, nature, parks",
+    "metadata": {
+      "keywords": "[\"Charlotte to Houston\", \"3-day trip\", \"6 people\", \"November 16-18, 2024\", \"budget $5,400\", \"entire home accommodation\", \"American and Mexican cuisine\", \"nature and parks attractions\"]",
+      "id": "c48668d9-acff-4aab-b5e0-24c60abfb27a",
+      "last_accessed": "202611251650",
+      "content": "User: U3 User_Text: Plan a 3-day trip for 6 people traveling from Charlotte to Houston from November 16th to November 18th, 2024, with a budget of $5,400. Accommodations should include an entire home. The itinerary should feature American and Mexican cuisine and visits to nature and parks attractions.",
+      "evolution_history": "[{\"timestamp\": \"202611251650\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"a3b1b315-c389-4333-9345-2f1f5a5ce1a2\"]}]",
+      "category": "Uncategorized",
+      "tags": "[\"travel\", \"itinerary planning\", \"group travel\", \"budgeting\", \"accommodation\", \"budget planning\", \"cuisine\", \"nature\", \"parks\"]",
+      "context": "A detailed travel itinerary planning request for a group of six traveling from Charlotte to Houston with specific budget, accommodation, and dining preferences.",
+      "links": "[\"a3b1b315-c389-4333-9345-2f1f5a5ce1a2\", \"5d1f1b5c-5d16-46c4-ba4f-3f90631ee9f9\", \"a9bff079-6949-42a7-9dff-d4071809efb4\"]",
+      "timestamp": "2026-11-25 16:50:22",
+      "retrieval_count": "0",
+      "enhanced_content": "User: U3 User_Text: Plan a 3-day trip for 6 people traveling from Charlotte to Houston from November 16th to November 18th, 2024, with a budget of $5,400. Accommodations should include an entire home. The itinerary should feature American and Mexican cuisine and visits to nature and parks attractions. context: A detailed travel itinerary planning request for a group of six traveling from Charlotte to Houston with specific budget, accommodation, and dining preferences. keywords: Charlotte to Houston, 3-day trip, 6 people, November 16-18, 2024, budget $5,400, entire home accommodation, American and Mexican cuisine, nature and parks attractions tags: travel, itinerary planning, group travel, budgeting, accommodation, budget planning, cuisine, nature, parks"
+    }
+  },
+  {
+    "id": "5d1f1b5c-5d16-46c4-ba4f-3f90631ee9f9",
+    "content": "User: U3 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from New York to Reno from November 2nd to November 4th, 2024, with a budget of $4,200. Accommodations should include a private room. The itinerary should feature American cuisine and visits to Nature & Parks attractions. context: A 3-day luxury travel itinerary from New York to Reno featuring American cuisine and nature-based attractions for two travelers. keywords: Reno, American cuisine, Nature & Parks, luxury travel, 3-day itinerary tags: travel, itinerary, luxury, nature, parks, cuisine, November 2024",
+    "metadata": {
+      "content": "User: U3 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from New York to Reno from November 2nd to November 4th, 2024, with a budget of $4,200. Accommodations should include a private room. The itinerary should feature American cuisine and visits to Nature & Parks attractions.",
+      "retrieval_count": "0",
+      "tags": "[\"travel\", \"itinerary\", \"luxury\", \"nature\", \"parks\", \"cuisine\", \"November 2024\"]",
+      "id": "5d1f1b5c-5d16-46c4-ba4f-3f90631ee9f9",
+      "keywords": "[\"Reno\", \"American cuisine\", \"Nature & Parks\", \"luxury travel\", \"3-day itinerary\"]",
+      "evolution_history": "[{\"timestamp\": \"202611251653\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"a3b1b315-c389-4333-9345-2f1f5a5ce1a2\", \"c48668d9-acff-4aab-b5e0-24c60abfb27a\"]}]",
+      "links": "[\"a3b1b315-c389-4333-9345-2f1f5a5ce1a2\", \"c48668d9-acff-4aab-b5e0-24c60abfb27a\", \"a9bff079-6949-42a7-9dff-d4071809efb4\"]",
+      "category": "Uncategorized",
+      "enhanced_content": "User: U3 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from New York to Reno from November 2nd to November 4th, 2024, with a budget of $4,200. Accommodations should include a private room. The itinerary should feature American cuisine and visits to Nature & Parks attractions. context: A 3-day luxury travel itinerary from New York to Reno featuring American cuisine and nature-based attractions for two travelers. keywords: Reno, American cuisine, Nature & Parks, luxury travel, 3-day itinerary tags: travel, itinerary, luxury, nature, parks, cuisine, November 2024",
+      "context": "A 3-day luxury travel itinerary from New York to Reno featuring American cuisine and nature-based attractions for two travelers.",
+      "last_accessed": "202611251653",
+      "timestamp": "2026-11-25 16:53:25"
+    }
+  },
+  {
+    "id": "a9bff079-6949-42a7-9dff-d4071809efb4",
+    "content": "User: U3 User_Text: Plan a 3-day trip for 1 person from Denver to San Diego from November 26th to November 28th, 2024, with a budget of $1,800. context: A solo traveler planning a 3-day trip from Denver to San Diego in late November 2024 with a $1,800 budget. keywords: Denver to San Diego, 3-day trip, November 2024, budget $1,800, solo travel tags: travel, itinerary planning, budget travel, solo travel, budget planning, November 2024",
+    "metadata": {
+      "category": "Uncategorized",
+      "tags": "[\"travel\", \"itinerary planning\", \"budget travel\", \"solo travel\", \"budget planning\", \"November 2024\"]",
+      "retrieval_count": "0",
+      "evolution_history": "[{\"timestamp\": \"202611251656\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"c48668d9-acff-4aab-b5e0-24c60abfb27a\", \"a3b1b315-c389-4333-9345-2f1f5a5ce1a2\", \"5d1f1b5c-5d16-46c4-ba4f-3f90631ee9f9\"]}]",
+      "last_accessed": "202611251656",
+      "context": "A solo traveler planning a 3-day trip from Denver to San Diego in late November 2024 with a $1,800 budget.",
+      "id": "a9bff079-6949-42a7-9dff-d4071809efb4",
+      "content": "User: U3 User_Text: Plan a 3-day trip for 1 person from Denver to San Diego from November 26th to November 28th, 2024, with a budget of $1,800.",
+      "keywords": "[\"Denver to San Diego\", \"3-day trip\", \"November 2024\", \"budget $1,800\", \"solo travel\"]",
+      "enhanced_content": "User: U3 User_Text: Plan a 3-day trip for 1 person from Denver to San Diego from November 26th to November 28th, 2024, with a budget of $1,800. context: A solo traveler planning a 3-day trip from Denver to San Diego in late November 2024 with a $1,800 budget. keywords: Denver to San Diego, 3-day trip, November 2024, budget $1,800, solo travel tags: travel, itinerary planning, budget travel, solo travel, budget planning, November 2024",
+      "links": "[\"c48668d9-acff-4aab-b5e0-24c60abfb27a\", \"a3b1b315-c389-4333-9345-2f1f5a5ce1a2\", \"5d1f1b5c-5d16-46c4-ba4f-3f90631ee9f9\"]",
+      "timestamp": "2026-11-25 16:56:33"
+    }
+  }
+]

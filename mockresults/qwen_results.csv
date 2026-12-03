@@ -1,0 +1,135 @@
+query_id,model,generated_plan
+1,qwen,"Travel Plan:
+
+Day 1:
+Current City: from Indianapolis to Huntsville
+Transportation: Self-driving, from Indianapolis to Huntsville, Departure Time: 07:00, Arrival Time: 14:32, Duration: 451.75 mins, Distance: 639.0136 km, Estimated Cost: $31.95
+Breakfast: -
+Attraction: U.S. Space and Rocket Center, Huntsville
+Lunch: -
+Dinner: Phil Sandoval's, Huntsville
+Accommodation: Urban Retreat | Heart of HSV, Huntsville
+Event: -
+Point of Interest List: Urban Retreat | Heart of HSV, stay from 14:30 to 15:00, nearest transit: 3599 Bob Wallace Ave, 569m away; U.S. Space and Rocket Center, visit from 15:30 to 17:45, nearest transit: Space and Rocket Center, 175m away; Phil Sandoval's, visit from 18:30 to 20:00, nearest transit: Target Shopping Center, 151m away; Urban Retreat | Heart of HSV, stay from 20:30 to 07:00, nearest transit: 3599 Bob Wallace Ave, 569m away.
+
+Day 2:
+Current City: Huntsville
+Transportation: -
+Breakfast: Blue Plate Cafe, Huntsville
+Attraction: Twickenham, Huntsville; Harrison Brothers Hardware, Huntsville
+Lunch: The Boot Pizzeria, Huntsville
+Dinner: Four Leaves Asian Restaurant, Huntsville
+Accommodation: Urban Retreat | Heart of HSV, Huntsville
+Event: -
+Point of Interest List: Urban Retreat | Heart of HSV, stay from 07:00 to 08:00, nearest transit: 3599 Bob Wallace Ave, 569m away; Blue Plate Cafe, visit from 08:30 to 09:30, nearest transit: Triana at 6th Ave NB, 183m away; Twickenham, visit from 10:00 to 12:30, nearest transit: Gallatin St at Lowe Ave, 728m away; The Boot Pizzeria, visit from 13:00 to 14:30, nearest transit: Meadowbrook on Memorial Pkwy SB, 756m away; Harrison Brothers Hardware, visit from 15:00 to 16:30, nearest transit: Russell Erskine Apartments, 275m away; Four Leaves Asian Restaurant, visit from 18:00 to 19:30, nearest transit: Walmart - University Dr, 3286m away; Urban Retreat | Heart of HSV, stay from 20:00 to 07:00, nearest transit: 3599 Bob Wallace Ave, 569m away.
+
+Day 3:
+Current City: from Huntsville to Indianapolis
+Transportation: Self-driving, from Huntsville to Indianapolis, Departure Time: 15:30, Arrival Time: 23:02, Duration: 451.38 mins, Distance: 638.8732 km, Estimated Cost: $31.94
+Breakfast: City Cafe Diner, Huntsville
+Attraction: Burritt on the Mountain, Huntsville
+Lunch: Nick's Ristorante, Huntsville
+Dinner: -
+Accommodation: -
+Event: -
+Point of Interest List: Urban Retreat | Heart of HSV, stay from 07:00 to 08:00, nearest transit: 3599 Bob Wallace Ave, 569m away; City Cafe Diner, visit from 08:30 to 09:30, nearest transit: Drake Ave Academy Sports, 136m away; Burritt on the Mountain, visit from 10:00 to 13:00, nearest transit: Whitesburg Dr at Central Ave NB, 3246m away; Nick's Ristorante, visit from 13:30 to 15:00, nearest transit: Weatherly at Bailey Cove SB, 74m away."
+2,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Washington to Savannah  
+Transportation: Self-driving, from Washington to Savannah, Departure Time: 06:00, Arrival Time: 16:42  
+Breakfast: -  
+Attraction: -  
+Lunch: -  
+Dinner: 17 Hundred 90 Restaurant, Savannah  
+Accommodation: Suite Liberty, Elegant | Refined | By Chippewa, Savannah  
+Event: -  
+Point of Interest List: Suite Liberty, Elegant | Refined | By Chippewa, stay from 17:00 to 18:30, nearest transit: DRAYTON & LIBERTY, 98m away; 17 Hundred 90 Restaurant, visit from 19:00 to 20:30, nearest transit: OGLETHORPE & ABERCORN WB, 150m away; Suite Liberty, Elegant | Refined | By Chippewa, stay from 21:00 to 07:00, nearest transit: DRAYTON & LIBERTY, 98m away.  
+
+Day 2:  
+Current City: Savannah  
+Transportation: -  
+Breakfast: Goose Feathers Cafe & Bakery, Savannah  
+Attraction: Forsyth Park, Savannah; SCADstory, Savannah  
+Lunch: The Collins Quarter, Savannah  
+Dinner: Stone & Webster Chophouse, Savannah  
+Accommodation: Suite Liberty, Elegant | Refined | By Chippewa, Savannah  
+Event: -  
+Point of Interest List: Suite Liberty, Elegant | Refined | By Chippewa, stay from 07:00 to 08:30, nearest transit: DRAYTON & LIBERTY, 98m away; Goose Feathers Cafe & Bakery, visit from 09:00 to 09:45, nearest transit: CONGRESS & JEFFERSON, 51m away; Forsyth Park, visit from 10:00 to 14:30, nearest transit: DRAYTON & GWINNETT, 120m away; The Collins Quarter, visit from 15:00 to 16:00, nearest transit: OGLETHORPE & BULL WB, 19m away; SCADstory, visit from 16:30 to 19:30, nearest transit: DRAYTON & CHARLTON, 101m away; Stone & Webster Chophouse, visit from 20:00 to 21:00, nearest transit: CONGRESS & JEFFERSON, 441m away; Suite Liberty, Elegant | Refined | By Chippewa, stay from 21:30 to 07:00, nearest transit: DRAYTON & LIBERTY, 98m away.  
+
+Day 3:  
+Current City: from Savannah to Washington  
+Transportation: Self-driving, from Savannah to Washington, Departure Time: 09:00, Arrival Time: 19:41  
+Breakfast: Mrs. Wilkes Dining Room, Savannah  
+Attraction: -  
+Lunch: -  
+Dinner: -  
+Accommodation: -  
+Event: -  
+Point of Interest List: Suite Liberty, Elegant | Refined | By Chippewa, stay from 07:00 to 08:00, nearest transit: DRAYTON & LIBERTY, 98m away; Mrs. Wilkes Dining Room, visit from 08:00 to 08:45, nearest transit: WHITAKER & JONES SB, 37m away."
+3,qwen,"Travel Plan:
+
+Day 1:
+Current City: from Chicago to Long Beach
+Transportation: Flight Number: F0698347, from Chicago to Long Beach, Departure Time: 09:01, Arrival Time: 11:26
+Breakfast: The Breakfast Bar, Long Beach
+Attraction: Long Beach, Long Beach
+Lunch: Frankies At The Beach and Rye Rugby Club, Long Beach
+Dinner: L'Opera Ristorante, Long Beach
+Accommodation: Modern Ocean Studio w Balcony/5 min to beach, Long Beach
+Event: -
+Point of Interest List: Modern Ocean Studio w Balcony/5 min to beach, stay from 12:00 to 12:30, nearest transit: Nevada Ave, 3979161m away; The Breakfast Bar, visit from 12:30 to 13:15, nearest transit: Nevada Ave, 3978990m away; Long Beach, visit from 13:30 to 17:45, nearest transit: Nevada Ave, 4055419m away; Frankies At The Beach and Rye Rugby Club, visit from 18:00 to 19:00, nearest transit: Mineola Ave & Lido Blvd, 5648215m away; L'Opera Ristorante, visit from 19:30 to 21:00, nearest transit: Nevada Ave, 3979601m away; Modern Ocean Studio w Balcony/5 min to beach, stay from 21:30 to 07:00, nearest transit: Nevada Ave, 3979161m away.
+
+Day 2:
+Current City: Long Beach
+Transportation: -
+Breakfast: Long Beach Cafe, Long Beach
+Attraction: Long Beach, Long Beach
+Lunch: 555 East American Steakhouse, Long Beach
+Dinner: Sunset Beach Bar & Restaurant, Long Beach
+Accommodation: Modern Ocean Studio w Balcony/5 min to beach, Long Beach
+Event: -
+Point of Interest List: Modern Ocean Studio w Balcony/5 min to beach, stay from 07:00 to 08:00, nearest transit: Nevada Ave, 3979161m away; Long Beach Cafe, visit from 08:00 to 08:45, nearest transit: Nevada Ave, 3924384m away; Long Beach, visit from 09:00 to 13:15, nearest transit: Nevada Ave, 4055419m away; 555 East American Steakhouse, visit from 13:30 to 14:30, nearest transit: Nevada Ave, 3979102m away; Sunset Beach Bar & Restaurant, visit from 19:00 to 20:30, nearest transit: PT Lookout Fire House, 14374979m away; Modern Ocean Studio w Balcony/5 min to beach, stay from 21:00 to 07:00, nearest transit: Nevada Ave, 3979161m away.
+
+Day 3:
+Current City: from Long Beach to Chicago
+Transportation: Flight Number: F1589641, from Long Beach to Chicago, Departure Time: 13:06, Arrival Time: 18:53
+Breakfast: Dylan's Cottage Bakery & Delicatessen, Long Beach
+Attraction: Long Beach, Long Beach
+Lunch: -
+Dinner: -
+Accommodation: -
+Event: -
+Point of Interest List: Modern Ocean Studio w Balcony/5 min to beach, stay from 06:00 to 06:30, nearest transit: Nevada Ave, 3979161m away; Dylan's Cottage Bakery & Delicatessen, visit from 06:30 to 07:15, nearest transit: Nevada Ave, 4054635m away; Long Beach, visit from 07:30 to 11:45, nearest transit: Nevada Ave, 4055419m away."
+4,qwen,"Travel Plan:  
+Day 1:  
+Current City: from Albany to Nashville  
+Transportation: Flight Number: F2564746, from Albany to Nashville, Departure Time: 11:10, Arrival Time: 12:20  
+Breakfast: -  
+Attraction: Nashville Parthenon, Nashville; Country Music Hall of Fame and Museum, Nashville  
+Lunch: The Farm House, Nashville  
+Dinner: Gannons Nashville, Nashville  
+Accommodation: 12 South Original - Restored craftsman from 1905!, Nashville  
+Event: -  
+Point of Interest List: The Farm House, visit from 13:00 to 14:00, nearest transit: CONVENTION CENTER STATION OUTBOUND, 114.93m away; Nashville Parthenon, visit from 14:30 to 17:30, nearest transit: 28TH AVE & PARK PLZ NB, 409.28m away; Country Music Hall of Fame and Museum, visit from 18:00 to 21:00, nearest transit: CONVENTION CENTER STATION OUTBOUND, 106.41m away; Gannons Nashville, visit from 21:15 to 22:00, nearest transit: 4TH AVE N & CHURCH ST SB, 35.96m away; 12 South Original - Restored craftsman from 1905!, stay from 22:30 to 07:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away.  
+
+Day 2:  
+Current City: Nashville  
+Transportation: -  
+Breakfast: 417 Union, Nashville  
+Attraction: Belmont Mansion, Nashville; Centennial Park, Nashville  
+Lunch: The Mockingbird, Nashville  
+Dinner: Pelato, Nashville  
+Accommodation: 12 South Original - Restored craftsman from 1905!, Nashville  
+Event: -  
+Point of Interest List: 12 South Original - Restored craftsman from 1905!, stay from 07:00 to 08:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; 417 Union, visit from 08:30 to 09:30, nearest transit: 5TH AVE & CHARLOTTE AVE NB, 153.66m away; Belmont Mansion, visit from 10:00 to 13:45, nearest transit: WEDGEWOOD AVE & 16TH AVE EB, 92.02m away; The Mockingbird, visit from 14:00 to 15:00, nearest transit: BROADWAY AVE & 12TH AVE N WB, 130.11m away; Centennial Park, visit from 15:30 to 19:55, nearest transit: WEST END AVE & 27TH AVE S WB, 441.64m away; Pelato, visit from 20:15 to 21:15, nearest transit: 3RD AVE N & MONROE ST SB, 31.56m away; 12 South Original - Restored craftsman from 1905!, stay from 21:30 to 07:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away.  
+
+Day 3:  
+Current City: from Nashville to Albany  
+Transportation: Flight Number: F1348960, from Nashville to Albany, Departure Time: 12:31, Arrival Time: 15:32  
+Breakfast: Ole Red, Nashville  
+Attraction: Ryman Auditorium, Nashville  
+Lunch: -  
+Dinner: -  
+Accommodation: -  
+Event: -  
+Point of Interest List: 12 South Original - Restored craftsman from 1905!, stay from 07:00 to 08:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; Ole Red, visit from 08:30 to 09:30, nearest transit: BROADWAY AVE & 3RD AVE WB, 17.30m away; Ryman Auditorium, visit from 10:00 to 11:45, nearest transit: 5TH AVE N & COMMERCE ST NB, 76.95m away."

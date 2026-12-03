@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Albany to Nashville",
+        "transportation": "Flight Number: F2564746, from Albany to Nashville, Departure Time: 11:10, Arrival Time: 12:20",
+        "breakfast": "Gannons Nashville, Nashville",
+        "attraction": "Country Music Hall of Fame and Museum, Nashville",
+        "lunch": "The Southern Steak & Oyster, Nashville",
+        "dinner": "Ole Red, Nashville",
+        "accommodation": "12 South Original - Restored craftsman from 1905!, Nashville",
+        "event": "Mondo Cozmo with Special Guest Jane Leo",
+        "point_of_interest_list": "12 South Original - Restored craftsman from 1905!, stay from 12:30 to 13:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; Gannons Nashville, visit from 13:15 to 14:00, nearest transit: 4TH AVE N & CHURCH ST SB, 35.96m away; Country Music Hall of Fame and Museum, visit from 14:15 to 17:15, nearest transit: CONVENTION CENTER STATION OUTBOUND, 106.41m away; The Southern Steak & Oyster, visit from 17:30 to 18:30, nearest transit: CONVENTION CENTER STATION OUTBOUND, 153.98m away; Ole Red, visit from 19:00 to 20:00, nearest transit: BROADWAY AVE & 3RD AVE WB, 17.30m away; 12 South Original - Restored craftsman from 1905!, stay from 20:30 to 07:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Nashville",
+        "transportation": "-",
+        "breakfast": "The Farm House, Nashville",
+        "attraction": "Belmont Mansion, Nashville; Nashville Parthenon, Nashville",
+        "lunch": "The Mockingbird, Nashville",
+        "dinner": "Central Bar + Kitchen, Nashville",
+        "accommodation": "12 South Original - Restored craftsman from 1905!, Nashville",
+        "event": "The Deslondes with Special Guest Sabine McCalla",
+        "point_of_interest_list": "12 South Original - Restored craftsman from 1905!, stay from 07:00 to 07:45, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; The Farm House, visit from 08:00 to 08:45, nearest transit: CONVENTION CENTER STATION OUTBOUND, 114.93m away; Belmont Mansion, visit from 09:00 to 12:45, nearest transit: WEDGEWOOD AVE & 16TH AVE EB, 92.02m away; The Mockingbird, visit from 13:00 to 14:00, nearest transit: BROADWAY AVE & 12TH AVE N WB, 130.11m away; Nashville Parthenon, visit from 14:15 to 17:15, nearest transit: 28TH AVE & PARK PLZ NB, 409.28m away; Central Bar + Kitchen, visit from 18:00 to 19:00, nearest transit: WEST END AVE & 25TH AVE S EB, 184.06m away; 12 South Original - Restored craftsman from 1905!, stay from 19:30 to 07:00, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Nashville to Albany",
+        "transportation": "Flight Number: F1348960, from Nashville to Albany, Departure Time: 12:31, Arrival Time: 15:32",
+        "breakfast": "Ole Red, Nashville",
+        "attraction": "Ryman Auditorium, Nashville",
+        "lunch": "-",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "Three Dog Night",
+        "point_of_interest_list": "12 South Original - Restored craftsman from 1905!, stay from 07:00 to 07:30, nearest transit: 12TH AVE S & SWEETBRIAR AVE NB, 31.55m away; Ole Red, visit from 07:45 to 08:30, nearest transit: BROADWAY AVE & 3RD AVE WB, 17.30m away; Ryman Auditorium, visit from 08:45 to 11:30, nearest transit: 5TH AVE N & COMMERCE ST NB, 76.95m away"
+    }
+]

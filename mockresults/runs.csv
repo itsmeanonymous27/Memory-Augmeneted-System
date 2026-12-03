@@ -1,0 +1,12 @@
+query_id,model,latency_seconds,input_tokens,output_tokens,total_tokens
+1,qwen,142.0077307485044,7798,8114,15912
+
+query_id,model,latency_seconds,input_tokens,output_tokens,total_tokens
+1,qwen,40.1672089882195,8613,2251,10864
+
+query_id,model,latency_seconds,input_tokens,output_tokens,total_tokens
+1,qwen,121.64378037676215,7869,6978,14847
+
+query_id,model,latency_seconds,input_tokens,output_tokens,total_tokens
+1,qwen,62.81594735942781,7477,3574,11051
+

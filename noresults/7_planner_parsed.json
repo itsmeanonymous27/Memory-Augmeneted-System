@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Seattle to Nashville",
+        "transportation": "Flight Number: F0252116, from Seattle to Nashville, Departure Time: 08:55, Arrival Time: 15:09",
+        "breakfast": "-",
+        "attraction": "Ryman Auditorium, Nashville",
+        "lunch": "-",
+        "dinner": "Gannons Nashville, Nashville",
+        "accommodation": "The Modern Johnny Nash-Walk To Broadway- HOT POOL, Nashville",
+        "event": "Dawes w/ Winnetka Bowling League, 510 East 10th Ave., Nashville",
+        "point_of_interest_list": "The Modern Johnny Nash-Walk To Broadway- HOT POOL, stay from 16:00 to 16:30, nearest transit: LAFAYETTE ST & EWING AVE SB, 176m away; Ryman Auditorium, visit from 16:30 to 19:05, nearest transit: 5TH AVE N & COMMERCE ST NB, 77m away; Gannons Nashville, visit from 19:30 to 21:00, nearest transit: 4TH AVE N & CHURCH ST SB, 36m away; The Modern Johnny Nash-Walk To Broadway- HOT POOL, stay from 21:30 to 07:00, nearest transit: LAFAYETTE ST & EWING AVE SB, 176m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Nashville",
+        "transportation": "-",
+        "breakfast": "Harriet's Rooftop, Nashville",
+        "attraction": "Radnor Lake State Park, Nashville; Centennial Park, Nashville",
+        "lunch": "The Catbird Seat, Nashville",
+        "dinner": "Luogo, Nashville",
+        "accommodation": "The Modern Johnny Nash-Walk To Broadway- HOT POOL, Nashville",
+        "event": "Happy Landing The Golden Tour with Special Guest Arts Fishing Club, 56-58 South 12th Street, Nashville",
+        "point_of_interest_list": "The Modern Johnny Nash-Walk To Broadway- HOT POOL, stay from 07:00 to 08:30, nearest transit: LAFAYETTE ST & EWING AVE SB, 176m away; Harriet's Rooftop, visit from 09:00 to 09:45, nearest transit: 8TH AVE S & DEMONBREUN ST SB, 67m away; Radnor Lake State Park, visit from 10:00 to 14:30, nearest transit: SHACKLEFORD RD & BELMONT BLVD EB, 4533m away; The Catbird Seat, visit from 15:00 to 16:30, nearest transit: BROADWAY AVE & 17TH AVE S EB, 189m away; Centennial Park, visit from 17:00 to 21:15, nearest transit: WEST END AVE & 27TH AVE S WB, 442m away; Luogo, visit from 21:30 to 23:00, nearest transit: 12TH AVE & LAUREL ST NB, 86m away; The Modern Johnny Nash-Walk To Broadway- HOT POOL, stay from 23:30 to 07:00, nearest transit: LAFAYETTE ST & EWING AVE SB, 176m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Nashville to Seattle",
+        "transportation": "Flight Number: F0813816, from Nashville to Seattle, Departure Time: 19:15, Arrival Time: 22:18",
+        "breakfast": "Pelato, Nashville",
+        "attraction": "Cheekwood, Nashville; Ryman Auditorium, Nashville",
+        "lunch": "The Chef And I, Nashville",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "Cris Jacobs with Special Guest Magnolia Boulevard, 56-58 South 12th Street, Nashville",
+        "point_of_interest_list": "The Modern Johnny Nash-Walk To Broadway- HOT POOL, stay from 07:00 to 08:30, nearest transit: LAFAYETTE ST & EWING AVE SB, 176m away; Pelato, visit from 09:00 to 09:45, nearest transit: 3RD AVE N & MONROE ST SB, 32m away; Cheekwood, visit from 10:00 to 13:30, nearest transit: HWY 70 S & BROOK HOLLOW RD EB, 833m away; The Chef And I, visit from 14:00 to 15:30, nearest transit: 21ST AVE & BROADWAY AVE SB, 158m away; Ryman Auditorium, visit from 16:00 to 18:45, nearest transit: 5TH AVE N & COMMERCE ST NB, 77m away"
+    }
+]

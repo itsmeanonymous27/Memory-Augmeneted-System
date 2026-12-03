@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Charlotte to Houston",
+        "transportation": "Flight Number: F1073412, from Charlotte to Houston, Departure Time: 06:24, Arrival Time: 07:57",
+        "breakfast": "The Breakfast Klub, Houston",
+        "attraction": "Hermann Park, Houston; Discovery Green, Houston",
+        "lunch": "Hugo's, Houston",
+        "dinner": "The Original Ninfa's, Houston",
+        "accommodation": "The Rustic Traveler | 83 Walkability Score, Houston",
+        "event": "-",
+        "point_of_interest_list": "The Rustic Traveler | 83 Walkability Score, stay from 09:00 to 09:30, nearest transit: W 11th St @ Rutland St, 179m away; The Breakfast Klub, visit from 09:30 to 10:15, nearest transit: Ensemble/Hcc Stn SB, 128m away; Hermann Park, visit from 10:30 to 14:45, nearest transit: Cambridge St @ Ben Taub Loop, 356m away; Hugo's, visit from 15:00 to 16:00, nearest transit: Westheimer Rd @ Mandell St, 26m away; Discovery Green, visit from 16:30 to 19:30, nearest transit: Lamar St @ Austin St, 232m away; The Original Ninfa's, visit from 20:00 to 21:00, nearest transit: Canal St @ N Delano St, 153m away; The Rustic Traveler | 83 Walkability Score, stay from 21:30 to 07:00, nearest transit: W 11th St @ Rutland St, 179m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Houston",
+        "transportation": "-",
+        "breakfast": "Goode Company Seafood, Houston",
+        "attraction": "Buffalo Bayou Park, Houston; Cockrell Butterfly Center, Houston",
+        "lunch": "Goode Company BBQ, Houston",
+        "dinner": "Kenny & Ziggy's New York Deli, Houston",
+        "accommodation": "The Rustic Traveler | 83 Walkability Score, Houston",
+        "event": "-",
+        "point_of_interest_list": "The Rustic Traveler | 83 Walkability Score, stay from 07:00 to 08:30, nearest transit: W 11th St @ Rutland St, 179m away; Goode Company Seafood, visit from 09:00 to 09:45, nearest transit: Westpark Dr @ Wakeforest St, 142m away; Buffalo Bayou Park, visit from 10:00 to 14:30, nearest transit: Waugh Dr @ Allen Pkwy, 136m away; Goode Company BBQ, visit from 15:00 to 16:00, nearest transit: Kirby Dr @ South Blvd, 43m away; Cockrell Butterfly Center, visit from 16:30 to 20:15, nearest transit: Main St @ Remington Ln, 161m away; Kenny & Ziggy's New York Deli, visit from 20:45 to 21:45, nearest transit: Ambassador Station NB, 181m away; The Rustic Traveler | 83 Walkability Score, stay from 22:00 to 07:00, nearest transit: W 11th St @ Rutland St, 179m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Houston to Charlotte",
+        "transportation": "Flight Number: F3446080, from Houston to Charlotte, Departure Time: 19:56, Arrival Time: 23:04",
+        "breakfast": "Houston's, Houston",
+        "attraction": "Houston Zoo, Houston",
+        "lunch": "Brennan's of Houston, Houston",
+        "dinner": "Taste of Texas, Houston",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "The Rustic Traveler | 83 Walkability Score, stay from 07:00 to 08:30, nearest transit: W 11th St @ Rutland St, 179m away; Houston's, visit from 09:00 to 09:45, nearest transit: Kirby Dr @ Westpark Dr, 23m away; Houston Zoo, visit from 10:00 to 13:40, nearest transit: Cambridge St @ Ben Taub Loop, 473m away; Brennan's of Houston, visit from 14:00 to 15:00, nearest transit: Elgin St @ Smith St, 102m away; Taste of Texas, visit from 16:30 to 17:30, nearest transit: Katy Freeway @ Town And Country Way, 261m away"
+    }
+]

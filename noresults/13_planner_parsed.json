@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Atlanta to Cincinnati",
+        "transportation": "Flight Number: F2026883, from Atlanta to Cincinnati, Departure Time: 08:37, Arrival Time: 09:56",
+        "breakfast": "Boomtown Biscuits & Whiskey, Cincinnati",
+        "attraction": "Cincinnati Museum Center, Cincinnati; Cincinnati Art Museum, Cincinnati",
+        "lunch": "Pepp & Dolores, Cincinnati",
+        "dinner": "Ambar India, Cincinnati",
+        "accommodation": "Carter #6, Two Bedroom Apartment near Xavier, Cincinnati",
+        "event": "Gipsy Kings featuring Nicolas Reyes, 1000 Broadway St, Cincinnati",
+        "point_of_interest_list": "Carter #6, Two Bedroom Apartment near Xavier, stay from 10:00 to 10:30, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away; Boomtown Biscuits & Whiskey, visit from 10:30 to 11:15, nearest transit: SYCAMORE ST & 12TH ST, 148m away; Cincinnati Museum Center, visit from 11:30 to 14:30, nearest transit: MUSEUM CENTER, 69m away; Pepp & Dolores, visit from 14:30 to 15:30, nearest transit: VINE ST & 15TH ST, 40m away; Cincinnati Art Museum, visit from 16:00 to 18:45, nearest transit: ART MUSEUM DR & MT ADAMS DR, 195m away; Ambar India, visit from 19:00 to 20:00, nearest transit: LUDLOW AVE & ORMOND AVE, 50m away; Carter #6, Two Bedroom Apartment near Xavier, stay from 22:30 to 07:00, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Cincinnati",
+        "transportation": "-",
+        "breakfast": "Sleepy Bee Cafe - Oakley, Cincinnati",
+        "attraction": "Spring Grove Cemetery & Arboretum, Cincinnati; Cincinnati Zoo & Botanical Garden, Cincinnati",
+        "lunch": "Five On Vine, Cincinnati",
+        "dinner": "Biagio's Bistro, Cincinnati",
+        "accommodation": "Carter #6, Two Bedroom Apartment near Xavier, Cincinnati",
+        "event": "-",
+        "point_of_interest_list": "Carter #6, Two Bedroom Apartment near Xavier, stay from 07:00 to 08:30, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away; Sleepy Bee Cafe - Oakley, visit from 09:00 to 09:45, nearest transit: MADISON RD & GILMORE AVE, 60m away; Spring Grove Cemetery & Arboretum, visit from 10:00 to 13:45, nearest transit: SPRING GROVE AVE & SPRING GROVE CEMETARY, 40m away; Five On Vine, visit from 14:00 to 15:00, nearest transit: WALNUT ST & 13TH ST, 135m away; Cincinnati Zoo & Botanical Garden, visit from 15:30 to 19:15, nearest transit: VINE ST & ERKENBRECHER AVE, 15m away; Biagio's Bistro, visit from 19:30 to 20:30, nearest transit: LUDLOW AVE & TELFORD ST, 69m away; Carter #6, Two Bedroom Apartment near Xavier, stay from 21:00 to 07:00, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Cincinnati to Atlanta",
+        "transportation": "Flight Number: F0339319, from Cincinnati to Atlanta, Departure Time: 19:52, Arrival Time: 21:16",
+        "breakfast": "Cafe Mediterranean, Cincinnati",
+        "attraction": "Riverwalk, Cincinnati; Smale Riverfront Park, Cincinnati",
+        "lunch": "Taste of Belgium - OTR, Cincinnati",
+        "dinner": "The Eagle Food and Beer Hall, Cincinnati",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Carter #6, Two Bedroom Apartment near Xavier, stay from 07:00 to 08:00, nearest transit: MONTGOMERY RD & HOPKINS AVE, 532m away; Cafe Mediterranean, visit from 08:00 to 08:45, nearest transit: MARBURG AVE & ERIE AVE, 323m away; Riverwalk, visit from 09:00 to 13:15, nearest transit: THE BANKS Station, 2nd & Main, 295m away; Taste of Belgium - OTR, visit from 13:30 to 14:30, nearest transit: 12th & Vine Station, 37m away; Smale Riverfront Park, visit from 14:30 to 17:00, nearest transit: THE BANKS Station, 2nd & Main, 240m away; The Eagle Food and Beer Hall, visit from 17:15 to 18:15, nearest transit: VINE ST & 15TH ST, 115m away"
+    }
+]

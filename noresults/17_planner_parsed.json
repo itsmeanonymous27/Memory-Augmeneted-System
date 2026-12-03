@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Houston to Tucson",
+        "transportation": "Flight Number: F0634946, from Houston to Tucson, Departure Time: 09:13, Arrival Time: 10:59",
+        "breakfast": "Bobo's Restaurant, Tucson",
+        "attraction": "Tucson Botanical Gardens, Tucson",
+        "lunch": "Contigo Latin Kitchen, Tucson",
+        "dinner": "Rocco's Little Chicago, Tucson",
+        "accommodation": "Travel Space, Tucson",
+        "event": "Jurassic Quest | Tucson Convention Center | Tucson, AZ 2024",
+        "point_of_interest_list": "Travel Space, stay from 11:30 to 12:00, nearest transit: 9006 Lot, 2518m away; Bobo's Restaurant, visit from 12:15 to 13:00, nearest transit: AHSL/ Health Sciences Innovation Building, 2169m away; Tucson Botanical Gardens, visit from 13:30 to 18:00, nearest transit: El Con Center, 2932m away; Contigo Latin Kitchen, visit from 18:30 to 19:30, nearest transit: 9004 Lot, 5635m away; Rocco's Little Chicago, visit from 20:00 to 21:00, nearest transit: 9008 Lot, 799m away; Travel Space, stay from 21:30 to 07:00, nearest transit: 9006 Lot, 2518m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Tucson",
+        "transportation": "-",
+        "breakfast": "5 Points Market and Restaurant, Tucson",
+        "attraction": "Saguaro National Park, Tucson",
+        "lunch": "Guadalajara Original Grill, Tucson",
+        "dinner": "Locale Neighborhood Italian, Tucson",
+        "accommodation": "Travel Space, Tucson",
+        "event": "Ballet Tucson - Spirit Garden",
+        "point_of_interest_list": "Travel Space, stay from 07:00 to 08:00, nearest transit: 9006 Lot, 2518m away; 5 Points Market and Restaurant, visit from 08:15 to 09:00, nearest transit: USA Building, 1927m away; Saguaro National Park, visit from 09:30 to 14:00, nearest transit: El Con Center, 29268m away; Guadalajara Original Grill, visit from 14:30 to 15:30, nearest transit: 9004 Lot, 238m away; Locale Neighborhood Italian, visit from 19:00 to 20:00, nearest transit: El Con Center, 1020m away; Travel Space, stay from 20:30 to 07:00, nearest transit: 9006 Lot, 2518m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Tucson to Houston",
+        "transportation": "Flight Number: F3478549, from Tucson to Houston, Departure Time: 15:16, Arrival Time: 18:53",
+        "breakfast": "Prep & Pastry, Tucson",
+        "attraction": "Tohono Chul, Tucson",
+        "lunch": "El Charro Cafe - The Original, Tucson",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Travel Space, stay from 07:00 to 07:30, nearest transit: 9006 Lot, 2518m away; Prep & Pastry, visit from 07:30 to 08:15, nearest transit: Copper East, 852m away; Tohono Chul, visit from 08:30 to 13:00, nearest transit: 9004 Lot, 8057m away; El Charro Cafe - The Original, visit from 13:15 to 14:00, nearest transit: USA Building, 340m away"
+    }
+]

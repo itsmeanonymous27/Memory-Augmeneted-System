@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Washington to Savannah",
+        "transportation": "Self-driving, from Washington to Savannah, Departure Time: 06:00, Arrival Time: 16:42",
+        "breakfast": "-",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "17 Hundred 90 Restaurant, Savannah",
+        "accommodation": "Suite Liberty, Elegant | Refined | By Chippewa, Savannah",
+        "event": "-",
+        "point_of_interest_list": "Suite Liberty, Elegant | Refined | By Chippewa, stay from 17:00 to 18:30, nearest transit: DRAYTON & LIBERTY, 98m away; 17 Hundred 90 Restaurant, visit from 19:00 to 20:30, nearest transit: OGLETHORPE & ABERCORN WB, 150m away; Suite Liberty, Elegant | Refined | By Chippewa, stay from 21:00 to 07:00, nearest transit: DRAYTON & LIBERTY, 98m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Savannah",
+        "transportation": "-",
+        "breakfast": "Goose Feathers Cafe & Bakery, Savannah",
+        "attraction": "Forsyth Park, Savannah; SCADstory, Savannah",
+        "lunch": "The Collins Quarter, Savannah",
+        "dinner": "Stone & Webster Chophouse, Savannah",
+        "accommodation": "Suite Liberty, Elegant | Refined | By Chippewa, Savannah",
+        "event": "-",
+        "point_of_interest_list": "Suite Liberty, Elegant | Refined | By Chippewa, stay from 07:00 to 08:30, nearest transit: DRAYTON & LIBERTY, 98m away; Goose Feathers Cafe & Bakery, visit from 09:00 to 09:45, nearest transit: CONGRESS & JEFFERSON, 51m away; Forsyth Park, visit from 10:00 to 14:30, nearest transit: DRAYTON & GWINNETT, 120m away; The Collins Quarter, visit from 15:00 to 16:00, nearest transit: OGLETHORPE & BULL WB, 19m away; SCADstory, visit from 16:30 to 19:30, nearest transit: DRAYTON & CHARLTON, 101m away; Stone & Webster Chophouse, visit from 20:00 to 21:00, nearest transit: CONGRESS & JEFFERSON, 441m away; Suite Liberty, Elegant | Refined | By Chippewa, stay from 21:30 to 07:00, nearest transit: DRAYTON & LIBERTY, 98m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Savannah to Washington",
+        "transportation": "Self-driving, from Savannah to Washington, Departure Time: 09:00, Arrival Time: 19:41",
+        "breakfast": "Mrs. Wilkes Dining Room, Savannah",
+        "attraction": "-",
+        "lunch": "-",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Suite Liberty, Elegant | Refined | By Chippewa, stay from 07:00 to 08:00, nearest transit: DRAYTON & LIBERTY, 98m away; Mrs. Wilkes Dining Room, visit from 08:00 to 08:45, nearest transit: WHITAKER & JONES SB, 37m away"
+    }
+]

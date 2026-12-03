@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Chicago to Long Beach",
+        "transportation": "Flight Number: F0698347, from Chicago to Long Beach, Departure Time: 09:01, Arrival Time: 11:26",
+        "breakfast": "-",
+        "attraction": "-",
+        "lunch": "Long Beach Cafe, Long Beach",
+        "dinner": "555 East American Steakhouse, Long Beach",
+        "accommodation": "Modern Ocean Studio w Balcony/5 min to beach, Long Beach",
+        "event": "-",
+        "point_of_interest_list": "Modern Ocean Studio w Balcony/5 min to beach, Long Beach; Long Beach Cafe, Long Beach; 555 East American Steakhouse, Long Beach"
+    },
+    {
+        "days": 2,
+        "current_city": "Long Beach",
+        "transportation": "-",
+        "breakfast": "Dylan's Cottage Bakery & Delicatessen, Long Beach",
+        "attraction": "Long Beach, Long Beach",
+        "lunch": "Frankies At The Beach and Rye Rugby Club, Long Beach",
+        "dinner": "L'Opera Ristorante, Long Beach",
+        "accommodation": "Modern Ocean Studio w Balcony/5 min to beach, Long Beach",
+        "event": "-",
+        "point_of_interest_list": "Modern Ocean Studio w Balcony/5 min to beach, Long Beach; Dylan's Cottage Bakery & Delicatessen, Long Beach; Long Beach, Long Beach; Frankies At The Beach and Rye Rugby Club, Long Beach; L'Opera Ristorante, Long Beach"
+    },
+    {
+        "days": 3,
+        "current_city": "from Long Beach to Chicago",
+        "transportation": "Flight Number: F1589641, from Long Beach to Chicago, Departure Time: 13:06, Arrival Time: 18:53",
+        "breakfast": "Long Beach Dairy Maid, Long Beach",
+        "attraction": "-",
+        "lunch": "George's Greek Cafe, Long Beach",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Modern Ocean Studio w Balcony/5 min to beach, Long Beach; Long Beach Dairy Maid, Long Beach; George's Greek Cafe, Long Beach"
+    }
+]

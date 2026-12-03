@@ -1,0 +1,74 @@
+[
+  {
+    "id": "3ebede2c-fc2a-4c17-b203-026bea280b74",
+    "content": "User: U1 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from Indianapolis to Huntsville from November 5th to November 7th, 2024, with a budget of $1,350. Accommodations should allow pets. Include dining options featuring Tuscan, Chinese, Italian, and Mexican cuisines, and prioritize attractions such as sights & landmarks and shopping. context: A 3-day luxury cultural exploration trip from Indianapolis to Huntsville with pet-friendly accommodations, diverse dining options, and focus on landmarks and shopping. keywords: Huntsville, 3-day trip, pet-friendly accommodations, Tuscan cuisine, Chinese cuisine, Italian cuisine, Mexican cuisine, sights & landmarks, shopping, luxury travel, cultural exploration tags: travel, itinerary planning, luxury travel, cultural tourism, pet-friendly travel",
+    "metadata": {
+      "evolution_history": "[]",
+      "enhanced_content": "User: U1 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from Indianapolis to Huntsville from November 5th to November 7th, 2024, with a budget of $1,350. Accommodations should allow pets. Include dining options featuring Tuscan, Chinese, Italian, and Mexican cuisines, and prioritize attractions such as sights & landmarks and shopping. context: A 3-day luxury cultural exploration trip from Indianapolis to Huntsville with pet-friendly accommodations, diverse dining options, and focus on landmarks and shopping. keywords: Huntsville, 3-day trip, pet-friendly accommodations, Tuscan cuisine, Chinese cuisine, Italian cuisine, Mexican cuisine, sights & landmarks, shopping, luxury travel, cultural exploration tags: travel, itinerary planning, luxury travel, cultural tourism, pet-friendly travel",
+      "timestamp": "2026-11-25 16:27:14",
+      "retrieval_count": "0",
+      "keywords": "[\"Huntsville\", \"3-day trip\", \"pet-friendly accommodations\", \"Tuscan cuisine\", \"Chinese cuisine\", \"Italian cuisine\", \"Mexican cuisine\", \"sights & landmarks\", \"shopping\", \"luxury travel\", \"cultural exploration\"]",
+      "context": "A 3-day luxury cultural exploration trip from Indianapolis to Huntsville with pet-friendly accommodations, diverse dining options, and focus on landmarks and shopping.",
+      "id": "3ebede2c-fc2a-4c17-b203-026bea280b74",
+      "content": "User: U1 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Cultural Exploration; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from Indianapolis to Huntsville from November 5th to November 7th, 2024, with a budget of $1,350. Accommodations should allow pets. Include dining options featuring Tuscan, Chinese, Italian, and Mexican cuisines, and prioritize attractions such as sights & landmarks and shopping.",
+      "tags": "[\"travel\", \"itinerary planning\", \"luxury travel\", \"cultural tourism\", \"pet-friendly travel\"]",
+      "last_accessed": "202611251627",
+      "category": "Uncategorized",
+      "links": "[\"8b4943c1-89da-43c0-bc16-5223a6ed6661\", \"6a9e4755-ac07-4efc-9741-ed9543aa47e4\", \"72754464-5866-494a-a190-bd79c0593284\"]"
+    }
+  },
+  {
+    "id": "8b4943c1-89da-43c0-bc16-5223a6ed6661",
+    "content": "User: U1 User_Text: Plan a 3-day trip for 8 people from Washington to Savannah from November 12th to November 14th, 2024, with a budget of $7,200. The trip should avoid flights and adhere to house rules prohibiting parties. context: A 3-day group trip from Washington to Savannah in November 2024 with a $7,200 budget, avoiding flights and parties per house rules. keywords: Savannah, Washington, 3-day trip, 8 people, November 2024, ground transportation, no parties, budget $7,200 tags: travel, group travel, budget planning, itinerary planning, ground transportation, house rules",
+    "metadata": {
+      "evolution_history": "[{\"timestamp\": \"202611251629\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"3ebede2c-fc2a-4c17-b203-026bea280b74\"]}]",
+      "tags": "[\"travel\", \"group travel\", \"budget planning\", \"itinerary planning\", \"ground transportation\", \"house rules\"]",
+      "links": "[\"3ebede2c-fc2a-4c17-b203-026bea280b74\", \"6a9e4755-ac07-4efc-9741-ed9543aa47e4\", \"72754464-5866-494a-a190-bd79c0593284\"]",
+      "timestamp": "2026-11-25 16:29:04",
+      "last_accessed": "202611251629",
+      "enhanced_content": "User: U1 User_Text: Plan a 3-day trip for 8 people from Washington to Savannah from November 12th to November 14th, 2024, with a budget of $7,200. The trip should avoid flights and adhere to house rules prohibiting parties. context: A 3-day group trip from Washington to Savannah in November 2024 with a $7,200 budget, avoiding flights and parties per house rules. keywords: Savannah, Washington, 3-day trip, 8 people, November 2024, ground transportation, no parties, budget $7,200 tags: travel, group travel, budget planning, itinerary planning, ground transportation, house rules",
+      "content": "User: U1 User_Text: Plan a 3-day trip for 8 people from Washington to Savannah from November 12th to November 14th, 2024, with a budget of $7,200. The trip should avoid flights and adhere to house rules prohibiting parties.",
+      "keywords": "[\"Savannah\", \"Washington\", \"3-day trip\", \"8 people\", \"November 2024\", \"ground transportation\", \"no parties\", \"budget $7,200\"]",
+      "retrieval_count": "0",
+      "context": "A 3-day group trip from Washington to Savannah in November 2024 with a $7,200 budget, avoiding flights and parties per house rules.",
+      "category": "Uncategorized",
+      "id": "8b4943c1-89da-43c0-bc16-5223a6ed6661"
+    }
+  },
+  {
+    "id": "6a9e4755-ac07-4efc-9741-ed9543aa47e4",
+    "content": "User: U1 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from Chicago to Long Beach from November 25th to November 27th, 2024, with a budget of $3,600. Include visits to attractions related to Nature & Parks. context: A luxury 3-day travel itinerary from Chicago to Long Beach in November 2024, focusing on nature and park attractions for two travelers. keywords: Chicago to Long Beach, Nature & Parks, Luxury Travel, 3-day trip, November 2024 tags: travel, itinerary, luxury, nature, nature tourism, park attractions, luxury travel, itinerary planning",
+    "metadata": {
+      "tags": "[\"travel\", \"itinerary\", \"luxury\", \"nature\", \"nature tourism\", \"park attractions\", \"luxury travel\", \"itinerary planning\"]",
+      "category": "Uncategorized",
+      "last_accessed": "202611251631",
+      "context": "A luxury 3-day travel itinerary from Chicago to Long Beach in November 2024, focusing on nature and park attractions for two travelers.",
+      "timestamp": "2026-11-25 16:31:18",
+      "retrieval_count": "0",
+      "evolution_history": "[{\"timestamp\": \"202611251631\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"8b4943c1-89da-43c0-bc16-5223a6ed6661\", \"3ebede2c-fc2a-4c17-b203-026bea280b74\"]}]",
+      "id": "6a9e4755-ac07-4efc-9741-ed9543aa47e4",
+      "content": "User: U1 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from Chicago to Long Beach from November 25th to November 27th, 2024, with a budget of $3,600. Include visits to attractions related to Nature & Parks.",
+      "keywords": "[\"Chicago to Long Beach\", \"Nature & Parks\", \"Luxury Travel\", \"3-day trip\", \"November 2024\"]",
+      "links": "[\"8b4943c1-89da-43c0-bc16-5223a6ed6661\", \"3ebede2c-fc2a-4c17-b203-026bea280b74\", \"72754464-5866-494a-a190-bd79c0593284\"]",
+      "enhanced_content": "User: U1 User_Persona: Traveler Type: Laidback Traveler; Purpose of Travel: Adventure; Spending Preference: Luxury Traveler; Location Preference: Cities User_Text: Plan a 3-day trip for 2 people from Chicago to Long Beach from November 25th to November 27th, 2024, with a budget of $3,600. Include visits to attractions related to Nature & Parks. context: A luxury 3-day travel itinerary from Chicago to Long Beach in November 2024, focusing on nature and park attractions for two travelers. keywords: Chicago to Long Beach, Nature & Parks, Luxury Travel, 3-day trip, November 2024 tags: travel, itinerary, luxury, nature, nature tourism, park attractions, luxury travel, itinerary planning"
+    }
+  },
+  {
+    "id": "72754464-5866-494a-a190-bd79c0593284",
+    "content": "User: U1 User_Text: Plan a 3-day trip for 1 person from Albany to Nashville from November 6th to November 8th, 2024, with a budget of $1,800. context: A solo traveler planning a 3-day trip from Albany to Nashville in November 2024 with a $1,800 budget. keywords: Albany to Nashville, 3-day trip, November 2024, budget $1,800 tags: travel, itinerary planning, budget travel, solo travel, budget planning",
+    "metadata": {
+      "retrieval_count": "0",
+      "timestamp": "2026-11-25 16:33:49",
+      "id": "72754464-5866-494a-a190-bd79c0593284",
+      "tags": "[\"travel\", \"itinerary planning\", \"budget travel\", \"solo travel\", \"budget planning\"]",
+      "links": "[\"8b4943c1-89da-43c0-bc16-5223a6ed6661\", \"6a9e4755-ac07-4efc-9741-ed9543aa47e4\", \"3ebede2c-fc2a-4c17-b203-026bea280b74\"]",
+      "enhanced_content": "User: U1 User_Text: Plan a 3-day trip for 1 person from Albany to Nashville from November 6th to November 8th, 2024, with a budget of $1,800. context: A solo traveler planning a 3-day trip from Albany to Nashville in November 2024 with a $1,800 budget. keywords: Albany to Nashville, 3-day trip, November 2024, budget $1,800 tags: travel, itinerary planning, budget travel, solo travel, budget planning",
+      "keywords": "[\"Albany to Nashville\", \"3-day trip\", \"November 2024\", \"budget $1,800\"]",
+      "category": "Uncategorized",
+      "last_accessed": "202611251633",
+      "content": "User: U1 User_Text: Plan a 3-day trip for 1 person from Albany to Nashville from November 6th to November 8th, 2024, with a budget of $1,800.",
+      "evolution_history": "[{\"timestamp\": \"202611251633\", \"actions\": [\"strengthen\"], \"connected_memory_ids\": [\"8b4943c1-89da-43c0-bc16-5223a6ed6661\", \"6a9e4755-ac07-4efc-9741-ed9543aa47e4\", \"3ebede2c-fc2a-4c17-b203-026bea280b74\"]}]",
+      "context": "A solo traveler planning a 3-day trip from Albany to Nashville in November 2024 with a $1,800 budget."
+    }
+  }
+]

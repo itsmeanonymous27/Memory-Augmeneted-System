@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Denver to San Diego",
+        "transportation": "Flight Number: F0530134, from Denver to San Diego, Departure Time: 08:00, Arrival Time: 09:10",
+        "breakfast": "Morning Glory, San Diego",
+        "attraction": "Balboa Park, San Diego; Little Italy, San Diego",
+        "lunch": "Bencotto Italian Kitchen, San Diego",
+        "dinner": "Buon Appetito, San Diego",
+        "accommodation": "South Mission Beach - Hotel Style Unit w/ AC, San Diego",
+        "event": "-",
+        "point_of_interest_list": "South Mission Beach - Hotel Style Unit w/ AC, stay from 09:30 to 10:00, nearest transit: W Mission Bay Dr & Mariners Wy, 1172m away; Morning Glory, visit from 10:00 to 10:45, nearest transit: India St & Cedar St, 93m away; Balboa Park, visit from 11:00 to 14:00, nearest transit: Park Bl & Village Pl, 372m away; Bencotto Italian Kitchen, visit from 14:15 to 15:15, nearest transit: Kettner Bl & Grape St, 102m away; Little Italy, visit from 15:30 to 18:00, nearest transit: Kettner Bl & Grape St, 155m away; Buon Appetito, visit from 19:00 to 20:00, nearest transit: India St & Cedar St, 11m away; South Mission Beach - Hotel Style Unit w/ AC, stay from 21:00 to 07:00, nearest transit: W Mission Bay Dr & Mariners Wy, 1172m away"
+    },
+    {
+        "days": 2,
+        "current_city": "San Diego",
+        "transportation": "-",
+        "breakfast": "Ironside Fish & Oyster, San Diego",
+        "attraction": "San Diego Zoo, San Diego; USS Midway Museum, San Diego",
+        "lunch": "The Fish Market - San Diego, San Diego",
+        "dinner": "The Fishery, San Diego",
+        "accommodation": "South Mission Beach - Hotel Style Unit w/ AC, San Diego",
+        "event": "-",
+        "point_of_interest_list": "South Mission Beach - Hotel Style Unit w/ AC, stay from 07:00 to 08:00, nearest transit: W Mission Bay Dr & Mariners Wy, 1172m away; Ironside Fish & Oyster, visit from 08:00 to 08:45, nearest transit: India St & Cedar St, 57m away; San Diego Zoo, visit from 09:00 to 12:40, nearest transit: Park Bl & Zoo Pl, 301m away; The Fish Market - San Diego, visit from 13:00 to 14:00, nearest transit: Broadway Pier, 443m away; USS Midway Museum, visit from 14:30 to 17:30, nearest transit: Broadway Pier, 288m away; The Fishery, visit from 19:00 to 20:00, nearest transit: Mission Bl & Opal St, 347m away; South Mission Beach - Hotel Style Unit w/ AC, stay from 21:00 to 07:00, nearest transit: W Mission Bay Dr & Mariners Wy, 1172m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from San Diego to Denver",
+        "transportation": "Flight Number: F0367762, from San Diego to Denver, Departure Time: 15:38, Arrival Time: 18:49",
+        "breakfast": "Mimmo's, San Diego",
+        "attraction": "Seaport Village, San Diego",
+        "lunch": "Vessel Restaurant + Bar, San Diego",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "South Mission Beach - Hotel Style Unit w/ AC, stay from 07:00 to 08:00, nearest transit: W Mission Bay Dr & Mariners Wy, 1172m away; Mimmo's, visit from 08:00 to 08:45, nearest transit: India St & Cedar St, 149m away; Seaport Village, visit from 09:00 to 12:00, nearest transit: Seaport Village Station, 377m away; Vessel Restaurant + Bar, visit from 12:15 to 13:00, nearest transit: Rosecrans St & McCall St, 576m away"
+    }
+]

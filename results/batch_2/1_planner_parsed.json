@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Dallas to Key West",
+        "transportation": "Flight Number: F1434506, from Dallas to Key West, Departure Time: 12:27, Arrival Time: 16:10",
+        "breakfast": "-",
+        "attraction": "Duval Street, Key West",
+        "lunch": "-",
+        "dinner": "The Flaming Buoy Filet Co., Key West",
+        "accommodation": "Poolside Truman Annex 2 Bed | Conch Life Condo, Key West",
+        "event": "-",
+        "point_of_interest_list": "Poolside Truman Annex 2 Bed | Conch Life Condo, stay from 16:30 to 17:00, nearest transit: Truman Waterfront Park- Water Park Area, 131m away; Duval Street, visit from 17:00 to 20:00, nearest transit: Simonton & Dey St., 270m away; The Flaming Buoy Filet Co., visit from 20:30 to 21:30, nearest transit: Whitehead & Eaton, 111m away; Poolside Truman Annex 2 Bed | Conch Life Condo, stay from 22:00 to 07:00, nearest transit: Truman Waterfront Park- Water Park Area, 131m away."
+    },
+    {
+        "days": 2,
+        "current_city": "Key West",
+        "transportation": "-",
+        "breakfast": "Key West Cuban Coffee Shop, Key West",
+        "attraction": "Key West Butterfly and Nature Conservatory, Key West; Florida Keys Eco-Discovery Center, Key West",
+        "lunch": "Kaya island Eats, Key West",
+        "dinner": "Hot Tin Roof, Key West",
+        "accommodation": "Poolside Truman Annex 2 Bed | Conch Life Condo, Key West",
+        "event": "-",
+        "point_of_interest_list": "Poolside Truman Annex 2 Bed | Conch Life Condo, stay from 07:00 to 08:00, nearest transit: Truman Waterfront Park- Water Park Area, 131m away; Key West Cuban Coffee Shop, visit from 08:00 to 09:00, nearest transit: Truman & Simonton, 47m away; Key West Butterfly and Nature Conservatory, visit from 09:30 to 14:00, nearest transit: United & Duval St., 78m away; Kaya island Eats, visit from 14:30 to 15:30, nearest transit: Petronia & Whitehead, 179m away; Florida Keys Eco-Discovery Center, visit from 16:00 to 19:15, nearest transit: Truman Waterfront Park- Water Park Area, 161m away; Hot Tin Roof, visit from 19:30 to 20:30, nearest transit: Whitehead & Greene St., 316m away; Poolside Truman Annex 2 Bed | Conch Life Condo, stay from 21:00 to 07:00, nearest transit: Truman Waterfront Park- Water Park Area, 131m away."
+    },
+    {
+        "days": 3,
+        "current_city": "from Key West to Dallas",
+        "transportation": "Flight Number: F1434261, from Key West to Dallas, Departure Time: 14:50, Arrival Time: 16:27",
+        "breakfast": "The Breakfast Club, Too, Key West",
+        "attraction": "The Ernest Hemingway Home and Museum, Key West",
+        "lunch": "El Siboney Restaurant, Key West",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Poolside Truman Annex 2 Bed | Conch Life Condo, stay from 07:00 to 07:30, nearest transit: Truman Waterfront Park- Water Park Area, 131m away; The Breakfast Club, Too, visit from 07:30 to 08:15, nearest transit: Simonton & Dey St., 85m away; The Ernest Hemingway Home and Museum, visit from 08:30 to 11:30, nearest transit: Whitehead & Truman, 116m away; El Siboney Restaurant, visit from 11:45 to 12:30, nearest transit: South Street & Reynolds, 249m away."
+    }
+]

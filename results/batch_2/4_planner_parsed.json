@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Boston to Tampa",
+        "transportation": "Flight Number: F1291136, from Boston to Tampa, Departure Time: 07:17, Arrival Time: 10:39",
+        "breakfast": "Daily Eats, Tampa",
+        "attraction": "Tampa Riverwalk, Tampa",
+        "lunch": "Columbia Restaurant, Tampa",
+        "dinner": "Oxford Exchange, Tampa",
+        "accommodation": "The Gardens, Tampa",
+        "event": "-",
+        "point_of_interest_list": "The Gardens, stay from 11:30 to 12:00, nearest transit: U Mall to MSC, 13888m away; Daily Eats, visit from 12:00 to 12:45, nearest transit: Busch Gardens Employee Entrance, 13493m away; Tampa Riverwalk, visit from 13:30 to 16:30, nearest transit: Busch Gardens Employee Entrance, 11564m away; Columbia Restaurant, visit from 17:00 to 18:00, nearest transit: Busch Gardens Employee Entrance, 9371m away; Oxford Exchange, visit from 19:00 to 20:00, nearest transit: Busch Gardens Employee Entrance, 11713m away; The Gardens, stay from 21:00 to 07:00, nearest transit: U Mall to MSC, 13888m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Tampa",
+        "transportation": "-",
+        "breakfast": "Bella's Italian Cafe, Tampa",
+        "attraction": "Busch Gardens, Tampa; Ybor City, Tampa",
+        "lunch": "Market At EDITION, Tampa",
+        "dinner": "Bosphorous Turkish Cuisine - Soho, Tampa",
+        "accommodation": "The Gardens, Tampa",
+        "event": "-",
+        "point_of_interest_list": "The Gardens, stay from 07:00 to 08:30, nearest transit: U Mall to MSC, 13888m away; Bella's Italian Cafe, visit from 09:00 to 09:45, nearest transit: Busch Gardens Employee Entrance, 14152m away; Busch Gardens, visit from 10:30 to 15:30, nearest transit: Busch Gardens Employee Entrance, 618m away; Market At EDITION, visit from 16:00 to 17:00, nearest transit: Busch Gardens Employee Entrance, 11442m away; Ybor City, visit from 17:30 to 20:00, nearest transit: Busch Gardens Employee Entrance, 8105m away; Bosphorous Turkish Cuisine - Soho, visit from 20:30 to 21:30, nearest transit: Busch Gardens Employee Entrance, 13335m away; The Gardens, stay from 22:00 to 07:00, nearest transit: U Mall to MSC, 13888m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Tampa to Boston",
+        "transportation": "Flight Number: F0278933, from Tampa to Boston, Departure Time: 15:53, Arrival Time: 18:50",
+        "breakfast": "Al's Finger Licking Good Bar-B-Que, Tampa",
+        "attraction": "The Florida Aquarium, Tampa",
+        "lunch": "Yummy House China Bistro, Tampa",
+        "dinner": "-",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "The Gardens, stay from 07:00 to 08:00, nearest transit: U Mall to MSC, 13888m away; Al's Finger Licking Good Bar-B-Que, visit from 08:30 to 09:15, nearest transit: Busch Gardens Employee Entrance, 9501m away; The Florida Aquarium, visit from 10:00 to 13:30, nearest transit: Busch Gardens Employee Entrance, 11276m away; Yummy House China Bistro, visit from 14:00 to 14:45, nearest transit: Busch Gardens Employee Entrance, 5275m away"
+    }
+]

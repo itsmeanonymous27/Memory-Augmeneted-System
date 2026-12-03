@@ -1,0 +1,38 @@
+[
+    {
+        "days": 1,
+        "current_city": "from Sarasota to Atlanta",
+        "transportation": "Flight Number: F0302270, from Sarasota to Atlanta, Departure Time: 06:59, Arrival Time: 08:21",
+        "breakfast": "Atlanta Breakfast Club, Atlanta",
+        "attraction": "Georgia Aquarium, Atlanta; World of Coca-Cola, Atlanta",
+        "lunch": "Max's Coal Oven Pizzeria, Atlanta",
+        "dinner": "By George restaurant and bar, Atlanta",
+        "accommodation": "Designer Suite Piedmont Park/Beltline & Parking, Atlanta",
+        "event": "-",
+        "point_of_interest_list": "Designer Suite Piedmont Park/Beltline & Parking, stay from 09:00 to 09:30, nearest transit: MONROE DR NE @ COOLEDGE AVE NE, 236m away; Atlanta Breakfast Club, visit from 09:30 to 10:15, nearest transit: IVAN ALLEN JR BLVD NW @ LUCKIE ST, 43m away; Georgia Aquarium, visit from 10:30 to 14:00, nearest transit: IVAN ALLEN JR BLVD NW @ LUCKIE ST, 131m away; Max's Coal Oven Pizzeria, visit from 14:15 to 15:15, nearest transit: MARIETTA ST @ BAKER ST NW, 34m away; World of Coca-Cola, visit from 15:30 to 18:30, nearest transit: IVAN ALLEN JR BLVD NW @ LOVEJOY ST, 250m away; By George restaurant and bar, visit from 19:00 to 20:00, nearest transit: PEACHTREE ST NE @ JOHN WESLEY DOBBS AVE NE, 33m away; Designer Suite Piedmont Park/Beltline & Parking, stay from 20:30 to 07:00, nearest transit: MONROE DR NE @ COOLEDGE AVE NE, 236m away"
+    },
+    {
+        "days": 2,
+        "current_city": "Atlanta",
+        "transportation": "-",
+        "breakfast": "Cafe Agora, Atlanta",
+        "attraction": "Piedmont Park, Atlanta; Atlanta Botanical Garden, Atlanta",
+        "lunch": "La Tavola Trattoria, Atlanta",
+        "dinner": "Murphy's Restaurant, Atlanta",
+        "accommodation": "Designer Suite Piedmont Park/Beltline & Parking, Atlanta",
+        "event": "-",
+        "point_of_interest_list": "Designer Suite Piedmont Park/Beltline & Parking, stay from 07:00 to 08:30, nearest transit: MONROE DR NE @ COOLEDGE AVE NE, 236m away; Cafe Agora, visit from 09:00 to 09:45, nearest transit: PEACHTREE ST @ PEACHTREE PL, 29m away; Piedmont Park, visit from 10:00 to 14:30, nearest transit: PIEDMONT AVE NE @ PRADO, 407m away; La Tavola Trattoria, visit from 14:45 to 15:45, nearest transit: VIRGINIA AVE NE @ TODD RD NE, 27m away; Atlanta Botanical Garden, visit from 16:00 to 20:30, nearest transit: PIEDMONT AVE NE @ THE PRADO, 229m away; Murphy's Restaurant, visit from 20:45 to 21:45, nearest transit: VIRGINIA AVE NE @ TODD RD NE, 30m away; Designer Suite Piedmont Park/Beltline & Parking, stay from 22:00 to 07:00, nearest transit: MONROE DR NE @ COOLEDGE AVE NE, 236m away"
+    },
+    {
+        "days": 3,
+        "current_city": "from Atlanta to Sarasota",
+        "transportation": "Flight Number: F3498283, from Atlanta to Sarasota, Departure Time: 20:14, Arrival Time: 21:38",
+        "breakfast": "Aviva by Kameel, Atlanta",
+        "attraction": "High Museum of Art, Atlanta; Fox Theatre, Atlanta",
+        "lunch": "Ray's in the City, Atlanta",
+        "dinner": "White Oak Kitchen & Cocktails, Atlanta",
+        "accommodation": "-",
+        "event": "-",
+        "point_of_interest_list": "Designer Suite Piedmont Park/Beltline & Parking, stay from 07:00 to 08:30, nearest transit: MONROE DR NE @ COOLEDGE AVE NE, 236m away; Aviva by Kameel, visit from 09:00 to 09:45, nearest transit: PEACHTREE ST @ ANDREW YOUNG INTL BLVD (PEACHTREE CTR STN), 52m away; High Museum of Art, visit from 10:00 to 13:00, nearest transit: PEACHTREE ST NE @ 16TH ST NE, 81m away; Ray's in the City, visit from 13:15 to 14:15, nearest transit: PEACHTREE ST @ JOHN PORTMAN BLVD (P'TREE CTR STATION), 16m away; Fox Theatre, visit from 14:30 to 17:15, nearest transit: PEACHTREE ST NE @ PONCE DE LEON AVE, 42m away; White Oak Kitchen & Cocktails, visit from 17:30 to 18:30, nearest transit: PEACHTREE ST NW @ BAKER ST, 79m away"
+    }
+]
